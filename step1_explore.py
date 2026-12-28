@@ -7,6 +7,7 @@ import csv
 import pandas as pd
 
 DATA_PATH = "data/sms.tsv"
+INDIA_DATA_PATH = "data/india_sms.csv"
 
 
 def load_data(path=DATA_PATH):
@@ -22,6 +23,11 @@ def load_data(path=DATA_PATH):
         path, sep="\t", names=["label", "message"], quoting=csv.QUOTE_NONE
     )
     return df.drop_duplicates().reset_index(drop=True)
+
+
+def load_india_data(path=INDIA_DATA_PATH):
+    """Indian scams and genuine bank messages (see build_india_data.py)."""
+    return pd.read_csv(path)
 
 
 def main():
@@ -42,6 +48,9 @@ def main():
     df["has_link"] = df["message"].str.contains(r"http|www\.", case=False)
     print("Average clues per message:")
     print(df.groupby("label")[["length", "digits", "has_link"]].mean().round(2))
+
+    print("\nIndian messages:")
+    print(load_india_data()["label"].value_counts().to_string())
 
 
 if __name__ == "__main__":

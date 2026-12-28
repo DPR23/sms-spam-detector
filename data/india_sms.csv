@@ -1,0 +1,1056 @@
+label,message,source
+spam,Dear customer your <NAMED_ENTITY> documents has been expired <DATE_TIME>. Please call customer care no. <PHONE_NUMBER> immediately your <NAMED_ENTITY> blocked within <DATE_TIME> thank you. <NAMED_ENTITY>,smishing_imc25
+spam,Dear SBI USER Your <NAMED_ENTITY> A/C will be Blocked <DATE_TIME>. Please Update Your Pan-Card Verify Your Net-banking KYC Detail Click On link <URL>,smishing_imc25
+spam,Dear SBI Customer Your Account has been blocked <DATE_TIME>-Please updated your PANCARD&Number Click here link,smishing_imc25
+spam,DEAR SBI USER your A/C will be blocked <DATE_TIME> update PAN CARD verification for EKYC immediately from here,smishing_imc25
+spam,Hi <PHONE_NUMBER> Amount of Rs.79452 successfully transferred to your Rummy account on date <DATE_TIME> Withdraw it Now.,smishing_imc25
+spam,Dear SBI Customer Your SBI YONO Account has been Suspended <DATE_TIME> please Update Your PAN Card number Click here,smishing_imc25
+spam,Dear customer your YONO SBI account will be blocked. Please update your PANCARD and complete your KYC. Click here <URL>,smishing_imc25
+spam,Dear SBI user Your YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number <URL> SBI Team,smishing_imc25
+spam,Dear consumer your electricity will disconnect at <DATE_TIME> Because your previous bill was not update. Immediately contact electricity Officer <UK_NHS>,smishing_imc25
+spam,Dear user your ICICI Bank Account will be blocked <DATE_TIME> please update your PAN CARD immediately Open ICICI BANK apk,smishing_imc25
+spam,Dear Consumer your electricity power will be disconnected from <DATE_TIME> at <DATE_TIME> because due to not updating your electricity bill for <DATE_TIME> kindly contact electricity office number <PHONE_NUMBER> thank you,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C will be blocked by <DATE_TIME> please update your PANCARD Now Click here link <URL>,smishing_imc25
+spam,Dear HDFC User Your HDFC NetBanking will be Suspend today Please click on the link and update Your PAN No.,smishing_imc25
+spam,Dear customer your S.B.I Netbanking A/C will be Blocked please update PAN Card click here link <URL>,smishing_imc25
+spam,Dear Customer your SBI Netbanking Account will be Suspended by <DATE_TIME> please update your PAN Card now visit the link <URL>,smishing_imc25
+spam,DEAR USER Your HDFC Netbanking will be Block <DATE_TIME>. Click on the link to update your PAN no. immediately-,smishing_imc25
+spam,Dear Customer Your Sbi account has been blocked <DATE_TIME> Please update your Pan Card Click there link,smishing_imc25
+spam,Dear customer your SBI yono account will be hold <DATE_TIME> please update your KYC immediately click here,smishing_imc25
+spam,Dear Customer your S.B.I NET BANKING Account will be Blocked by <URL>ease <NAMED_ENTITY> now visit the link <URL>,smishing_imc25
+spam,DEAR SBI YONO USER Your A/c-will be blocked <DATE_TIME> updated-PANCARD for KYC Verify your account login with NetBanking click link.,smishing_imc25
+spam,Dear Customer Your SBI Net banking will be blocked <DATE_TIME> please update your pancard immediately,smishing_imc25
+spam,Dear HDFC Customer your HDFC NETBANKING Account will be Suspended. <DATE_TIME> please update your PANCARD Number immediately. visit the link.,smishing_imc25
+spam,Dear Customer your SBI NET BANKING Account will be Blocked by <DATE_TIME>. Please <NAMED_ENTITY> now visit the link,smishing_imc25
+spam,dear user your sbi yono account will be close <DATE_TIME> click here on the link update your pan card number,smishing_imc25
+spam,DEAR HDFC USER Your Bank A/C has been blocked <DATE_TIME>. Update PANCARD verify your A/C with login netbanking for KYC click here link,smishing_imc25
+spam,Dear Customer Your HDFC A/C has been blocked <DATE_TIME> please Update Your PAN CARD <URL>,smishing_imc25
+spam,Dear CustomerYour HDFC Bank Credit Card Reward Point Rs.5899 Expire <DATE_TIME>. Kindly Redeem Point In Cashback By Clicking On Link <URL>,smishing_imc25
+spam,Dear customer SBI YONO A.C will be Blocked please update PANCARD visit the link,smishing_imc25
+spam,Dear SBI user your YONO NetBanking Account will be blocked <DATE_TIME>. please update your Pan Card click here link.,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C has been BLOCKED <DATE_TIME>. Please update PAN CARD for EKYC through NETBANKING. click here.,smishing_imc25
+spam,Dear SBI User your Account will Be block <DATE_TIME> please update your pan card Click here <URL>,smishing_imc25
+spam,"Dear Customer Your ""HDFC"" Bank Account has been blocked <DATE_TIME> please update your PAN_Card Immediately via on link <URL> Thank you",smishing_imc25
+spam,Dear_SBI User YOUR State_<URL>COUNT Will be CLOSE TODAY Due TO Incomplete kycUpdate Online PAN-NO0pen The Link_,smishing_imc25
+spam,Dear HDFC Customer your HDFC NET BANKING will be Suspended <DATE_TIME> please update your PAN card now visit below the link,smishing_imc25
+spam,SBI Y0N0 USER Your A/C will be blocked. By <DATE_TIME> Please update your PANCARD Number click here link,smishing_imc25
+spam,Dear Customer your H.D.F.C NET BANKING! Account Will be Suspended! Today Please Update Your PAN CARD Click here to link <URL> Dear Customer your H.D.F.C NET BANKING! Account Will be Suspended! Today Please Update Your PAN CARD Click here to link <URL>,smishing_imc25
+spam,Dear SBI USER A/C will be blocked <DATE_TIME> Update PANCARD for KYC Verify login <NAMED_ENTITY>. <URL><NAMED_ENTITY> Click,smishing_imc25
+spam,Dear HDFC bank user your HDFC Netbanking account will be blocked <DATE_TIME> please click on the link and update your PAN CARD immediately.,smishing_imc25
+spam,Dear SBI Customer Your SBI YONO Account Will been blocked <DATE_TIME> please Update Your PAN Card details. Click here link Thank you,smishing_imc25
+spam,Dear User Your SBI-YONO A/C has been Blocked <DATE_TIME> Update Your PAN Card <URL> here link <URL>,smishing_imc25
+spam,Dear consumer your electricity Power will be disconnected <DATE_TIME> PM your <DATE_TIME> bill is not updated please connect customer care no <PHONE_NUMBER>,smishing_imc25
+spam,['Dear SBI user Your SBI Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now' 'Dear SBI user Your SBI Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now'],smishing_imc25
+spam,Dear Customer Your SBI Bank account will be suspend <DATE_TIME> please click here to link and update your Pan no immediately.,smishing_imc25
+spam,Dear Customer Your SBI YONO account has been blocked ! <DATE_TIME> Please update your Pan Card <URL>,smishing_imc25
+spam,Dear Customer Your Electricity power will be disconnected. <DATE_TIME> at10.30 <URL>cause your <DATE_TIME> bill not update. Please contact our officer,smishing_imc25
+spam,Dear Customer Your Jio SIM Card Will Be Blocked Your Document Expire Please immediately Call <PHONE_NUMBER> Jio Team Support Within <DATE_TIME>. Thank You,smishing_imc25
+spam,Dear User Your SBI YONO ACCOUNT Will Be Blocked <URL>ease Update Your PAN Card immediately. Click on below the link.,smishing_imc25
+spam,Dear Customer Your Electricit y Power will be disconnecte'd To night 10:30pm Your <NAMED_ENTITY> is not update. Please contact electricity office number <PHONE_NUMBER>.kol,smishing_imc25
+spam,Dear Customer Your SBI YONO Account will be Blocked <DATE_TIME>. Please reupdate your PAN card and aadhar card,smishing_imc25
+spam,Dear customer Your SBI BANK account has been blocked. Please update your KYC in click here link -,smishing_imc25
+spam,Dear customer your HDFC-BANK- A/C blocked <DATE_TIME> due toincomplete k-Y-C update your PAN-card and activate-BANK- A/C click here link <URL>,smishing_imc25
+spam,Dear customer Your <NAMED_ENTITY> documents has been <URL>ease contact customer care <US_BANK_NUMBER> <URL>r <NAMED_ENTITY> will be blocked within <DATE_TIME>.,smishing_imc25
+spam,DEAR HDFC USER Your A/C will be blocked today.update PANCARD for <URL>rify your account login with NetBanking kyc Click here <URL>,smishing_imc25
+spam,Dear SBI yono user your account will be block <DATE_TIME>. please update your PANCARD immediately. click the link <URL>,smishing_imc25
+spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here link Thank you SBI..,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C will be Suspended <DATE_TIME> update PANCARD for KYC verify your account login with NetBanking Click <URL>,smishing_imc25
+spam,Dear SBI user YONO Account will be blocked <URL>ease update your Pancard click here to link <URL>,smishing_imc25
+spam,Dear SBI User your NETBANKING will be Blocked <URL>ease update your PAN card visit the link,smishing_imc25
+spam,Dear Customer your India Post payment bank (IPPB) Account has been blocked <DATE_TIME> please update your Pan Card Click on the link <URL>,smishing_imc25
+spam,Dear SBI Yono Customer your Account will Blocked <DATE_TIME> please update your PAN Card immediately click on link <URL> Warm Regards SBI,smishing_imc25
+spam,YOUR HDFC ACCOUNT HAS BEEN BLOCKED DUE TO NON SUBMISSION OF YOUR KYC CLICK THE BELOW LINK TO UPDATE YOUR PAN NUMBER <URL>,smishing_imc25
+spam,Dear Customer You have received 5899 Reward Points on your recent purchase on SBI Credit Card. Going to be expired <DATE_TIME>,smishing_imc25
+spam,Dear HDFC user your A/c will be closed <DATE_TIME>. Click here on the link and update your KYC. <URL> HDFC BANK,smishing_imc25
+spam,Dear HDFC USER your Account will be closed please update PAN CARD click here <URL>,smishing_imc25
+spam,Dear SBI User Your SBI account will be deactivated <DATE_TIME>. Please click on the Link below and update PAN number immediately.,smishing_imc25
+spam,Dear customer your SBI account has been block please update pancard immediately click here,smishing_imc25
+spam,Alerts! Dear SBI user Your SBI YONO account will be blocked <DATE_TIME>. Please click here link to update PAN number immediately. <URL> Thank You.,smishing_imc25
+spam,Dear HDFC Customer your HDFC NET BANKING user id incorrect please try again Let er <DATE_TIME> please update your PAN card now visit below the link,smishing_imc25
+spam,Dear Customer your SBI Netbanking Account will be Suspended by <DATE_TIME> please update your PAN Card now visit the link <URL> ONLINE -KYC-SBI-TEAM,smishing_imc25
+spam,Dear user your HDFC bank Account will be suspended! <DATE_TIME> please update your PAN CARD click here <URL> Thank you,smishing_imc25
+spam,DEAR SBI Coustomer Your Y0N0-SBI A/C Has Been Blocked Due To Kyc Within <DATE_TIME> Please update Pan-Card Click here https://,smishing_imc25
+spam,Dear HDFC User Your A-C will be suspended please update your pancard IMMEDIATELY click <URL>,smishing_imc25
+spam,Dear Customer Your SBI Account is disabled. Please click the link to update your PAN Number,smishing_imc25
+spam,Dear_CUSTOMER YOUR State_Bank.YONO ACCOUNT Will be CLOSE TODAY Due TO Incom-plete kyc plz Update YOUR PAN-NO0online 0pen The Link_,smishing_imc25
+spam,Dear Customer your S.B.I <NAMED_ENTITY> will be suspended. <DATE_TIME> please Update your PAN Card visit the link,smishing_imc25
+spam,Dear Customer You have 3 missed calls from <PHONE_NUMBER> The last missed call was at <DATE_TIME> on <DATE_TIME> Thankyou <NAMED_ENTITY>. Congratulations you are winner of {Meesho} company online shopping you win lucky prize {dzire car} and amount Rs(<US_DRIVER_LICENSE>) Registration service charges Rs {999} TR PAPER Charges {999}. Details contact for you helpline no{<PHONE_NUMBER>} website {<PHONE_NUMBER>} Rp LUC,smishing_imc25
+spam,"Dear H.D.F.C Customer.r your H.D.F.C NET ""BANKING will be suspended <DATE_TIME> please update your PAN card now visit below the link",smishing_imc25
+spam,Hi <US_BANK_NUMBER> Transaction Successfully done of Rs 88750/- to Your Rummy A/C XXXXX92206. Withdraw it Now,smishing_imc25
+spam,Dear HDFC User your HDFC Bank Account will be block <DATE_TIME>. Please update your PAN Card Number click here link.,smishing_imc25
+spam,You Have Won The Prize Of <DATE_TIME> By KBC Department Please Collect Your Prize Urgent Follow The Company Rules And Regulations.,smishing_imc25
+spam,"Dear Customer your ""SBI"" Bank A/C Has Been blocked <DATE_TIME>. Please Follow the Link And update your 'Pan number' Now <URL>",smishing_imc25
+spam,Dear User Your SBI Account will be blocked <DATE_TIME>. Please update your Pan-Card click here link,smishing_imc25
+spam,['Dear SBI user\nYour YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number.\n<URL> TEAM' 'Dear SBI user\nYour YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number.\n<URL> TEAM'],smishing_imc25
+spam,Dear User SBI Account Will Be Blocked <DATE_TIME> please update your PAN Card Number Thank You SBI Bank click here <URL> Thank you SBI Team,smishing_imc25
+spam,Dear Sbi user Your Sbi A/C Account has been blocked <DATE_TIME>. Please update your PAN card number Immediately. Click on the link: <URL> .SBI,smishing_imc25
+spam,DEAR SBI USER Your A/C has been blocked <DATE_TIME>. Update PANCARD verify your A/C with login <NAMED_ENTITY> for KYC open the link <URL>,smishing_imc25
+spam,Dear Customer your SBI YONO Account will be Suspended by <DATE_TIME> please update your PANCard just click on the link,smishing_imc25
+spam,Dear HDFC user Your HDFC A/ C has been Blocked Please Update your PAN Card Click here to login your Net Banking update PAN card <URL>,smishing_imc25
+spam,Dear Customer You Have Got A Gift From Meesho Online Marketing Organized A Lucky Draw Contest After Registration You Can Take Car ( TATA SAFARI ) Or Money ( Rs. <US_DRIVER_LICENSE> ) As Your Choice. Contact <DATE_TIME>,smishing_imc25
+spam,Dear HDFC user your HDFC Netbanking will be Block Today. Please click on the link and update your PAN-card no. imme-diately <URL> HDFC team,smishing_imc25
+spam,Dear HDFC User Your HDFC Netbanking will be Block <DATE_TIME> Please click on the link and update your PAN no. immediate-ly-,smishing_imc25
+spam,Dear HDFC Customer HDFC Nat BANKING will be Blocked. <DATE_TIME> please Update Your PAN CARD Now visit below the link. <URL> Thank You.,smishing_imc25
+spam,Dear Customer your HDFC Account Will be Blocked Today Please Update Your PAN CARD now visit the HDFC apk <URL> install now,smishing_imc25
+spam,Follow the above steps to recharge 550 rupees tell me after the recharge is complete I will teach you to activate the device and immediately get 1113.75 rupees and I will teach you to withdraw cash. After activating the device I will teach you to earn at least 5000+ rupees per day and you can withdraw money anytime,smishing_imc25
+spam,Dear Customer your SBI YON0 A/c will be suspend! please click on the link to update your Pan Card Link <URL> SBI TEAM,smishing_imc25
+spam,Dear sbi User Your yono account will be hold by <DATE_TIME> please up-date your pan card now visit the link <URL>,smishing_imc25
+spam,DEAR SBI USER Your A/C will be blocked <DATE_TIME> update your PANCARD for KYC. WithNetBanking click here the link.,smishing_imc25
+spam,Dear Customer your ICICI Account has been Suspended please <DATE_TIME> Update your PANCARD number Click here on the link,smishing_imc25
+spam,Dear user Your SBI account has been closed <DATE_TIME>. Please update your Pan Card via given link,smishing_imc25
+spam,Dear customer your SBI bank account has been suspended for KYC. Please complete your KYC click here link <URL> SBI TEAM,smishing_imc25
+spam,Dear SBI YONO USER Your A/C will be blocked <DATE_TIME> Update PANCARD for KYC Verify login <NAMED_ENTITY> with. <NAMED_ENTITY> here,smishing_imc25
+spam,Dear Customer your YONO SBI A/c will be blocked <DATE_TIME> update your PAN CARD immediately Click here <URL> Download apk,smishing_imc25
+spam,Dear Customer Your SBI YONO account has been blocked <DATE_TIME> please update your PAN Card Immediately via link,smishing_imc25
+spam,Dear customer Your HDFC bank A/C had been suspended <DATE_TIME>'s due to incomplete K-YC.. Update your pan card online. Click here,smishing_imc25
+spam,Dear Customer Your SBI BANK A/C Will be blocked <DATE_TIME> please update your PAN number imme- diately,smishing_imc25
+spam,DEAR Customer Your SBI NET BANKING Account Will be Suspended TodayPlease Update Your PAN CARD for KYCClick here link <URL> Thank You,smishing_imc25
+spam,<NAMED_ENTITY> this side from Reliance jio your recharge now pending & no response your side so your <NAMED_ENTITY> number processed for Deactivation now so check your number after some time deactivate now,smishing_imc25
+spam,Dear SBI USER A/C will be blocked Updated PANCARD Verify login <NAMED_ENTITY> with <NAMED_ENTITY> hare https://,smishing_imc25
+spam,Dear S.B.I user your Y0N0 Account will be blocked <DATE_TIME>. please update your pan card click here to link,smishing_imc25
+spam,Dear user your HDFC NetBanking will be Blocked <DATE_TIME> update your pancard immediately click here link <URL> thanks,smishing_imc25
+spam,Dear Customer Your SBI Net Banking Account will be Blocked <DATE_TIME>. Please click on the link to update your PAN card http://,smishing_imc25
+spam,D'ear HDFC C'ustomer your HDFC NET BANKING will be suspended <DATE_TIME> please update your PAN card visit below the link <URL>,smishing_imc25
+spam,Dear Customer Your HDFC Netbanking A/C will be blocked by <DATE_TIME> please update your PANCARD Just click on link <URL>,smishing_imc25
+spam,Dear SBI bank customer your ACCOUNT has been BLOCK due to KYC call to bank <DATE_TIME> and opan your Account Thank <NAMED_ENTITY> bank of <LOCATION>,smishing_imc25
+spam,Dear Customer your S.B.I <NAMED_ENTITY> will be <URL> please Update your PAN Card visit the link <URL>,smishing_imc25
+spam,Dear SBI Yono Users Your A/ C will be Blocked Today Please Click on The link to Update Your Pan card,smishing_imc25
+spam,Dear Customer Your SBI YONO A/c will be blocked <DATE_TIME> Please Update PAN CARD Click here Update,smishing_imc25
+spam,Dear Jio User Your Jio Sim kyc has expired please reupdate your Aadhaar. Call customer care <NAMED_ENTITY> immediately. Your <NAMED_ENTITY> black within <DATE_TIME>. TeamJio Thankyou,smishing_imc25
+spam,Dear Customer Your HDFC AC & Netbankig has been Suspend <DATE_TIME> please Update your PAN CARD Click one tha link: <URL> Thanku HDFC,smishing_imc25
+spam,Dear Customer your YONO SBI account will be blocked <DATE_TIME>. please update your PAN CARD number. and click here link,smishing_imc25
+spam,Dear S.B.I. Customer your A/C And Net-banking has been suspended <DATE_TIME> please update your PANCARD Immediately click here,smishing_imc25
+spam,Dear Customer your HDFC NETBANKING Account will be Blocked <DATE_TIME> kindly <NAMED_ENTITY> now visit below the link.,smishing_imc25
+spam,Dear consumer Your electricity power connection will be Disconnected <DATE_TIME>. Because your <DATE_TIME> bill was not updated please immediately call our electricity officer Mr. <NAMED_ENTITY>. <DATE_TIME>,smishing_imc25
+spam,Dear User Your SBI YONO Account will be Closed <DATE_TIME> plz Update Your PAN Card in 10 mint immediately Click in link <URL>,smishing_imc25
+spam,Dear customer your HDFC account will be hold <DATE_TIME> please update your KYC immediately click here <URL>t/CxlCg,smishing_imc25
+spam,Dear Customer Your SBI YONO Account will be Blocked <DATE_TIME>. Please update your PAN car,smishing_imc25
+spam,Dear user your bank account will be blocked. pls Reupdate your PAN card and AADHAR <URL>s click here <URL>,smishing_imc25
+spam,Dear Sir/mam Your Electric metre number is temporarily blocked. Your power will be disconnected <DATE_TIME> at <DATE_TIME> from electric office. because your <DATE_TIME> bill was not updated. Please immediately contact with our electric officer on this number <PHONE_NUMBER> Thank you.,smishing_imc25
+spam,Dear SBI user your A/c will be closed <DATE_TIME>. Click here on the link and update your KYC <URL> SBI BANK,smishing_imc25
+spam,Dear SBI User Your SBI YONO Account will be blocked Today Please Update Your PAN CARD VISIT link <URL> SBI TEAM.,smishing_imc25
+spam,Dear SBI Customer Your Account Has Been Blocked Due To KYC <URL>ease Contact Customer Care <PHONE_NUMBER> To Continue Your Service. <URL> SBI,smishing_imc25
+spam,Dear HDFC USER Your Account Will be block <DATE_TIME> due to incomplete kyc please open link and update your pan card details,smishing_imc25
+spam,Dear customer your Electricity will be dis-connected <DATE_TIME> 9.30pm <DATE_TIME> bll not update Please Call Electricity Customer Care,smishing_imc25
+spam,Dear customer your HDFC A/C will be suspended <DATE_TIME> due to incomplete KYC immediately update your PAN card Click here,smishing_imc25
+spam,Dear Canara bank customer your account has been blocked due to KYC update within <DATE_TIME> please contact customer care <PHONE_NUMBER> continue your service.,smishing_imc25
+spam,Dear Customer Your SBI Account is disabled. Please click the link to update your PAN Number https://,smishing_imc25
+spam,Dear Customer Your electri city power will be dis-connect night 9:30pm bill is not update please call electri city officer number <DATE_TIME> Thanks,smishing_imc25
+spam,DEAR SBI USER Your SBI A/C has been blocked <DATE_TIME>. Up...,smishing_imc25
+spam,Dear Customer your ICICI BANK Account will be blocked <DATE_TIME> please update your PAN CARD immediately Click here <URL>,smishing_imc25
+spam,<NAMED_ENTITY> customer your <NAMED_ENTITY> has been suspended call <NAMED_ENTITY> officer <PHONE_NUMBER> immediately. Your sim will be blocked within <DATE_TIME>. Thank you <NAMED_ENTITY> team,smishing_imc25
+spam,SBI YONO Dear user your account will be blocked <DATE_TIME> verify your pancad for kyc. login with NetBanking click here the link.,smishing_imc25
+spam,Dear customer your HDFC Account has been blocked <DATE_TIME> please update your Pan card.,smishing_imc25
+spam,Dear Customer your SBI YONO NETBANKING Account Blocked. <DATE_TIME> Update your PAN card for KYC immediately click the link <URL>,smishing_imc25
+spam,Dear Customer Your electricity will be disconnected. <DATE_TIME> at <DATE_TIME> Your <DATE_TIME> bill was not update. Plz More details:- <UK_NHS> Thanks,smishing_imc25
+spam,<NAMED_ENTITY> sim user your Document Suspended Verification Kyc Pending please call our Customer Services call <PHONE_NUMBER> Your Service will Blocked Within <DATE_TIME> sim Thank you <NAMED_ENTITY> team,smishing_imc25
+spam,Dear sbi <NAMED_ENTITY> USER Your A/C will be Blocked <DATE_TIME> Update Your PAN-Card Verify A/c <NAMED_ENTITY> login with <NAMED_ENTITY> Click,smishing_imc25
+spam,Dear Customer your YONO SBI Account has been block <DATE_TIME>. Please update your KYC Pan nu. Click here link : <URL>,smishing_imc25
+spam,Dear user your SBI Netbanking A/C will be blocked <DATE_TIME>. Please update PAN CARD Immediately.,smishing_imc25
+spam,Dear Customer your Saraswat bank account has been blocked <DATE_TIME> please update your pan card immediately click hare to link,smishing_imc25
+spam,Dear HDFC user Your HDFC Netbanking will be suspended <DATE_TIME>. Please click on the below link and update your PAN CARD details immediately,smishing_imc25
+spam,Dear SBI USER A/C will be blocked Update PANCARD for KYC Verification login with <NAMED_ENTITY> here <URL>,smishing_imc25
+spam,Dear SBI user your A/c will be blocked <DATE_TIME> update your PAN card login <NAMED_ENTITY> click link,smishing_imc25
+spam,Dear SBI account holder your account will be Blocked please update your PANCARD click here Link,smishing_imc25
+spam,Dear SBI Yono Users Your A/C will be Suspended Please Click on The link to Update Your Pan card,smishing_imc25
+spam,DEAR SBI USER Your A/C will be blocked <DATE_TIME>. update your PAN CARD for KYC. verify your account login NetBanking KYC upload Click here Link. <URL> Thank you SBI TEAM,smishing_imc25
+spam,Dear. Customer Your Electricity Power will disconnect at 9:30pm as your <DATE_TIME> bill was not updated Call us <DATE_TIME> immediately Thank you.,smishing_imc25
+spam,Dear Customer Your Jio SIM Document Verifications is Pending Please Call Our Customer No <PHONE_NUMBER> Your Service Wlll Be Blocked Within24 HrsCall immediately,smishing_imc25
+spam,Dear Consumer This is inform That Your Electricity Power Will Be (Disconnected) <DATE_TIME> At <DATE_TIME> From Electricity Office Because Your <DATE_TIME> Bill Was Not Updated Please immediately Contact With Our Electricity Officer Or Send WhatsApp payment screenshot <PHONE_NUMBER> Thank You..,smishing_imc25
+spam,Dear Customer your SBI BANK A/C will be blocked <DATE_TIME> please update your PAN number follow the link <URL> Thank You,smishing_imc25
+spam,Dear Customer your Paytm 'Account will be suspended by <DATE_TIME> please.Update your. PANCARD Click here link~,smishing_imc25
+spam,Dear Customer your HDFC bank Debit Credit card has been blocked <DATE_TIME> please update your pan card immediately click link and update,smishing_imc25
+spam,Dear Customer SBI Your YONO Account Will be blocked <DATE_TIME> please update your PAN Card details via given link.,smishing_imc25
+spam,['Dear Customer Your SBI YONO account has been suspended <DATE_TIME> please update your PAN Card Immediately via link <URL>' 'Dear Customer Your SBI YONO account has been suspended <DATE_TIME> please update your PAN Card Immediately via link <URL>'],smishing_imc25
+spam,'H.D.F.C Custome.r your 'H.D.F.C NET BANKING will be <URL>pened '<DATE_TIME> please 'update your PAN card now visit below the link,smishing_imc25
+spam,Dear SBI Customer Your SBI Y0N0 Account has been Suspended <DATE_TIME> please Update Your PAN Card number Click here link https:// <URL> THANK YOU SBI,smishing_imc25
+spam,Dear user Your SBI Netbanking will be block <DATE_TIME> plz update your KYC immediately click here to link.,smishing_imc25
+spam,Dear SBI user Your Y0N0 A/c will be Blocked <DATE_TIME>. Please click on the link to update your Pancard Number. <URL> Thank YOU,smishing_imc25
+spam,Dear customer your HDFC account will be block. Please update your PANCARD and complete your KYC. Click here <URL> HDFC TEAM,smishing_imc25
+spam,Dear Customer your Paytm A/C will be blocked <DATE_TIME> due To incomplete kyc 10 min click here link https://,smishing_imc25
+spam,Dear user Detected abnormal activity on your account your <URL> account be suspended. Please click to reactivate permissions,smishing_imc25
+spam,"['Dear User Your SBI-YONO A/C has been Blocked <DATE_TIME> Update Your PAN Card Details. Click here link' ""User Your H.D.F.'C_Netbanking A/C has been BLOCKED. <DATE_TIME> Update Your PAN:Card Details. Click here""]",smishing_imc25
+spam,Dear Customer your SBI Account YONO and net banking will be Suspend today Please <NAMED_ENTITY> now click here,smishing_imc25
+spam,DEAR HDFC USER Your A/C will be blocked today.update your PANCARD for <URL>rify your account login with NetBanking click here <URL>t/ERLIM,smishing_imc25
+spam,D'EAR HDFC user your. Net Banking! has <URL>spended. <DATE_TIME> update your! pan card no. Now Click Link here,smishing_imc25
+spam,<NAMED_ENTITY> your A/C Will be Hold Some <DATE_TIME>. please update your Pancard now visit the link <URL>,smishing_imc25
+spam,Dear Customer your SBI YONO Account has been blocked <DATE_TIME>. Please Update your PAN CARD klik the link..,smishing_imc25
+spam,Dear Customer Your HDFC Bank Account has been Suspended please Update Your Document visit your HDFC website Click her to Update by NetBanking,smishing_imc25
+spam,Dear customer your HDFC net bankig Account Will be Blocked Today Please <NAMED_ENTITY> now visit the link <URL>,smishing_imc25
+spam,Notifications Dear Customer Your Electrcllty power will be disconnect at 9:30pm as your <DATE_TIME> bill wasn't update Call us <PHONE_NUMBER> Immeditely Thank you.,smishing_imc25
+spam,Dear user your hdfc bank Account will be deactivate <DATE_TIME> please update your PAN CARD Visit <URL> thank you.,smishing_imc25
+spam,Dear Customer your S.B.I Netbankig.A/C will be blocked <DATE_TIME> please update your PAN follow the link,smishing_imc25
+spam,Dear customer your SBI YONO accounts has been suspended <URL>ease update your PAN CARD number .Today is dast date click here <URL>,smishing_imc25
+spam,Dear customer your YONO SBI account will be blocked. Please update your PANCARD. Click here <URL> SBI TEAM,smishing_imc25
+spam,Dear User Your SBI A/c. Will be blocked <DATE_TIME> please update your PAN CARD Given Link <URL> Thankyou SBI Team,smishing_imc25
+spam,Dear Customer' Your SBI YONO Account is disable'd. Please click the link to update your PAN Number. Link <URL>,smishing_imc25
+spam,Dear customer your hdfc Bank account will be suspended Please click on the link to update your pan card,smishing_imc25
+spam,DEAR SBI YONO USER Your A/c will be blocked <DATE_TIME> update-PANCARD for KYC verify your account login with NetBanking click link: <URL>,smishing_imc25
+spam,BSNL KYC UPDATE(2)(2)(3)(1).pdf,smishing_imc25
+spam,Dear SBI Customer Your SBI-YONO A/C-Will be Suspende Today Please-UPDATED. Your PAN Card with Net banking <URL> Here link,smishing_imc25
+spam,Dear HDFC User Your HDFC Netbanking will be Block <DATE_TIME> Please click on the link and update your PAN no. immediatley- <URL>,smishing_imc25
+spam,Dear SBI Customer your Account will be Suspended <URL>ease update KYC/PAN Card below link,smishing_imc25
+spam,Dear Customer your SBI YON0 A/c will be suspend! please click on the link to update your Pan Card Link <URL> /zXaqWs SBI TEAM,smishing_imc25
+spam,Congratulation you have become a winner in the 1st prize by Meesho company. this valid for <DATE_TIME>. please contact <LOCATION> T&C Apply,smishing_imc25
+spam,Dear Consumer your electricity power will be disconnected <DATE_TIME> at <DATE_TIME> your <DATE_TIME> <NAMED_ENTITY> not update please call our office no <PHONE_NUMBER> Thanks,smishing_imc25
+spam,Dear Customer your Paytm wallet account has been block <DATE_TIME> please Update your Pancard immediately follow the link <URL> thank you,smishing_imc25
+spam,Dear Customer your HDFC Bank Account Will be Suspended Today Please <NAMED_ENTITY> now visit <URL>,smishing_imc25
+spam,Dear Customer Your SBI Net Banking Account will be Blocked <DATE_TIME>. Please click on the link to update your PAN card,smishing_imc25
+spam,Dear consumer Your electricityts will be disconnected <DATE_TIME> at 9.30pm because your <DATE_TIME> bill is not updated. Please Contact electricityts officer <DATE_TIME>,smishing_imc25
+spam,Notification. Dear Consumer Your {Electricity} Power Will Be (Disconnected) <DATE_TIME> At <DATE_TIME> From {Electricity} Office Because Your <DATE_TIME> Bill Was Not Updated Please immediately Contact With Our E'lectricity Officer Or Send WhatsApp Payment Screen Shot Or <NAMED_ENTITY>.. <PHONE_NUMBER> Thank You,smishing_imc25
+spam,Dear customer Your H D F C. Net banking will be Block <DATE_TIME>. Click on the link to update your P A N. Immediately- <URL>,smishing_imc25
+spam,Dear SBI Account User Your Account has been blocked <DATE_TIME> please update PAN card again Update Online Processing Self Verify here <URL> SBI TEAM,smishing_imc25
+spam,Dear user your HDFC bank Account will be closed <DATE_TIME> please update your PAN No via given link <URL> thank you!,smishing_imc25
+spam,Dear SBI Customer your Account will be Blocked <DATE_TIME>. Please KYC /PAN Card update below link <URL> Thanks you.,smishing_imc25
+spam,['Dear customer your sbi YONO account will be suspended by <DATE_TIME> please update your pan card now visit the link <URL>' 'Dear customer your sbi YONO account will be suspended by <DATE_TIME> please update your pan card now visit the link <URL>'],smishing_imc25
+spam,Dear ICICI customer your ICICI A/C will be suspended <DATE_TIME> due to incomplete KYC immediately update your PAN 10min click here <URL> ICICI TEAM,smishing_imc25
+spam,Dear SBI User your SBI YONO account has been Blocked <DATE_TIME> Please update your PAN CARD details in below link.,smishing_imc25
+spam,Dear Customer your SBI NET-BANKING Account Will be Blocked Today Please <NAMED_ENTITY> now visit the link,smishing_imc25
+spam,NEW DHAMAKA OFFER HDFC BANK Providing Personal loan @10.35% loan amount Maximum 75lakh & 7yrs No locking period No hidden charges Apply call <PHONE_NUMBER>,smishing_imc25
+spam,SBI Account Will Be Blocked <DATE_TIME> please update your PAN Card Number Thank You SBI Bank click here <URL>tp://<URL> SBI Team,smishing_imc25
+spam,"Dear user your ""PAYTM"" account will be blocked within <DATE_TIME>. please update your PAN card click in link and update your Paytm <URL>",smishing_imc25
+spam,YONO AC-COUNT will be Blocked <DATE_TIME> please update your PAN Card number Click here link.,smishing_imc25
+spam,Dear SBI customer your account has been blocked due to KYC is pending. Please call our executive at Service <PHONE_NUMBER> to Thank you,smishing_imc25
+spam,DEAR SBI Coustomer Your Y0N0-SBI A/C Has Been Blocked Due To Kyc Within <DATE_TIME> Please update Pan-Card Click here <URL>,smishing_imc25
+spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here link..,smishing_imc25
+spam,Dear customer your electricity connection will be disconnected soon please contact your electricity officer for details. Please immediately call on the number given below. <US_BANK_NUMBER>,smishing_imc25
+spam,DEAR SBI YONO USER YOUR A/C WILL BE BLOCKED TODAY PLEASE UPDATE PAN CARD FOR EKYC AS RBI GUIDELINES THROUGH <URL> here.,smishing_imc25
+spam,Dear User your c has been suspended <DATE_TIME> please Update Your PAN Card number Click here on the link,smishing_imc25
+spam,Dear SBI Customer Your account has been blocked due to KYC Update within <DATE_TIME> kindly contact customer care <PHONE_NUMBER> to unblock your account SBIUp,smishing_imc25
+spam,Dear User Your SBI YONO A-C will be suspended please update your PANC...,smishing_imc25
+spam,Dear hdfc user your account has been suspande please update your pan card,smishing_imc25
+spam,DEAR SBI YONO USER Your A/c-will be blocked <DATE_TIME> update-PANCARD for KYC-verify your account login with NetBanking click <URL>,smishing_imc25
+spam,Dear user your hdfc Bank Ac will be blocked! <DATE_TIME> please update your pan card click here to link <URL>,smishing_imc25
+spam,Dear User Your HDFC A/c. Will be blocked <DATE_TIME> please update your PAN CARD Given Link,smishing_imc25
+spam,Dear SBI customer your account has been blocked due to KYC kindly contact customer care <PHONE_NUMBER> to continue your account Thank you.,smishing_imc25
+spam,Your A/C will be blocked By <DATE_TIME> Please update your PAN Card Number click here...,smishing_imc25
+spam,Dear Customer Your HDFC bank account KYC has been Suspended <DATE_TIME> please update your PAN Card Immediately via link <URL> Thank you,smishing_imc25
+spam,Alert Dear Customer Your ICICI BANK Account Has Been blocked <DATE_TIME> please Immediately Update Your PAN CARD please imobile <URL>le down side give you Our complete your KYC Thank your Team ICICI Bank,smishing_imc25
+spam,Dear customer your SBI Account YONO and netbanking will be block <DATE_TIME>. Please update your pan card now click,smishing_imc25
+spam,Dear User Your SBI Y0N0 A-C will be suspended please updat...,smishing_imc25
+spam,Dear SBI User Your tele-verification is pending. Please call our executive <PHONE_NUMBER> Service will be stopped within <DATE_TIME> Thanks SBI,smishing_imc25
+spam,"Dear Customer your ""HDFC"" Bank A/C Has Been blocked <DATE_TIME>. Please Follow the Link And update your 'Pan number' Now <URL>",smishing_imc25
+spam,Dear user your HDFC Account is blocked pls update PAN CARD Click here link-,smishing_imc25
+spam,Dear Customer your HDFC Account has been blocked <DATE_TIME>. Please update your PAN Number via link,smishing_imc25
+spam,Dear consumer your electricity powar will be disconnected to night at <DATE_TIME> form electricity office because your <DATE_TIME> bill was not update please call <PHONE_NUMBER> thanks you,smishing_imc25
+spam,Dear SBI user your Y0N0 NetBanking Account will be Blocked <DATE_TIME>. please update your Pan Card click here below the link <URL>,smishing_imc25
+spam,Dear customer HDFC Bank account will be Suspend <DATE_TIME> please click here to link and update your PAN no.,smishing_imc25
+spam,Dear Paytm user Your paytm account has been blocked <URL>ease update your PAN <URL>mediately click on the link: <URL>,smishing_imc25
+spam,Dear SBI Customer your Account will be Blocked <DATE_TIME>. Please KYC / PAN Card update below link <URL>,smishing_imc25
+spam,DEAR Customer Your SBI NET BANKING Account Will be Suspended Today Please Update Your PAN CARD for KYC Click here link <URL> Thank You,smishing_imc25
+spam,DEAR SBI USER Your account will be blocked <DATE_TIME> please update your PANCARD for KYC verify your account login Netbanking click here.,smishing_imc25
+spam,Dear Customers your HDFC Netbanking Account will be blocked .Today please Update your PAN Please visit the link,smishing_imc25
+spam,Pre-approved loan of Rs...,smishing_imc25
+spam,Congratulations! You are eligible for Lifetime Free AU Bank Credit Card with limit upto 10 Lakhs. No income document required,smishing_imc25
+spam,Dear SBI YONO User your account will be blocked please update your PAN CARD immediately given via link,smishing_imc25
+spam,Dear Customer Your ElectrIcIty power will be disconnect at 9:30pm as your <DATE_TIME> bill wasn't update Call us <PHONE_NUMBER> Immeditely Thank you.,smishing_imc25
+spam,Dear Customer your paytm wallet account has been blocked <DATE_TIME> please update your pan card immediately click hare to link,smishing_imc25
+spam,SBI <NAMED_ENTITY> USER Dear Your a/c suspend <DATE_TIME> please immediately upload your pan card with net banking login click here the link.,smishing_imc25
+spam,Dear SBI Customer Your SBI yono. A/ c-will be Suspended Today Update Your PANCard number-Click here website,smishing_imc25
+spam,Dear Customer your SBI Account will be blocked <DATE_TIME> Please Update Your PAN Card By Self KYC Click here link <URL>,smishing_imc25
+spam,Hi XXXXX Transaction Successfully done of <NAMED_ENTITY> to your Rummy account on date 15 Feb Withdraw it now.,smishing_imc25
+spam,['Dear user your SBI Netbanking A/C will be blocked <DATE_TIME>. Please update PAN CARD Immediately.' 'Dear user your SBI Netbanking A/C will be blocked <DATE_TIME>. Please update PAN CARD Immediately.'],smishing_imc25
+spam,Dear user your electriCity power will be disconnected <DATE_TIME>:pm reason <DATE_TIME> bill was not update contact electri'city office no <UK_NHS>,smishing_imc25
+spam,<URL>ar paytm user your paytm payment account suspend <DATE_TIME> plz verify your aadhar num <DATE_TIME> click here <URL>,smishing_imc25
+spam,Dear Customer your HDFC Account has been blocked <DATE_TIME>. Please update your PAN number. Immediately click on the link: <URL>,smishing_imc25
+spam,Dear SBI user Your SBI YONO account has been blocked <DATE_TIME>. Please update your PAN Card Immediately by link-,smishing_imc25
+spam,Y0NO SBI Netbanking will Blocked on the Today Please Update DOB and Your PanCard Number Click for Link,smishing_imc25
+spam,Dear customer you HDFC Bank account will be blocked <DATE_TIME> please update your PAN card click to link <URL> Thank you,smishing_imc25
+spam,Dear Customer. Your Electricity. Power will Disconnect At <DATE_TIME> Your <DATE_TIME> <NAMED_ENTITY> Was not Update Contact <PHONE_NUMBER> Thanks,smishing_imc25
+spam,Your SBI YONO A/C will be suspended please update PANCARD <URL>,smishing_imc25
+spam,DEAR CUSTOMER SERVICE YOUR NUMBER DOCUMENT HAS BEEN PENDING CALL CUSTOMER CARE PH <PHONE_NUMBER> YOUR NUMBER HAS BEEN BLOCK TODAY CALL IMMEDIATELY THANKS FOR TEAM BSNL,smishing_imc25
+spam,Dear User your YONO Account has been Suspended by <DATE_TIME> please Update your PANCARD immediately click the link,smishing_imc25
+spam,Dear Customer your SBI NET BANKING Account will be Suspended by <DATE_TIME> Please <NAMED_ENTITY> install now,smishing_imc25
+spam,Dear user. Your SBI YONO Account has been Blocked <DATE_TIME>. Please Update Your PAN Card immediately click here link.,smishing_imc25
+spam,Dear customer your SBI Net banking account has been blocked <DATE_TIME>. update your pan card click here.,smishing_imc25
+spam,Dear User Your SBI YONO A/C Will Be Blocked please Update Your PAN card immediately Click on link <URL> SBI,smishing_imc25
+spam,Dear SBI user your SBI Account will be Block Today Please click on the link and update your PAN no. immiedately-,smishing_imc25
+spam,Dear SBI Customer Your SBI Netbanking will be blocked <DATE_TIME>. Please click here the link. And update your PAN CARD Number Immediately,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C has been BLOCKED <DATE_TIME>. Please update PAN CARD for EKYC through.. <NAMED_ENTITY>. click here.,smishing_imc25
+spam,DEAR SBI Y0N0 USER Your Account will be blocked <DATE_TIME> please update your PANCARD & immediately click here link.,smishing_imc25
+spam,Dear customer your icici bank debit/credit card has been blocked <DATE_TIME>. Please update your pan card. Click link and update Now,smishing_imc25
+spam,Dear SBI Customer Your SBI YONO Account has been Suspended <DATE_TIME> please Update Your PAN Card number Click here link http://,smishing_imc25
+spam,Dear India Post Payment Bank User Your Account Has been blocked <DATE_TIME> please update your pan card click here the link,smishing_imc25
+spam,Dear Customer_YOUR_State_Bank Y0N0_ACCOUNT Will be CLO5E TODAY Due To Incomplete kyC plz Update YOUR PAN-Number 0pen The Link_,smishing_imc25
+spam,Dear customer your HDFC account has been block <DATE_TIME> please update your pan card <URL>ik the <URL>,smishing_imc25
+spam,Dear Customer your SBI NET-BANKING will be block <DATE_TIME>. please update your PAN-CARD click here link,smishing_imc25
+spam,Dear SBI User Your Netbanking Account will be suspended by <DATE_TIME> please Update your PANCARD Click here link <URL>,smishing_imc25
+spam,Dear HDFC Customer. Your HDFC Net. BANKING will be Suspended. <DATE_TIME> pleaseUpdate Your PAN CARD. Now visit below <URL> thank you,smishing_imc25
+spam,DEAR SBI YONO USER Your A/c.will be Blocked <DATE_TIME> update PANCARD for <URL>rify your account with <URL> here <URL>,smishing_imc25
+spam,Dear Customer Your PayTm A-C K Y C has been Suspended. Please Re-verify your K Y C follow the link and Update - <URL>,smishing_imc25
+spam,Notification. Dear Consumer Your Electricity power.will be disconnected. <DATE_TIME> at <DATE_TIME> from electricity office. because your <DATE_TIME> bill .was not update. Please immediately contact with our electricity officer <DATE_TIME> Thank you.,smishing_imc25
+spam,KYC update is due for HDFC account! please update it by clicking <URL> else your account will be blocked thanks.,smishing_imc25
+spam,Dear Customer your 'S.B.I' NET BANKING Account will be Blocked by <DATE_TIME> Please Update Your Pan card now visit the link<URL> thank you,smishing_imc25
+spam,Dear SBI customer your account has been BLOCKED due to KYC is pending. Immediately call to BANK <US_BANK_NUMBER> and open your account Thank you SBI,smishing_imc25
+spam,Dear Coustmer your HDFC Account will be blocked please update your PAN CARD immediately given via link <URL>,smishing_imc25
+spam,Dear SBI user your SBI Account will be Block Today Please click on the link and update your PAN no. immediately-,smishing_imc25
+spam,Dear Electricity Customer Your Electricity Power will be disconnected <DATE_TIME> at <DATE_TIME> from Electricit.y office becaus'e your <DATE_TIME> bill.was not update. Please contact immediately' office <PHONE_NUMBER> Thank you',smishing_imc25
+spam,Dear Customer Your ELECTRICITY POWER Will Be DISCONNECTED .TONIGHT at <DATE_TIME> From ELECTRICTY <URL>cause Your <DATE_TIME> <NAMED_ENTITY>. Please Immediately CONTECT With Our EIECTRICITY Officer. <DATE_TIME> .Thank You,smishing_imc25
+spam,Dear HDFC User Your HDFC account will be deactivated <URL>ease click on the Link below and update PAN card immediately,smishing_imc25
+spam,Dear customer your sbi YONO account will be suspended by <DATE_TIME> please update your pan card now visit the link https://,smishing_imc25
+spam,Dear consumer Your electricity's will be disconnected <DATE_TIME> at 9.30pm because your <DATE_TIME> bill not updated. Please Contact electricity's officer <DATE_TIME>,smishing_imc25
+spam,Dear user your S.B.I Netbanking A/C will be Hold <DATE_TIME> please update PAN Card click the link,smishing_imc25
+spam,Dear Customer Your <NAMED_ENTITY> Has Been Pending. Please Call. <PHONE_NUMBER>. Customer Care no. Immediately. Your Sim Will Deactivate Within <DATE_TIME>. JIO Team !!,smishing_imc25
+spam,Dear SBI user your A/C will be suspended <DATE_TIME>. Please update your pan card click here link <URL>,smishing_imc25
+spam,DEAR Customer SBI yono USER your A/C will be blocked <DATE_TIME>. Please update your PAN CARD number <DATE_TIME> is last date Click here link,smishing_imc25
+spam,Dear Customer your 'S.B.I!' NET BANKING Account will be Blocked by <DATE_TIME> Please Update Your Pan card now visit the link <URL>,smishing_imc25
+spam,Dear consumer Your electricity power connection will be Disconnected <DATE_TIME>. Because your <DATE_TIME> bill was not updated please immediately call our electricity officer Mr <NAMED_ENTITY> of power would like to clarify that although we encourage our consumer's to always keep updated. Now you update your bill by just calling our electricity helpline number : CALL NOW. <PHONE_NUMBER> Follow our official social media accounts @ministryofpower on twitter facebook instagram and <LOCATION>.,smishing_imc25
+spam,Dear customer your jio 'SIM' documents has been Expired <DATE_TIME>. please call customer care no <PHONE_NUMBER> immediately your <NAMED_ENTITY> 'SIM' blocked within <DATE_TIME> thank you. <NAMED_ENTITY>,smishing_imc25
+spam,Dear SBI USER A/C will be blocked Updated PANCARD Verify login <NAMED_ENTITY> with <NAMED_ENTITY> hare,smishing_imc25
+spam,Dear user your HDFC Netbanking Account will be Closed <DATE_TIME> please update your PAN Number click here <NAMED_ENTITY> Thank You,smishing_imc25
+spam,Dear user your HDFC bank Account will be suspended ! <DATE_TIME> please update your PAN CARD click here thank you!,smishing_imc25
+spam,Dear c𝚞stomer your (SIM) use Document has been expired <DATE_TIME> .please call customer care number <UK_NHS> immediately. your(SIM)will be blocked <DATE_TIME>. Thank you <NAMED_ENTITY>.,smishing_imc25
+spam,DEAR Customer your S.B.I A/C will be blocked <DATE_TIME> please update your PAN follow the <URL>,smishing_imc25
+spam,User Your H.D.F.'C_Netbanking A/C has been BLOCKED. <DATE_TIME> Update Your PAN:Card <URL> here,smishing_imc25
+spam,Dear customer your hdfc-bank netbanking. And A/C will be block <DATE_TIME>. Please update your Pan card now click here <URL>,smishing_imc25
+spam,Ola Money Legal department. Please make the payment. You taken <DATE_TIME> from company without any intimation. Legal has been started against you. You will be punishable for false commitment we have mail your legal documents (Pan card) to the legal department. Your file is in legal process and your bank account will be <LOCATION> within <DATE_TIME>. If anything happens with you and your legal document (Pan card) it's full of your responsibility. Sorry to say you that we have started call on your all reference numbers. now we are going to call your refrence.,smishing_imc25
+spam,Dear candidate This is glad to inform you form our HDFC BANK LTD we have hiring for the CASHIER DATA ENTRY OPERATOR HR ASSISTANT GENERAL MANAGER. The information given below Work Experience Required Freshers /Experience CTC offered 3.20-4.20 CTC - Job Location PAN INDIA plz call <NAMED_ENTITY>,smishing_imc25
+spam,DEAR SBI Y0N0 USER Your A/c- will be blocked <DATE_TIME> update PANCARD for KYC verify <URL>count with NetBanking login click <URL>,smishing_imc25
+spam,Dear user Your SBI YONO ACCOUNT Will Be Blocked <DATE_TIME> please update your ...,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C will be Suspended todey update PANCARD for KYC varify Your account for login With Net banking click,smishing_imc25
+spam,Hello [redacted] Transaction successfully done of Rs.99860/- into Your Rummy Account on <DATE_TIME>. Withdraw it now.,smishing_imc25
+spam,Dear Customer Your HDFC Credit Card Rewards Points Worth Rs.4987 will expire <DATE_TIME> Kindly Redeem your points in Cash Click here <URL>,smishing_imc25
+spam,DEAR SBI YONO USER Your A/C will be Suspended <DATE_TIME> update PANCARD for KYC verify your account login with NetBanking Click'hear,smishing_imc25
+spam,Dear User Your HDFC NetBanking.will be Suspended <DATE_TIME> Please update your PAN Card No Click here Link <URL>,smishing_imc25
+spam,I am khusboo from HDFC bank Documents.. 👉 Pan card 👉 Aadhar card 👉 Passport size photo 👉 <DATE_TIME> latest credit card statement Send me these all documents,smishing_imc25
+spam,SBI yono user your A/C will be blocked <DATE_TIME> update PAN NUMBER for EKYC click here,smishing_imc25
+spam,Dear Customer your Paytm A/C will be blocked <DATE_TIME> due To incomplete kyc 10 min click here link <URL>,smishing_imc25
+spam,Dear User Your SBI ACCCOUNT Will Be Block <DATE_TIME>. Please Update Your PAN Card <URL> on the link,smishing_imc25
+spam,Dear user your Hd fc account will be suspended <DATE_TIME> please update your pan details click here <URL> Thank You,smishing_imc25
+spam,Dear sbi user Dear Your SBI YONO ACCOUNT Will Be BLOCKED Today Update Your aadhar pan Card UPDATE Click link: <URL> Thank you sbi.,smishing_imc25
+spam,Dear customer your Paytm kyc has been suspend to verify your kyc click in link and login your payTM <URL>,smishing_imc25
+spam,Good News Transaction successfully done of Rs.98650/- into Your Rummy Account on <DATE_TIME>. Withdraw it now.,smishing_imc25
+spam,Mudra Yojana 2023 - Rs.<US_DRIVER_LICENSE> is ready to sanctioned - Verify your mobile number and check Loan eligibility in <DATE_TIME>!,smishing_imc25
+spam,Dear IPPB User Your INDIA POST PAYMENT BANK Account will be blocked <DATE_TIME>. Kindly Update Your Pan No. immediately via link-<URL>,smishing_imc25
+spam,Dear SBI user Your SBI YONO account has been blocked <DATE_TIME> please update your PAN Card Immediately by link <URL> SBI TEAM,smishing_imc25
+spam,DEAR USER Your HDFC Netbanking will be Block <DATE_TIME>. Click on the link to update your PAN no. <URL>way <URL> DEAR USER Your HDFC Netbanking will be Block <DATE_TIME>. Click on the link to update your PAN no. <URL>way <URL>,smishing_imc25
+spam,Dear Customer your SBI BANK ACCOUNT Will Suspend Re-verify KYC Updated your ACCOUNT follow the link <URL> sbibank Team Thank you,smishing_imc25
+spam,Dear Customer HDFC A/C will be block <DATE_TIME> please update your pan immediately Follow the link https://,smishing_imc25
+spam,Dear User Your HDFC-NetBanking A/C Will be Block <DATE_TIME> Update Your PAN Card <URL> here <URL> Dear User Your HDFC- NetBanking A/C Will be Block <DATE_TIME> Update Your PAN Card <URL> here <URL>,smishing_imc25
+spam,<NAMED_ENTITY> Your A/C Will be Blocked Some <DATE_TIME>. please update your PAN CARD Click here link.,smishing_imc25
+spam,hello Your car loan EMI still pending We are trying to contact you but o response by your side . please pay <DATE_TIME> and send payment proof for update. otherwise your case will auto refer to field team and team will visit to your reg. address . NOTE -: Delay of payment will effect your cibil score and it shows red flag on your PAN number.,smishing_imc25
+spam,['Dear HDFC UserYour A-C will be suspended please update your pancard IMMEDIATELY click <URL>' 'Dear HDFC UserYour A-C will be suspended please update your pancard IMMEDIATELY click <NAMED_ENTITY>],smishing_imc25
+spam,['Dear User Your SBI-YONO A/C has been Blocked <DATE_TIME> Update Your PAN Card <URL> here link' 'User Your H.D.F.C_Netbanking A/C has been BLOCKED. <DATE_TIME> Update Your PAN:Card <URL> here'],smishing_imc25
+spam,Dear HDFC User Your HDFC account will be blocked <DATE_TIME>. Please click on the link given below and update PAN number immediately.,smishing_imc25
+spam,Dear user your HDFC Netbanking A/C will be blocked <DATE_TIME>. Please update PAN CARD Immediatelly. <URL>,smishing_imc25
+spam,Important notice from the official please pay attention ! ! ! ! Hello dear customer your Easy Money loan is due <DATE_TIME>!!! Please repay in time to avoid overdue overdue we will contact your family. Maintaining a good credit repayment rating will help you get higher loan amounts and better deals. Now we are just kindly contacting you without notifying other emergency contacts please complete the loan kindly. Easy Money link: <URL>,smishing_imc25
+spam,Now our company offer online part-time job that only needs to watch the YouTube video about 10-20 seconds give a LIKE SUBSCRIBE the YOUTUBE . Each YouTube is 50rs and this is just a task for new hires. After you become a regular employee you can earn at least 2000 to 30000 Rupees a day using mobile devices in your free time.,smishing_imc25
+spam,Dear Customer Your electricity will be disconnected. <DATE_TIME> at <DATE_TIME> Your <DATE_TIME> bill was not update. Call electricity office Immediately'y <PHONE_NUMBER>.,smishing_imc25
+spam,Dear consumer your Electricity Power will be Disconnected. <DATE_TIME> at <DATE_TIME> as your <DATE_TIME> bill is not updated Pls call our helpline <DATE_TIME> for-enquiry,smishing_imc25
+spam,Hi [Name] Transaction Successfully done of <NAMED_ENTITY> to your Rummy account on date 15 Feb Withdraw it now.,smishing_imc25
+spam,Dear cüstomer your Electricìty will be dis-connected <DATE_TIME> 9.30pm <DATE_TIME> bll not update Please Call Electricity Customer Caré <DATE_TIME>,smishing_imc25
+spam,Dear SBI User Your yono NetBanking ACCOUNT will be blocked <DATE_TIME>. Please submit your PAN Card right now Click here <URL>,smishing_imc25
+spam,(MEESHO company)Dear Customer You are winner of Meesho company online shopping . You win 2nd prize (Tata nexon) Four wheeler Car marketing amount Rs-<US_DRIVER_LICENSE>/- <DATE_TIME> Registration service <URL>.1950/-deposit. Contact no:- <UK_NHS>. GM no=<PHONE_NUMBER>,smishing_imc25
+spam,HDFC BANK PERSONAL LOAN Rate of interest starts at 10.30% within 24hrs Disbursement No locking period No hidden charges To apply Call <PHONE_NUMBER>,smishing_imc25
+spam,DEAR HDFC Netbanking will be Blocked <DATE_TIME> Please click on the link to update your Pan_Card no .immediately-<URL>,smishing_imc25
+spam,Dear Customer Your Jio SIM Document Verification is Pending Please Call Our Customer No <PHONE_NUMBER> your Service Will Be Blocked Within <DATE_TIME><URL>ll immediately,smishing_imc25
+spam,Dear Customer your HDFC NET-BANKING Account Will be Blocked Today Please Update,smishing_imc25
+spam,Your HDFC Bank Credit card Reward point Rs 6000 expired <DATE_TIME>. kindly deposit your point into cash by click here,smishing_imc25
+spam,DEAR CUSTOMER CONGRATULATIONS IN FLIPKART COMPANY YOUR SECOND LUCKY WINNER TATA NEXON CAR CONTACT FOR=<PHONE_NUMBER> WHATSP <URL>MBER=<PHONE_NUMBER>,smishing_imc25
+spam,Dear User Your HDFC NetBanking will be Suspended. Today Please Update Your Pan Card no Click here link,smishing_imc25
+spam,Dear HDFC Customer Your HDFC Account has been Blocked Due to KYC please Update Pan-Card by link,smishing_imc25
+spam,Dear Customer Your HDFC Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now,smishing_imc25
+spam,HDFC Bank : Dear Customer Your Bank Account will be blocked <DATE_TIME>. Please Update your KYC click to link - https://,smishing_imc25
+spam,HDFC Bank : Dear Customer Your Bank Account will be blocked <DATE_TIME>. Please Update your KYC click to link - <URL> HDFC Team,smishing_imc25
+spam,Dear customer your H.D.F.C Bank account will be Blocked by <DATE_TIME> please update your PAN card click to link <URL>,smishing_imc25
+spam,Dear Customer Your Hdfc Bank A/C will be Suspended <DATE_TIME> please Update Your PAN-Card Click Here link,smishing_imc25
+spam,HDFC bank:Dear customer your Bank account will be blocked <DATE_TIME> please update your PAN card click to link. <URL> Thank you,smishing_imc25
+spam,Dear Customer? Your H.D.F.C NET BANKING? Account? Will be Suspended? Today Please Update Your PAN CARD Click here to link,smishing_imc25
+spam,Dear Customer Your HDFC Bank Account has been Suspended Today Please <NAMED_ENTITY> Here Link,smishing_imc25
+spam,Dear Customer Your HDFC Netbanking A/C will be blocked <LOCATION>,smishing_imc25
+spam,Dear user your hdfc bank Account will be blocked! <DATE_TIME> ple,smishing_imc25
+spam,Dear User Your HDFC Bank Account will be Suspended! <DATE_TIME> p,smishing_imc25
+spam,Dear consumer your electricity Power willbe disconnected,smishing_imc25
+spam,Dear HDFC user Your HDFC Netbanking will be Suspended <DATE_TIME>,smishing_imc25
+spam,Dear customer your HDFC A/C will be block <DATE_TIME> due to inco,smishing_imc25
+spam,Dear HDFC user your HDFC account we bill be suspended <DATE_TIME>,smishing_imc25
+spam,Dear customer HDFC netbanking has been blocked please upda,smishing_imc25
+spam,Dear Customer your HDFC Account has been blocked <DATE_TIME> please Update Your PAN CA...,smishing_imc25
+spam,Dear customer Your SBI BANK account has been blocked. Please update your KYC in cl...,smishing_imc25
+spam,Dear SBI user\nYour YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number <URL> SBI Team,smishing_imc25
+spam,Dear HDFC user your bank account will be blocked. pls Reupdate your PAN card and AA...,smishing_imc25
+spam,Dear HDFC user Your HDFC NetBanking Account will be blocked Today Please click on...,smishing_imc25
+spam,Dear User Your SBI Net banking A/C will be Suspended <DATE_TIME> please update...,smishing_imc25
+spam,Dear SBI user your Net Banking account will be suspended. please u...,smishing_imc25
+spam,"Dear user your \""PAYTM\"" account will be blocked within 3 <URL>ease update...",smishing_imc25
+spam,Dear Customer Your Electricity Power will be disconnected...,smishing_imc25
+spam,Dear HDFC USER Your Account Will be block <DATE_TIME> due to incomplete kyc please open link...,smishing_imc25
+spam,Dear Customer your HDFC Account will be blocked <DATE_TIME> please update your PAN CARD...,smishing_imc25
+spam,Dear customer your HDFC Account has been blocked <DATE_TIME> please update your Pan card h...,smishing_imc25
+spam,Dear Customer Your HDFC Netbanking A/C will be blocked <DATE_TIME> please update your PANCA...,smishing_imc25
+spam,Dear customer your Electricity will be dis-connected <DATE_TIME> previous month bl...,smishing_imc25
+spam,DEAR SBI Coustomer Your Y0N0-SBI A/C Has Been Blocked Due To Kyc…,smishing_imc25
+spam,Dear customer your SBI bank account has been suspended for KYC. Please...,smishing_imc25
+spam,Your HDFC Netbanking will be Block <DATE_TIME>...,smishing_imc25
+spam,Dear customer your HDFC Netbanking Will be blocked <DATE_TIME> please. Click here link to...,smishing_imc25
+spam,Dear customer your sbi YONO account will be suspended by <DATE_TIME> please update your...,smishing_imc25
+spam,Sir Thanks for your help. I shall get it done from sbicard office. You have not sent your official identity card. Otherwise send your aadhar no. for verification,smishing_imc25
+spam,"Dear Customer Your Debit CardXXXXXXXXXXXXXXXXXXXXXXHas been Suspended <DATE_TIME> due to wrong Date of birth verified in your bank A/c, for Reactive your Card please update Fully Kyc, immediately by online visiting click link below:- <URL> or please contact <DATE_TIME> Regards:-SBI",smishing_imc25
+spam,"Congrats Dear, Your Loan Amount Of XXX999 Has Been Approved. Complete Process Now",smishing_imc25
+spam,Your kyc has been updated successfully in paytm wallet 1000 you cashback click link,smishing_imc25
+spam,"Your KYC has been updated success-fully in your <LOCATION> wallet, you will get 1100 cashback. To get cashback click here link",smishing_imc25
+spam,Your A/C can be credited with Rs.<PHONE_NUMBER>. Enter your details & check now,smishing_imc25
+spam,Your A/C XXXXXXXX6596 can Be credited with <NAMED_ENTITY>. Check Now! <URL>,smishing_imc25
+spam,Your A/C no. XXXXXXXX6596 can be credited with Rs.<US_DRIVER_LICENSE>. Check Now,smishing_imc25
+spam,"<NAMED_ENTITY>, Your A/C XXXXXXXX4598 Can Be credited with Rs.<US_DRIVER_LICENSE>. Check Now - <URL> T&C*",smishing_imc25
+spam,Welcome to paytm payment bank your kyc done successful in your wallet get 1000 kyc cashback click in link and login your paytm,smishing_imc25
+spam,"Hi, Ref ID. <DATE_TIME>/Dxxx62. You are selected for Business Loan of uto Rs.86945. Click the link to check your LoanAmount >> <URL>",smishing_imc25
+spam,"Congratulations Dear, Your ICICI Credit Card Can be Yours Check Status :",smishing_imc25
+spam,state Bank of India debit card has been blocked for blocking charge rs 5000 online purchase form RBI group per GST service using debit card from RBI group in GST service,smishing_imc25
+spam,"Congratulations, Your KOTAK A/c xxxxx5632 has been Generated Check Now",smishing_imc25
+spam,"Hello, Santaji here HDFC BANK Personal loan department. You having preapproval personal loan offer. If you having requirements call me this number. Thanks nd regard",smishing_imc25
+spam,"Congratulations Dear, Your <DATE_TIME> Credit Score xxxxxx2569 has been Generated Check Details",smishing_imc25
+spam,Dear Paytm Customer your KYC has been suspended. Paytm office PH <PHONE_NUMBER> Call Immediately. Your account will block with in <DATE_TIME> Thank you Paytm Team,smishing_imc25
+spam,PAYTM YOUR WRWILL HILD PAYTM SOMETIME COM PLETE YOUR PAYTM KYC PAYTM OFFICE PH <PHONE_NUMBER>,smishing_imc25
+spam,Dear customer your kotak Mahindra bank A/C will be suspend complete your KYC click here link for submit your details <DATE_TIME>,smishing_imc25
+spam,"Dear customer your kotak Mahindra Bank account has been suspended please update your KYC (10 mint,s ) click here link",smishing_imc25
+spam,Dear PAYTM User Your PAYTM A/ C K.Y.C Has Been Expired Call immediately For Verification A/c Will Be Blocked Within 24hr PAYTM OFFICE PH,smishing_imc25
+spam,"Dear Customer Your (ATM-DEBIT) CARD Has been BLOCKED For SECURITY REASONS. Apply for New EVM CHIP Card or ACTIVATION, <DATE_TIME>, <DATE_TIME>,",smishing_imc25
+spam,Dear Customer your PAYTM Account is going blocked <DATE_TIME> due to not complete full(K-Y-C) please contact immediately with PAYTM team <PHONE_NUMBER> Thank you,smishing_imc25
+spam,Dear customer your kotak Mahindra bank account has been suspended update your account 10 min click here link update your account,smishing_imc25
+spam,Dear IPAYTM Customer your IPAYTM Account well be KY'C 60% Immediately 40% Paytm kyc now <URL> /<URL>c Thank your IPAYTM Team.,smishing_imc25
+spam,Dear customer your [REDACTED] account has been suspended update your account 10 min click here link update your account,smishing_imc25
+spam,Dear customer your K0tak Mahendra bank A/C will be suspend K.YC update your A/C immediately <DATE_TIME> click here Link <URL> thank you,smishing_imc25
+spam,"Dear user, Your P A T Y M Documents has been expired <DATE_TIME>. Call helpline no. <PHONE_NUMBER> immediately. Your a/c will deactivated within <DATE_TIME>. Thank you.",smishing_imc25
+spam,"Congratulations Dear Customer You Have Won The Prize Of 25,00,000 By KBC Department Please Collect Your Prize Urgently By Follow The Company Rule's &Regulations State Bank of India Name <NAMED_ENTITY> Only WhatsApp Number <UK_NHS> Your Lottery Number3122",smishing_imc25
+spam,Dear Customer your Kotak Mahindra Bank A/C has been suspended please Updated your KYC Immediately (10 mint's ) Click Here Link <URL> kotak bank,smishing_imc25
+spam,Dear Customer Your (ATM-DEBIT) CARD Has been BLOCKED For SECURITY REASONS. As Per RBI New RULES. Activate Your Card.,smishing_imc25
+spam,Dear Customer Ur PayTM KYC Has been expired <URL>ease call Customer care no <PHONE_NUMBER> immediately. Ur PayTM Account blocked within <URL>ank YOU,smishing_imc25
+spam,Your Business loan request has been accepted. Check your loan amount.,smishing_imc25
+spam,Congrats your A/C No. XXXXX can be Credited with Rs. 500 Verify your Email Id and <NAMED_ENTITY> now,smishing_imc25
+spam,"Hello Dear, <NAMED_ENTITY> selected_under BusinessLoan_Yojana of Rs. 69,85000. Verify your details >> <URL> Loan for existing Business only!",smishing_imc25
+spam,Congratulations your PAYTM A/C No. XXXXX can be Credited upto Rs. 5000 Register now,smishing_imc25
+spam,Dear customer your wallet kyc verification done successful get your cashback activated Rs 1205 receive click here link and login your paytm.,smishing_imc25
+spam,Dear SBI user your SBI YONO Account will be block <URL>ease click here link update your PAN CARD Number. Thank you,smishing_imc25
+spam,Dear customer your SBI A/C has been Suspended. please update your KYC Click here link submit your details <URL>,smishing_imc25
+spam,Dear customer your HDFC Bank A/C will be KYC suspended please complete your KYC click here to open link -<URL>,smishing_imc25
+spam,Dear customer Your SBI Bank Account has been Blocked Plz Update your Document visit SBI website Click here to Update by Net Banking,smishing_imc25
+spam,Dear SBI Customer Your SBI Saving Account & Debit Card Will Be Block on <DATE_TIME>. Due To Incomplete KYC To Reactivate Your Account & Debit Card Please Update Your Full KYC In Your Bank Account Immediately Kindly Please Visit Below The Site.,smishing_imc25
+spam,"Dear, Customer Your State Bank of india Account Will be Suspended! Please Re KYC Verification Update Click here link <URL> Thank you",smishing_imc25
+spam,Dear SBI user your SBI YONO Account has been blocked please update your PAN CARD click here to login your net banking update your PAN number,smishing_imc25
+spam,Dear customer your SBI A/C has been deactivated please update your kyc form visit the link and submit details,smishing_imc25
+spam,"Dear Customer, Your PAYTM KYC has expired. Your PAYTM will be blocked within <DATE_TIME>. Please contact PAYTM OFFICE PH <DATE_TIME>",smishing_imc25
+spam,"Your Acct <US_DRIVER_LICENSE> is Credited with Rs 46,370 on <DATE_TIME> <NRP>:INF*INTF*23250. Install & Verify details to Receive amount.",smishing_imc25
+spam,Dear Customer Your SBI BANK Account KYC has been expired please update your account verification link click here to link,smishing_imc25
+spam,Dear Customer Your SBI YONO A/C has been suspended Please update your PAN card Via given link <URL>,smishing_imc25
+spam,Dear customer your SBI Net Banking account has been blocked please check your A/C details click here to login your net banking,smishing_imc25
+spam,"Dear Customer, Your SBI A/C will be blocked <DATE_TIME>.Update your PAN CARD to verify your a/c login netbanking for <URL> here website",smishing_imc25
+spam,Dear customer your Paytm wallet KYC has been suspended please update your KYC click link and activate your Paytm wallet,smishing_imc25
+spam,Dear customer your STATE Bank A/C will be suspended. Please update your KYC immediately click here link <URL>,smishing_imc25
+spam,Dear Customer your SBI Net banking account will be Suspended update your document's immediately click here,smishing_imc25
+spam,"Dear SBI User's, Your SBI ACCOUNTS Will Be Block <DATE_TIME>, Due To Incomplete KYC For The Update PAN CARD Follow The Link",smishing_imc25
+spam,Dear customer your SBI Bank account has been suspended for KYC please complete your KYC 10 min immediately click here link,smishing_imc25
+spam,Dear Customer your SBI BANK KYC has been Suspended Please <NAMED_ENTITY> immediately Click the link <URL>,smishing_imc25
+spam,Dear Customer Your State Bank of India A/C will be suspended Please re-verify your KYC details. Click on link for KYC update <URL>,smishing_imc25
+spam,"Dear, Customer Your State Bank of india Account Will be Suspended! Please Re KYC Verification Up-date Click here link https://",smishing_imc25
+spam,Dear customer your IndusInd Bank account has been blocked please update your KYC verification secure login link click here to link <URL>,smishing_imc25
+spam,"Dear, Customer Your HDFC Bank Account Will be Suspended! Please update your re-kyc click here link. <URL> Thank you",smishing_imc25
+spam,"Dear Customer, Your application ID RRN/567/xxx67 has approved for MSME Business loan. Complete your pending details - <URL>",smishing_imc25
+spam,Dear customer your <LOCATION> has been suspended verify your KYC click in link and login to Paytm <URL> Call our customer service <PHONE_NUMBER>,smishing_imc25
+spam,MSME Business loan Ref. No. is LN57-121Z62-XXX6 Generated successfully. Verify your details Now -,smishing_imc25
+spam,Dear Customer your SBI bank account has been suspended for Verification please complete your KYC By click here link <URL>,smishing_imc25
+spam,Dear customer your account has been blocked due to KYC Update within <DATE_TIME>. Please contact customer care <DATE_TIME> to continue your <URL>ank you,smishing_imc25
+spam,Dear Customer Your SBI YONO Verification is Pending <DATE_TIME>. Your <NAMED_ENTITY> is Going To Blocked After Some Time Kindly Please Update Your Pan Card Please Click This Link For Update,smishing_imc25
+spam,"Dear, Customer Your SBI A/C has been suspended. Please update your KYC immediately. Click here website,",smishing_imc25
+spam,Dear A/c Holder Your SBI Bank Account will be Blocked Update your Document Now visit SBI website <URL> Update by Net Banking,smishing_imc25
+spam,Dear A/c Holder Your SBI Bank Documents has expired A/ c will be Blocked your updete Document by Net Banking visit,smishing_imc25
+spam,"Congratulations! Rs. 72,16,850/- has been credited in your bonus account Check Balance",smishing_imc25
+spam,Dear customer your SBI A/C has been suspended please KYC update With PAN CARD click here to login your net banking update,smishing_imc25
+spam,Dear Customer Your SBI ATM Card and Account Has been blocked and hold Your Amount Please <NAMED_ENTITY> Contact Customer care Number <PHONE_NUMBER> To Continue Your Service <URL>,smishing_imc25
+spam,Dear SBI customer your YONO account has been suspended please update your account <DATE_TIME> is last date click here,smishing_imc25
+spam,Dear customer your SBI Bank account KYC has been suspended please complete your KYC in <DATE_TIME> immediately click here link <URL> Th...,smishing_imc25
+spam,Dear Customer Your SBI A/C will be block <DATE_TIME> update your PAN CARD to verify your account. login netbankig for KYC click hear the link.,smishing_imc25
+spam,DEAR SBI CUSTOMER YOUR SBI YONO ACCOUNT & DEBIT CARD WILL BE BLOCK ON <DATE_TIME> FOR <DATE_TIME> PLEASE UPDATE YOUR PAN CARD NUMBER IMMEDIATELY KINDLY PLEASE VISIT BELOW THE LINK <URL>,smishing_imc25
+spam,Dear AXIS Bank Customer your AXIS Bank savings Account has been Block on 24 hr's To continue your account Please Update your bank account immediately kindly please visit below the link <URL>,smishing_imc25
+spam,Dear SBI customer your account has been blocked and hold your Amount due to KYC Updated within <DATE_TIME>. Please contact customer care <PHONE_NUMBER> thanks for sbi,smishing_imc25
+spam,"Dear customer your SBI A/C KYC has been not completed, <URL>plete your kyc Click here link submit your details",smishing_imc25
+spam,Dear Customer Your State Bank of India A/C will be suspended. Please update your KYC details immediately. Click here link,smishing_imc25
+spam,Congratulations..!! Your Loan Amount for Rs.90000.00 is Successfully Approved Check Your Loan Status,smishing_imc25
+spam,Dear Customer your Paytm KYC has been suspended. Please update your Paytm Video KYC click here link -,smishing_imc25
+spam,"Dear customer, Your State bank of india account has been suspended. Please Aadhaar card update in your account click here link - <URL>",smishing_imc25
+spam,"Dear Customer, Your IDFC Bank Account has been suspended. Please Update Your KYC contact customer service <PHONE_NUMBER> Immediately. To update Your KYC click here link",smishing_imc25
+spam,Dear customer's your state Bank of India A/C will be suspended. Please update your KYC immediately click here link,smishing_imc25
+spam,Dear customer your Punjab national Bank A/C has been blocked due to KYC verification please contact with us-<UK_NHS> Thank you,smishing_imc25
+spam,"Dear customer, Your SBI BANK KYC has been Suspended Please complete your KYC <URL> the link",smishing_imc25
+spam,Dear SBI user Your SBI YONO And Sbi Account will be blocked within <DATE_TIME> please update your PAN CARD NUMBER by clicking the link Thank you SBI,smishing_imc25
+spam,"Small cash Hello, how come your loan has not been paid off? Please pay off the loan <DATE_TIME>. If we do not receive your repayment before <DATE_TIME>. We will notify your family and friends and upload your information to the national blacklist. In the future, all your loans will be deemed invalid, and no loan company or bank will support you. After the repayment is successful, you can borrow again, and the loan amount will increase to 10000-15000. At the same time, the loan days increase Small cash App download address:",smishing_imc25
+spam,MY Dear Customer Your <NAMED_ENTITY> bank Accounts KYC has been suspended please update your KYC click in link and activate your icic bank account,smishing_imc25
+spam,Dear SBI user your SBI Bank Account KYC will be suspend <DATE_TIME>. Please click here link to Update your PAN CARD Number. <URL> Thank You SBI.,smishing_imc25
+spam,"Dear, Customer Your SBI Account Will be Suspended! Please Re KYC Verification Update Click here",smishing_imc25
+spam,Dear Bank of maharashtra customer your accounts will be suspended on <DATE_TIME> To Reactivate your accounts Please visit below the links,smishing_imc25
+spam,ICICI Bank Dear customer your Account ATM card has been Blocked Unblock Account ATM card please follow the link <URL>,smishing_imc25
+spam,Dear customer your SBI Bank account has been suspended please complete your KYC in <DATE_TIME> immediately click here link <URL> .Thank you,smishing_imc25
+spam,Dear Customer your idfc Bank Account Will Be Suspended Palase Running Continue Re Activate A/C Click here link,smishing_imc25
+spam,Dear Indusind Bank user your Account will be block <DATE_TIME>. Please complete your KYC click here link update your PAN CARD Number.,smishing_imc25
+spam,"Dear customer, Your SBI account has been blocked. Please update your KYC in click here link-",smishing_imc25
+spam,"Dear Customer, Your STATE BANK OF INDIA A/C has been suspended. Please verify your KYC details on the link given below <URL>",smishing_imc25
+spam,"Dear, Customer Your SBI A/C will be suspended. Please update your KYC immediately. Visit link below",smishing_imc25
+spam,Dear SBI Customer Your Account Has-been (BLOCKED) Due to KYC Update Within 24Hour. Please Contact Customer Care <PHONE_NUMBER> to Continue Your Service. Thankyou,smishing_imc25
+spam,Dear customer Your KOTAK MAHINDRA BANK A/C be close within <DATE_TIME>'s please complete your KYC please click on link,smishing_imc25
+spam,Dear Customer your SBI BANK A/C has been Suspended due to Re-verify KYC Updated by using this link <URL> Thank you,smishing_imc25
+spam,Dear SBI Customer Your SBI Account has been permanently suspended due to not complete your <DATE_TIME> closing verification please complete your verification within <DATE_TIME> with your Pan card by visiting the link. Click below the link.,smishing_imc25
+spam,"PAY,TM Dear PAY,TM user your paytm eKYC Has been Exp-ired call immediately for verification well be blocked within <DATE_TIME> PAY,TM OFFICE PH <US_BANK_NUMBER>",smishing_imc25
+spam,"DEAR USER, SBI A/C will be blocked <DATE_TIME> update your PANCARD for KYC erify your account login. NetBanking KYC <URL> here link <URL>",smishing_imc25
+spam,"['Dear user your hdfc Bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here to link and update <URL> Thank you.', 'Dear user your hdfc Bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here to link and update <URL> Thank you.']",smishing_imc25
+spam,Dear customer your SBI Bank account is Blocked due to Incomplete KYC plz Complete your KYC to call immediately <DATE_TIME>. Team SBI.,smishing_imc25
+spam,"Dear customer, Your SBI account has been blocked. Please update your KYC in click here link – <URL>",smishing_imc25
+spam,"Dear SBI User, Your A/C will be Blocked <DATE_TIME>, Up-date your Pan Card, for KYC. Verify your account with Net-Banking click here <URL>",smishing_imc25
+spam,"Dear user your, HDFC bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here <URL> thank you!",smishing_imc25
+spam,"DEAR SBI USER, Your A/C will be blocked today.update your PANCARD for <URL>rify your account login NetBanking kyc upload Click here.",smishing_imc25
+spam,Dear HDFC customer your bank Account will be blocked! <DATE_TIME> so please update your PAN CARD click here <URL> thank you.,smishing_imc25
+spam,"Dear Customer your ""SBI Net Banking will be deactivated <DATE_TIME>. Please <NAMED_ENTITY> details. Now visit the link <URL>",smishing_imc25
+spam,"Dear SBI User's, Your SBI Y0N0 ACCOUNTS Will Be Block <DATE_TIME> Due To Incomplete KYC, For The Re-Update your PAN CARD, Follow The Link:-<URL>",smishing_imc25
+spam,DEAR CUSTOMER Your Hdfc Account has been blocked <URL>ndly update your pan card <URL>a link-<URL>,smishing_imc25
+spam,"Dear Customer Your ICICI BANK Account & Debit Card Will Be Block Within <DATE_TIME> , To Re-activated Your BANK Account Please Update Your KYC Immediately Kindly Download & Install ICICI BANK KYC App Click Here Below Link <URL> By ICICI BANK",smishing_imc25
+spam,Dear User Your SBI Bank Account will be Suspended <DATE_TIME> please update your Document proof Details in Below.,smishing_imc25
+spam,Dear User Your SBI-YONO Account Will be suspended <DATE_TIME> Update Your PAN card <URL> here,smishing_imc25
+spam,Dear Customer Your SBI-YONO Account has been suspended <DATE_TIME> please update your PAN CARD Number Thank you SBI click <URL> Team SBI,smishing_imc25
+spam,Dear Coustmer your SBI Netbanking A/C has been Blocked Today Please update your Pan Number immediately click here on the link.,smishing_imc25
+spam,"Dear Customer Your SBI Bank Net Banking Account Has Been Suspended by <DATE_TIME>. Please update your Pancard, now visit the link.",smishing_imc25
+spam,Dear SBI customer debited INR 4332.00 for chief verification charge from your account and your debit card has been blocked. Thank you for connecting us Contact customer care:<PHONE_NUMBER> Team SBI.,smishing_imc25
+spam,"DEAR SBI Y0N0 USER Your(A/C)will be blocked <DATE_TIME> update your PANCARD for €KYC verify your login with ,NetBanking,Click link, <URL>",smishing_imc25
+spam,Dear SBI user your SBI YONO Account will be blocked <DATE_TIME>. Please click here link to online update your PAN CARD Number.,smishing_imc25
+spam,"Dear customer your sbi account has been block <DATE_TIME>, please open link or Update. Pan number and use continue, Thanks",smishing_imc25
+spam,Dear Customer your SBI BANK Account will be blocked <DATE_TIME> please up-date your PAN CARD click here <URL>,smishing_imc25
+spam,"Dear SBI YONO users, your YONO account will be blocked <DATE_TIME> due to incomplete KYC, for the updating < PAN CARD > number follow link :-",smishing_imc25
+spam,Dear User Your SBI YONO Will be Blocked Update Your pancard immediately Download & Install Kyc app and login click on link,smishing_imc25
+spam,"DEAR SBI YONO USER, Your A/C will be blocked <DATE_TIME> update PANCARD for KYC verify your",smishing_imc25
+spam,Dear User_YOUR_SBI Y0N0 ACCOUNT Will be CLOSE TODAY Due To Incomplete KYC plz Update YOUR PAN_CARD Number Open The Link_,smishing_imc25
+spam,"Dear customer, Your HDFC Bank KYC has been expired. Your account will be blocked in <DATE_TIME>. Please update your KYC in click here link",smishing_imc25
+spam,Dear User Your SBI A/C Will Be Blocked please Update Your PAN Card immedeteli Click on link <URL>,smishing_imc25
+spam,Dear HDFC User Your HDFC Bank account has blocked <DATE_TIME> due to E-KYC failure. update your pan card no. immediately Via-link <URL>,smishing_imc25
+spam,Dear SBI User Your <NAMED_ENTITY> A/ C will be blocked <DATE_TIME> Update Pan-Card KYC with Verify Your Netbanking Click on,smishing_imc25
+spam,Dear A/c Holder Your SBI Bank Documents has expired A/c will be Blocked Update your Document Now click <URL> <URL>,smishing_imc25
+spam,Dear Custumers Your HDFC BANK Account has been Suspended <DATE_TIME> please Update Your Pan Card Number Click here Link,smishing_imc25
+spam,"DEAR SBI USER, Your A/C will be blocked,<DATE_TIME> update. PANCARD for KYC verify your account with NetBanking for kyc Click here in link.",smishing_imc25
+spam,"DEAR SBI YONO USER, Your A/C will be blocked <LOCATION>,update PANCARD for <URL>rify your account login with NetBanking kyc Click here",smishing_imc25
+spam,"DearCustomer,Your Icici CreditCard Reward Points Worth <US_DRIVER_LICENSE> Will Expire By <URL>ndly Redeem Your Points in cash Click here <URL>",smishing_imc25
+spam,[FutureWallet]Your loan is due <DATE_TIME>. Please repay it as soon as possible to avoid high liquidated damages!,smishing_imc25
+spam,"Dear SBI user, Your A/C will be blocked...",smishing_imc25
+spam,Dear SBI YONO User Your SBI YONO account will be Block Today. Please click here the link and Update your PAN CA...,smishing_imc25
+spam,"Hello, your loan is due <DATE_TIME>. In order to avoid unnecessary effects due to overdue, please make sure to pay the loan <DATE_TIME>. Otherwise, you will not be protected by law. Remind you that maintaining a good reputation will help the system evaluate you, and the amount of borrowing again will increase. [Quick cash] Application and download: <URL> After the payment is successful, please upload the proof of payment to the background of the application, thank you.",smishing_imc25
+spam,"Dear SBI Customer Your (DEBIT-CREDIT) CARD Has been BLOCKED For SECURITY REASONS. Apply for New EVM CHIP Card or ACTIVATION, CALL= <PHONE_NUMBER>. <PHONE_NUMBER>",smishing_imc25
+spam,Dear Customers your SBI NET BANKING ACCOUNT Will be Closed by <NAMED_ENTITY> update your PAN card now visit below the link.,smishing_imc25
+spam,Dear SBI User Your SBI Yono Account has been Blocked <DATE_TIME> please Update Your PAN Card number Click here link:-,smishing_imc25
+spam,Dear HDFC Castomar Your HDFC BANK Account has been Suspended <DATE_TIME> please Update Your Pan Card Number Click here Link <URL>ine/heyheyhey,smishing_imc25
+spam,Dear customer your IndusInd Bank credit card account has been suspended please update your KYC details visit the link.,smishing_imc25
+spam,Dear Customer Your SBI YONO account has suspended <DATE_TIME> please update your PAN Card now via link <URL>,smishing_imc25
+spam,"Dear user Your SBI,YONO Account .will be block <DATE_TIME> plz update your PAN Card in <DATE_TIME> immediately Click in link <URL>",smishing_imc25
+spam,Dear user your hdfc Bank Account will be blocked! <DATE_TIME> please update your PAN Card klik to link <URL> thank you,smishing_imc25
+spam,Dear User Your SBI.YONO Account. will be Suspended plz Re Update your PAN card in 10mint immediately Click link,smishing_imc25
+spam,"Dear paytm user, Your Paytm Account will be blocked <DATE_TIME>. To continue please update <NAMED_ENTITY> immediately. Click on the link: <URL>",smishing_imc25
+spam,DEAR SBI USER Your A/C will be blocked <DATE_TIME>. Update your PANCARD for KYC. Update your account login NetBanking KYC upload. Click <URL>,smishing_imc25
+spam,Dear HSBC Customer Your Account Has Been Blocked Due To KYC Update Within <DATE_TIME> Contact Customer Care <PHONE_NUMBER> To Continue Your Service A/cxxxx4006,smishing_imc25
+spam,Dear Customer your HDFC NET BANKING ACCOUNT Will be Suspended <DATE_TIME> please update your PAN card now visit below the link http:// <URL>ine,smishing_imc25
+spam,DEAR HDFC USER Your HDFC Netbanking will be Block t...,smishing_imc25
+spam,"Dear SBI YONO user, Your SBI YONO account will be block <DATE_TIME>. please click here link to update your pan card",smishing_imc25
+spam,Dear Customer your SBI BANK account will be suspended please Re-verify kyc pan card update 10 mint immediately open the link <URL>,smishing_imc25
+spam,Dear SBI Customer Your SBI Y0N0 Account will be Suspended Today Re-Update your PAN CARD Number Click here on tha link:-,smishing_imc25
+spam,Dear sbi yono customer your SBI account will be closed. Please click here link or update your PAN card number thank you.,smishing_imc25
+spam,Dear customer Your SBI YONO A/c and <NAMED_ENTITY> will be block <DATE_TIME>. Please update your documents now. SBI website click <URL>,smishing_imc25
+spam,Dear SBI User Your Net banking ACC0UNT will be blocked <DATE_TIME>. Update your online PAN card click here below the link.,smishing_imc25
+spam,"['Dear Customer Your YONO SBI Account will be blocked <URL>ease Update Your PAN CARD for KYC,Click here Link <URL>', 'Dear Customer Your YONO SBI Account will be blocked <URL>ease Update Your PAN CARD for KYC,Click here Link <URL>']",smishing_imc25
+spam,Dear HDFC User your Bank Account has Blocked <DATE_TIME>. Please Update your Pan Card no. Immediately via link,smishing_imc25
+spam,"Dear user your SBI account will be blocked <DATE_TIME> due to incomplete KYC, For the updating PAN CARD no. follow link:- <URL> Thanks.",smishing_imc25
+spam,"Dear SBI user, your YONO ACCOUNT will be BLOCKED <DATE_TIME> due to incomplete KYC, click on the link to update your PAN CARD details",smishing_imc25
+spam,Dear SBI user your SBI YONO Account will be Hold <DATE_TIME> please click here on the link update your PAN CARD Number Thank,smishing_imc25
+spam,"Dear SBI User Your Yono Account will be blocked <DATE_TIME>, due to incomplete KYC,Please open link and update your PAN CARD.",smishing_imc25
+spam,Dear user Your SBI. YONO Account will be block <DATE_TIME>. Please update your Pan Card in 10 mint immediately in link,smishing_imc25
+spam,Dear customer Your HDFC Acount has been Blocked <DATE_TIME> please Update Your PAN CARD,smishing_imc25
+spam,Dear Customer Your hdfc A/c E-Kyc is pending <DATE_TIME>. kindly update your Pan card no. Immediately via visiting the link provided.,smishing_imc25
+spam,"The lawyer, Mr. <NAMED_ENTITY>, has been appointed to file an authorization/non-performance complaint case against you in <LOCATION>, <LOCATION>. This may result in <DATE_TIME>’ imprisonment or double fines or both because you fail to clear your dues Rupeek loan. for settlement/payment or visit the nearest Airtel store to pay in cash. Pay online through the [Rupeeking] app:",smishing_imc25
+spam,Dear User Your SBI YONO account will blocked <DATE_TIME> please update your PAN to activate via given link <URL>,smishing_imc25
+spam,"Dear user your SBI account will be blocked <DATE_TIME> due to incomplete KYC, for the updating PAN CARD number. Open on the link thank you",smishing_imc25
+spam,"Dear customer, Your SBI BANK KYC has been Suspended Please Update Your pan Card immediately. Click the link and update <URL> Thanks (SBI BANK)",smishing_imc25
+spam,Dear Canara Bank Customer Your account has been blocked due to KYC Update within <DATE_TIME> please contact customer care <DATE_TIME> to unblock your account Thank you,smishing_imc25
+spam,Dear Customer your Paytm A-C has been suspended <DATE_TIME> please update Pan click here Link<URL>,smishing_imc25
+spam,Dear Customer Your SBI ATM CARD IS Blocked Please Call immediately ATM Office CUSTOMER CARE <UK_NHS> Thank you for Using SBI ATM Card,smishing_imc25
+spam,Dear User Your SBI A/C Will Be Blocked please Update Your PAN Card immdiately Click on link,smishing_imc25
+spam,Dear Customer Your PYTM Account Will be Suspended Re-Verify KYC Update Your Account follow the link <URL> thank you,smishing_imc25
+spam,Dear Customer your SBI Credit card has been blocket <DATE_TIME> Update your pancard immediately Follow the link and update Now <URL>,smishing_imc25
+spam,"Dear sbi user your sbi <NAMED_ENTITY> Ac- count will be block <URL>ease click here"" link update your pan-card number thank YOU sbi.",smishing_imc25
+spam,Dear user your SBI. Netbanking account will be suspended <DATE_TIME> plz update your PAN card click here link,smishing_imc25
+spam,Dear Customer your Paytm Account will be Blocked <DATE_TIME> Please update Your PAN Number immediately click here to link,smishing_imc25
+spam,Your all contact list call start ok sir not pay your loan sir <NAMED_ENTITY> sir app,smishing_imc25
+spam,Dear SBI user your SBI YONO Account will be blocked <DATE_TIME>. Please click here on the link...,smishing_imc25
+spam,Dear SBl user your SBI YONO Account will be block <DATE_TIME>. Please click here link update your PAN CARD Number.,smishing_imc25
+spam,"Dear SBI user, Your <NAMED_ENTITY> Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number.",smishing_imc25
+spam,Dear Customer Your SBI Bank Account KYC has been suspended please click here link to update your AADHAR/ PAN CARD,smishing_imc25
+spam,"['Dear SBI user your SBI YONO Account will be block <DATE_TIME>. Please click here link update your PAN CARD Number. Thank You', 'Dear SBI user your SBI YONO Account will be block <DATE_TIME>. Please click here link update your PAN CARD Number. Thank You']",smishing_imc25
+spam,"Dear SBI YONO user , Your SBI YONO A/C will be block <DATE_TIME> due to incomplete KYC , for the updating PAN CARD number follow link: <URL>",smishing_imc25
+spam,"Dear SBI user, YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number. <URL> Thanks From SBI. Dear SBI user, YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number. <URL> Thanks From SBI.",smishing_imc25
+spam,Dear User your SBI accounts will Be block <DATE_TIME> Please update your pan number Immediately click here to Link <URL> SBI Thank You,smishing_imc25
+spam,DEAR HDFC user your. Net Banking! has been.Blocked. <DATE_TIME> due to E-kyc failure update your! pan card no. immediately via-link <URL>,smishing_imc25
+spam,Dear user HDFC! Your HDFC Bank Account will be suspended. <DATE_TIME> please update your PAN Card! Click here <URL> Thank you,smishing_imc25
+spam,[FutureWallet]Your loan is <URL>pay it as soon as possible to avoid affecting your life!,smishing_imc25
+spam,Dearcustomer ur RBL credit Card points worth Rs 6127 Will expire <DATE_TIME> Kindly Redeeem your points in Cash by clicking on thi link,smishing_imc25
+spam,Dear Customer Your Hdfc Bank account has been suspended on <DATE_TIME>. To Reactivate please visit the below link,smishing_imc25
+spam,Dear sbi user your sbi yono account will be blocked <DATE_TIME> due to incomplete kyc please Update Your pan card online follow the link,smishing_imc25
+spam,Dear User your ICICI NET BANKING Account Will be Suspended by <DATE_TIME> Please <NAMED_ENTITY> visit the link,smishing_imc25
+spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here the link: Thank you SBI,smishing_imc25
+spam,"DEAR SBI USER, Your A/C will be blocked <DATE_TIME>.Login NetBanking Update your PANCARD for <URL> here,<URL>",smishing_imc25
+spam,"Dear customer, Your Paytm account KYC has been Suspended. Please Verify your Pan Card Video KYC follow the link and Update -",smishing_imc25
+spam,Dear User Your SBL Y0NO A/C has been suspending...,smishing_imc25
+spam,Deer user your HDFC bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here <URL> Thank you.,smishing_imc25
+spam,Dear customer Your user S-BI Y0N0 A/C has been suspended <DATE_TIME> Update Your PAN number Click here on the llnk: <URL>,smishing_imc25
+spam,Dear SBI user your SBI Y0N0 Account will be suspended <DATE_TIME>. Please click here link update your PAN CARD Number.,smishing_imc25
+spam,"Dear customer, we regret to inform you that your Kredit Fund loan is overdue. Despite our best efforts to contact you multiple times to request payment, your loan has not been repaid. If you do not pay, it will be considered a serious violation and we will take legal action against you. Worst of all, you will be found as a wilful defaulter, will be convicted of wilfully defrauding the loan, and can bring criminal proceedings under Sections 403 and 415 of the Indian Penal Code (IPC), <DATE_TIME>. Your case will be heard in public and your family, friends, colleagues and leaders will be contacted for hearings. Your reputation will take a huge hit. So please consider this information our last chance to remind you. (*Important*: After payment, please must upload 12-digit UTR, otherwise payment may be invalid) Please reply immediately upon receipt, Please copy the link and open it in your browser Kredit Fund download link",smishing_imc25
+spam,"Special offers on personal loan <DATE_TIME>,prec",smishing_imc25
+spam,AXIS BANK Personal loan Starts @10.85% with Part Payment 0%,smishing_imc25
+spam,Your Application No. <US_DRIVER_LICENSE> is generated for Security-FREE business loan. Get amount credited in <DATE_TIME>. Apply Now- <URL>,smishing_imc25
+spam,Dear user SBI BANK Account will be Blocked <DATE_TIME>. Please Update...,smishing_imc25
+spam,Dear SBI User your SBI Y0N0 account has been suspended toda,smishing_imc25
+spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please up,smishing_imc25
+spam,<URL> Congratulations Your name have been selected for one assured gift. 1. Dell Inspiron 2. Sony <LOCATION> led smart TV 40 inch 3. LG refrigerator double door 420 liter 4. Apple iphone 7plus 5. Voltas ac 1.5 ton For further details call on <DATE_TIME>,smishing_imc25
+spam,"DEAR customer, Congratulations your booking order is very lucky for lucky draw contest and you have won 1st prize TATA SAFARI (RS-12,50,000) I hope you have always shop with <URL> details please CONTACT <LOCATION> <PHONE_NUMBER>, Thanks.",smishing_imc25
+spam,Congratulations you have become a winner in the 1 st prize by Amazon company this valid for <DATE_TIME>. Contact <PHONE_NUMBER> t&C,smishing_imc25
+spam,Congratulations Your product order From AMAZON Results Are Out And selected For Name Of Winter Lucky Draw Winner. You Have Two Options <URL>hindra XUV 500 <URL> is of <US_DRIVER_LICENSE>/ The charge of Registration Service Rs 6500/ for More Details Contact AMAZON HELPLINE- <PHONE_NUMBER>,smishing_imc25
+spam,Congratulation you have selected for 1st prize by Amazon company. This is valid for <DATE_TIME>. Please contact no.- <PHONE_NUMBER>. Applied for more enquiry- <URL> TnC apply.,smishing_imc25
+spam,"RBI:THE NEW RBI GOVERNOR IS GIVEN 1.5 CRORE TO 50 SELECTED INDIAN FROM THE UNHOLD LOTTO FUND, TO RECEIVE YOUR FUND, SEND YOUR NAME/MOBILE NO, TO:<EMAIL_ADDRESS>",smishing_imc25
+spam,Congratulations <PHONE_NUMBER> You are qualified for a Rs.<US_BANK_NUMBER> Term Plan Under Pradhan mantri <NAMED_ENTITY>.,smishing_imc25
+spam,Congrats 5 Lac Benefits of PM yojana No Documents Already Approved submit your Details Get Now,smishing_imc25
+spam,Notice Dear customer your Electricity power will be disconnected to night 9:<URL>om electricity officer your bill was not update please contact <DATE_TIME>,smishing_imc25
+spam,Notification Dear Consumer your Electricity Power will be disconnected <DATE_TIME> at <DATE_TIME> from electricity officer. Your <DATE_TIME> bill was not update Please contact with EB officer <PHONE_NUMBER> and send us the photo of payment Thanks,smishing_imc25
+spam,"Dear consumer, your MSEDCL Electricity power will be disconnected <DATE_TIME> at <DATE_TIME> because your <DATE_TIME> bill is not updated, please update online or contact customer care <PHONE_NUMBER> for further details thankyou.",smishing_imc25
+spam,YOUR MOBILE NO HAS GOT YOU 3CRORE 8LAKH RUPEES FROM COCA-COLA COMPANY <LOCATION>. TO RECEIVE SEND YOUR NAME AGE GENDER MOBILE NUMBER ADDRESS,smishing_imc25
+spam,"You Have W0n 4CRORE 95LAKH In Chevrolet uk Mobile Award <DATE_TIME>, To Claim Send Name; Age; Sex; Phone No; Address; Occupation; email To: <EMAIL_ADDRESS>",smishing_imc25
+spam,"Your Phone No has been selected for 3.35 Crore from Global Mobile award. for claims, send mail with Name, contact No, address and age.",smishing_imc25
+spam,"YOUR MOBILE NO HAS WON 2.25CRORE FROM SAMSUNG <DATE_TIME> <LOCATION> <URL> RECEIVE YOUR DRAFT SEND NAME,PHONE NO,ADDRESS,AGE,SEX,EMAIL ID TO:<EMAIL_ADDRESS> YOUR MOBILE NO HAS WON 2.25CRORE FROM SAMSUNG <DATE_TIME> <LOCATION> <URL> RECEIVE YOUR DRAFT SEND NAME,PHONE NO,ADDRESS,AGE,SEX,EMAIL ID TO:<EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR MOBILE NUMBER HAS WON 3.60 CRORE RS IN SAMSUNG GALAXY PROMO LONDON TO CLAIM SEND YOUR NAME,PHONE NO,OCCUPATION,ADDRESS,AGE TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR MOBILE NO HAS WON 3 CRORE 35 LAKH RUPEES FROM BMW COMPANY CONTEST <DATE_TIME>, SEND YOUR NAME; ADDRESS; CONTACT NO; AGE; OCCUPATION; TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR WHATSAPP NUMBER WON 2 CRORE 50LAKH & IPHONE IN PEPSI ICC CRICKET NEW YEAR PROMO^ SEND NAME,ADD,AGE,MOBILE NO,OCCU To;",smishing_imc25
+spam,"YOUR CELL NUMBER HAS EMERGE WINNER OF 90LAKH & GALAXY <US_DRIVER_LICENSE> PHONE IN SAMSUNG GALAXY IAP CONTEST, SEND YOUR NAME,ADD,JOB,SEX,CEL NO,TO:<EMAIL_ADDRESS>",smishing_imc25
+spam,"You have {W O N} 1 iPhone-8 and 5 Crores Rupees in <DATE_TIME> Apple Phone Promo in <LOCATION>, For claims Send your Name, Phone NO & Email to: <EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR MOBILE NO HAS WON £500,000 GBP & 1 LAPTOP FROM BBC COMPANY UK <DATE_TIME> TO CLAIM SEND NAME, ADD, MOBILE NO, AGE, SEX, A/C NO, OCCPT, EMAIL, T O: <EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR MOBILE NO HAS GOT 4 CRORE 65 LAKH INR, TO RECEIVE SEND: NAME, STATE^ ADDRESS^ CONTACT MOBILE NUMBER^ OCCUPATION^ AGE TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,"Your Mobile Number is Selected For 3CRORE 35lank in chevrolet <DATE_TIME> Draw. To Receive Prize Send your, Name: Address: Age: Mobile no: Via: <EMAIL_ADDRESS>",smishing_imc25
+spam,"Congratulation you are the winner of PAYTMMALL .ANNUAL FUNCTION offer online shopping company won the prize( MAHINDRAXUV500) which cost is Rs : 14,<URL>e charge of you Registration service charge <URL>is is valid <DATE_TIME> know more for details contact at24X7 Help Line No: - <PHONE_NUMBER>",smishing_imc25
+spam,"Congratulations) You are winner of PAYTMMALL (Online shopping) you win <URL>ize (Tata Safari storme vx varicor) And Amount price Is Rs-12,85,148 Registration Service Charge- <DATE_TIME> to inform by company. on <DATE_TIME> Deposit only, for Detail Contact me",smishing_imc25
+spam,"CONGRATULATIONS You are lucky winner in my Online Snapdeal <URL>r prize.tata safari <URL>ur wheeler luxury car.& 12,<URL> office <URL>17Plot. <URL>upon no.<US_DRIVER_LICENSE> My Custumber NO. <DATE_TIME> <URL>. <PHONE_NUMBER>. my <URL>:- <PHONE_NUMBER>",smishing_imc25
+spam,Congratulations Dear costomer you are lucky winner in my (Flipkart) online shopping company you win 2nd prize tata nexon car your coupon code- 1007 contact no -<PHONE_NUMBER>,smishing_imc25
+spam,"DEAR WINNER, YOUR WHATSAPP NO HAS WON RS. 2 CR 75 LAKH IN THE WHATSAPP GLOBAL AWARD <DATE_TIME>. FOR CLAIM, SEND NAME:AD:MOB NO:AGE:JOB:TO:",smishing_imc25
+spam,"Congratulation you are winner of Flipkart company online shopping you won 1st prize Tata nexon car and amount RS 6,90,000/- plz you have pay government services tax RS 6900/- in state bank of <LOCATION> date <DATE_TIME> deposit details helpline number",smishing_imc25
+spam,"Dear customers Congratulations You are winner from paytm mall online company. you win <DATE_TIME> (Tata safari car) And Amount price Is Rs.15,80000.00 Registration Service Charge - Rs.6500.00 -TR paper service charge=Rs.6500.00- on <DATE_TIME> Deposit only for Details Contact and SMS Us Helpline no:- <DATE_TIME>",smishing_imc25
+spam,"Welcome to you PATANJALI online shopping <URL> Dear Customer Congratulation You are Product order <NAMED_ENTITY> shopping Result are out in the selected for name of <NAMED_ENTITY> name to open the lucky <URL> have two options 1st Tata Car 2nd Cash Payment is 12,60,148.00/ Helpline <PHONE_NUMBER>)",smishing_imc25
+spam,Your Reference Id TMYU781P is Generated for Rs 1 Cr cover. Register now to Check. This offer is for lucky ones,smishing_imc25
+spam,Congrats You have been rewarded with Rs.20000 bonus. Use it now.,smishing_imc25
+spam,"DEAR WINNER,YOUR WHATS-APP NO HAS WON RS. 2 CRORE 75 LAKH IN THE WHATSAPP GLOBAL AWARD <URL>R CLAIM,SEND NAME:ADD:MOB NO:OCCUPATN:AGE:TO:",smishing_imc25
+spam,"Dear customer. You are first winner of company online flipkart You win 1st prize Maruti Suzuki Swift dzire car and amount Rs.-8,30000. You need Registration charge pay only and receive your prize thanks. Call help line number <URL> no. <PHONE_NUMBER> Thanks.",smishing_imc25
+spam,"CONGRATULATIONS You are lucky winner in our SNAPDEAL. You won Tata Safari Storm Four Wheeler Luxury Car. OR 12,80,000 Your cupon no - 30503 For registration charge - 8500/- registration dial - <DATE_TIME> General manager - <US_BANK_NUMBER> T&C(.....)",smishing_imc25
+spam,"Congrats your Wallet Amount Rs. 45,999 is Transferred Download and Register now",smishing_imc25
+spam,"Congrats, Your <PHONE_NUMBER> is selected for Rs 2000.00 directly in your Account. Register now to use it TnC",smishing_imc25
+spam,Detail Information You see winner WEBSITE -,smishing_imc25
+spam,"Congratulations Shopclues <URL> Company YOU Win maruti Suzuki swift RS=7,95000.00 REGISTRATION CHARGE (6600/–) Customer care Contact no:-<PHONE_NUMBER>)",smishing_imc25
+spam,"YOUR WHATS-APP NO. HAS WON RUPEES 2 CRORE 75 LAKH IN THE WHATS APP GLOBAL AWARD <DATE_TIME>. FOR CLAIMS, SEND NAME: ADD: MOBILE NO: AGE: JOB: TO:",smishing_imc25
+spam,Lottery Id: APRXXX5498 Get Rs <US_DRIVER_LICENSE> in your XXXX78 A/C in 2 min. Submit your detail to receive your Amount,smishing_imc25
+spam,Your health card XXX6109 for Rs 5 lakh to 1 crore is approved. Register now to check status,smishing_imc25
+spam,"Congratulations for Online shopping Amazon Company L.T.D.Bumper Dhamaka Lucky Draw Contest Happen and you won 1st prize Tata nexon car and market price 5,85,000 winner lucky Coupon No.",smishing_imc25
+spam,"Welcome to SNAPDEAL Dear sir You <DATE_TIME> prize MAHINDRA XUV Car and MAHINDRA XUV amount is Rs-12,50,000 Registration charge-3500/- Check statusb=<NAMED_ENTITY> no-: <PHONE_NUMBER>",smishing_imc25
+spam,"Dear customer congratulations you are the 2nd winner for 2nd prize <NAMED_ENTITY>🚗 which cost is Rs-9,32,000/- on 11th birthday celebration of Snapdeal Online Shopping Pvt. Ltd. The Charges of registration is 1/2% of Prize money Rs- 6,660/- , for more details contact",smishing_imc25
+spam,"Dear costmor congratulations you are winner of <LOCATION> online shopping you have been found win the -1st prize Mahindra xuv 500 car which marketing price amount R,s - 16,85000/- the charge of registration 6500 This is <DATE_TIME> deposit on valid for <DATE_TIME> for more know deposit details PAYTM MALLcostmor care 24x7 Helpline contact WhatsApp no <DATE_TIME>",smishing_imc25
+spam,"Dear, Congratulations, you've got a high-paying job, free of charge. Are you stuck at home because of the epidemic? It doesn't matter! Join us quale shop and make 3000Rs- 5000Rs per day from home phone. Click the link to join our team immediately, and you can make money with your mobile phone every day! With a 100% chance of making money, you can earn a car a month If you are interested, you can also add my whatsapp:<PHONE_NUMBER>",smishing_imc25
+spam,Hey Dear <PHONE_NUMBER> Prize Money 25 Lakh Can be Transferred to your Account & Wallet,smishing_imc25
+spam,Your mob number is selected to receive <PHONE_NUMBER>/- from Ford Motors Promo <DATE_TIME>. Send; Name: Address: Confirm Mobile Number: Send To: <EMAIL_ADDRESS>,smishing_imc25
+spam,Urgent need 100 <URL> part/full time work. Meet with high profile Female And earn 18500/<DATE_TIME> 100% work Needy boys please call <NAMED_ENTITY>,smishing_imc25
+spam,Good News...!! Your Loan Amount for Rs.15000 Is Successfully Approved Check Your Loan Status Here,smishing_imc25
+spam,"Now, I have the following four order tasks for you to choose to complete You can perform four tasks: 1. Deposit 200 to earn 100 to earn 300 2. Deposit 500, earn 200, withdraw 700 3. Deposit 1000, earn 300, withdraw 1300 4. Deposit 3000, earn 900, withdraw 3900 See how much money you need to top up? The more you top up, the more commission you earn Which task did you choose to continue?",smishing_imc25
+spam,"YOUR NUMBER HAS WON 90LAKH RUPEES FROM COCA COLA COMPANY U.K SEND YOUR NAME,MOBILE NUMBER,AGE,SEX,BANK DETAILS AND ADDRESS VIA: <EMAIL_ADDRESS>",smishing_imc25
+spam,YOUR WHATS-APP NO HAS WON RS. 1 CRORE 85 LAKH IN THE WHATS-APP GLOBAL DRAW <DATE_TIME>. TO Receive SEND/NAME/AGE/MOBILE#/OCUPTN:TO <NAMED_ENTITY>:,smishing_imc25
+spam,"We are British Union Network Program Technology Company, and we are looking for part-time network personnel. You only need to help us and run the software, which is a tool for studying data types and is safe and risk-free. The <DATE_TIME> commission is about 200 ~ 3000 rupees. Are you interested in our part-time job? If you can, please follow my instructions next. <URL> First, click the link to download the APP, and then send me a screenshot of the login interface. I will provide you with a temporary account and teach you how to set the parameters. If successful, you will receive 100 rupees from the company's finances.",smishing_imc25
+spam,"YOUR MOBILE NO HAVE WON 4,65,00,000.00/-INR FROM LAND ROVER COMPANY UK' SEND NAME MOBILE NO AGE ADDRESS OCCUPATION REPLY TO:",smishing_imc25
+spam,"Dear Customer Congratulations you are winner of First prize TATA SAFARI car Cost-12,<URL>om FLIPKART <URL> Helpline-<PHONE_NUMBER>",smishing_imc25
+spam,"Part-time, <DATE_TIME> salary of 3,000 rupees no time limit, no fees please contact customerservice. Please add Whats-App:<URL>",smishing_imc25
+spam,Dear customer your docu-ment rejected service block and deactivated plz customer care no <PHONE_NUMBER> immediately call thankyou,smishing_imc25
+spam,"YOUR MOBILE NUMBER HAS WON $500,000 FROM COVID-19 PANDEMIC RESPONSE OPTION TO CLAIM SEND NAME, AGE, ADDRESS, EMAIL, NUMBER, OCCUPATION TO",smishing_imc25
+spam,"Hello, 71rs has been sent to your account, please check! Calculate your salary every day based on how many tasks you can complete.1. Recharge 200 to earn 51+71, withdraw 322 2. Recharge 1000rs earn 651rs+71rs withdraw 1372rs 3. Recharge 3000rs earn 1201rs+71rs withdraw 4359rs 4. Recharge 5000rs earn 3601rs+71rs withdraw 8672rs Please select a task and tell me For the orders you complete, the merchant will refund you 40% of the commission",smishing_imc25
+spam,"Congratulation! Nykaa Fashion Private Limited, You've Won PtmCashback reward Rs.496, Click Now and Withdraw it.",smishing_imc25
+spam,"Congratulation !! Dear Our Customer, You've Won PytmCashback Reward Rs.496. Claim Now and Withdrawal it.",smishing_imc25
+spam,"Believe it or not, I can't work, so after you complete the order, your work account balance is 164k and you won't be able to...",smishing_imc25
+spam,"Dear sir You have been selected for <DATE_TIME> Prize car&12,60,000.00 offer in <US_DRIVER_LICENSE> kart This Is Valid <DATE_TIME> Contact-<PHONE_NUMBER> T&C ttp://",smishing_imc25
+spam,"Hi <NAMED_ENTITY>! I'm <NAMED_ENTITY> from KBC Koun Banega Carorepati <LOCATION> Congratulation, Your Whatsapp Number Selected in KBC Sim Card Lucky Draw Compititation 2021 You have won 25,000,00, Lacs KBC Cash Prize. Apka Whatsapp Number KBC All <LOCATION> Sim Card Lucky Draw Compititation Main Winner Bangaya hai! 25,000,00, Lacs KBC Cash Prize Ka! Please Contact Now KBC Office WhatsApp No:<PHONE_NUMBER> KBC Manger:Mr <NAMED_ENTITY> is Online And get your KBC Prize Money information! Your Lottery No:1444 Your KBC File No:<US_DRIVER_LICENSE> Dear winner please only call to WhatsApp! <NAMED_ENTITY> WhatsApp Number se KBC Office Me Whatsapp Call karein! Thank you <DATE_TIME>",smishing_imc25
+spam,"ecruitment: WhatsApp[Job] 1. Daily salary 3000-10000RS 2. Only need a mobile phone to work for <DATE_TIME>. No fees, free and safe withdrawal During the <NAMED_ENTITY> lockdown period. You are a housewife or an employee, and you can join my team at no cost. You can work anywhere every day and get a <DATE_TIME> salary. I now lead a team of 10,000 people to make money together. Click the link to contact Whats-App without request:",smishing_imc25
+spam,"I am a ""Monster"" customer service staff, this is your part-time job Investment 100-1000 rupees, <DATE_TIME> income above 50000 All you need is a mobile phone It only takes <DATE_TIME> a day Reply to this email will show contact information Consult the teacher for free for details: whatsapp <URL>",smishing_imc25
+spam,Congratulation! You are Selected for Rs.5250 Directly in Your Account Register for Free now,smishing_imc25
+spam,"Hello, I am an Amazon receptionist Our job is very simple, mainly to create virtual orders in our Amazon store to increase the sales of our Amazon products. The job is to complete the tasks sent by the Amazon Mall. After completing the task, you will receive a commission. Are you interested? You only need a mobile phone to complete the tasks sent by the system, you can get the corresponding commission Please tell me your age, so that we can check for you whether you are suitable for this part-time job",smishing_imc25
+spam,Dear consumer You Electricity power will be disconnected ((tonight))9:30pm from Electricity office because your <DATE_TIME> bill was not ((update)) please immediately contact with our ((office)) <DATE_TIME> ((thank you...,smishing_imc25
+spam,Dear Customer your electricity power will be disconnect <DATE_TIME> your bill is not update please contact electricity office department number <PHONE_NUMBER> thank you,smishing_imc25
+spam,"CONGRATS!!YOUR WHATS-APP NO. WON $<US_DRIVER_LICENSE> USD IN THE WHATSAPP DRAW GLOBAL 2022, FOR CLAIMS,SEND YOUR NAME:ADD:MOB NO:JOB:AGE:TO:",smishing_imc25
+spam,"Dear S,<LOCATION>/user your Document (K.Y.C) is pending please call our customer care right now <PHONE_NUMBER> otherwise your service will Blocked within <DATE_TIME>.",smishing_imc25
+spam,"GOOD NEWS SAMSUNG COMPANY HAVE SELETED YOUR MOBILE NUMBER ANNUAL REWARD 2022 TO PROCESS URGENT SEND YOUR NAME,AD DRESS,PHONE NO,AGE TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,Dear custmer ur Electricty power willbe disconnected <DATE_TIME> at <DATE_TIME> from electricty officer. Ur <DATE_TIME> bill was not updated Please immediatly contact with electricity officer <DATE_TIME> Thanks,smishing_imc25
+spam,"Dear customer,""congratulation""in FYND online shopping company you are second lucky winner in TATA nexon car contact us aministration:<US_SSN>",smishing_imc25
+spam,"urgently recruiting part-time/ full-time employees, and now cooperates with major e-commerce platforms, earning 1000/28000RS per day, <NAMED_ENTITY> t miss the opportunity to make money, join the consultation and click. Whatsapp:<PHONE_NUMBER> <URL>",smishing_imc25
+spam,Dear customer information After <DATE_TIME> the electricity connection of your house will be disconnected from the power office because some promlen on your name of your bill payment. Please immediately contract with our electric officer customer support <PHONE_NUMBER>,smishing_imc25
+spam,Your <URL> Power will be disconnect at 9:30pm as your <DATE_TIME> bill wasn't <UK_NHS> updated Call us immetidetly,smishing_imc25
+spam,Dear Customer Your S'IM (KYC)Has been pending. Your S'IM Will Be Blocked Please call Customer Care <PHONE_NUMBER> Within 24Hrs Thank you.,smishing_imc25
+spam,"Your bill Power will be (disconnected.) <DATE_TIME> at 9,30pm more information (electricity) Officer <PHONE_NUMBER> Thanks you <NAMED_ENTITY>",smishing_imc25
+spam,please Update Your PAN Card number Click here link <URL>,smishing_imc25
+spam,"You are selected for the Work from Home job offer Get your payment 8,000-30,000Rs per day. [Click the window below to inquire].",smishing_imc25
+spam,Dear customer your Electri'cit'y powe® will be disconnected. <DATE_TIME> at <DATE_TIME> from electric'city oficer your <DATE_TIME> bill was not update Please immediately contact with Electri'cit'y oficer <PHONE_NUMBER> Thanks you. Or send payment photo,smishing_imc25
+spam,"Dear Customer Your bijli bill. electricity power will be disconnected <DATE_TIME> at <DATE_TIME> from electricity bijli bill office. because your <DATE_TIME> bill was not update, please immediately contact with our electricity <PHONE_NUMBER> Thank you.",smishing_imc25
+spam,Dear customer your Electri'city powe® will be disconnected. <DATE_TIME> at <DATE_TIME> from electri'city oficier your <DATE_TIME> bill was not update Please immedately contact with Electri'city oficier <UK_NHS> Thank you. Or send payment photo,smishing_imc25
+spam,NOTICE Dear customer your previous electricity bill was not updated your electricity will disconnecte'd <DATE_TIME> call electricity office <PHONE_NUMBER>Thanks you,smishing_imc25
+spam,"Hi! My name is <NAMED_ENTITY>. I'm a (DLF Mall) online recruiter! Our mall is recruiting part-time/full-time employees who can work from home, and the <DATE_TIME> salary is around 1000Rs-10000Rs. How old are you and do you have <DATE_TIME> of free time every day? Job description and requirements: 1. Be at least 18 years old. 2. Part-time job requires <DATE_TIME> of working time per day. 3. After completing 3-5 part-time tasks, you can apply for full-time. 4. Have an ordinary smart phone. I will send you a job description, please read it carefully. If there are no problems, we will start working part-time soon.",smishing_imc25
+spam,"Now you need to sign up for an account first. 60Rs will be rewarded after successful registration. Then use that account to work part-time at the mall. Part-time wages and commissions will be sent to this account. You can withdraw funds to UPI or a bank account at any time. Store account registration link : <URL> Invitation code (required): <US_DRIVER_LICENSE> After registration is complete, please send me a screenshot of your username. I will apply for a part-time job for you.",smishing_imc25
+spam,"Hi, our company is Urgently Hiring Candidates for Home Base Data Entry Job, Salary Up-to 22,500/- Per month, For Details call or WhatsApp: Shivani- <PHONE_NUMBER>",smishing_imc25
+spam,"YOUR MOBILE NO HAVE WON £500,000 GBP FROM SAMSUNG COMPANY <LOCATION> SEND YOUR NAME, AGE, SEX, MOBILE NO, BANK DETAILS, ADDRESS AND OCCUPATION TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,"YOUR NUM HAS WON A STAR PRIZE 1CRORE 99 LAKHS, IN <LOCATION>/INDIA FACEBOOK USER PROMO 217. TO CLAIM IT SEND YOUR NAME, AGE, PHONE, NUM, ADDRESS TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,"ATTENTION,YOUR AIRCEL NO HAS WON <DATE_TIME> 4.6 CRORE INDIA/UK BMW CAR AWARD TO CLAIM DRAFT SEND YOUR NAME,ADDRESS,PHONE NO,AGE,OCCUPATION TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,UR MOBILE NUMBER WON 3.65CRORES RUPEES N CAR FRM BMW CAR FOR CLAIM SEND NAME:AGE:MOBILE NUMBER:SEX:OCCUPATION:ADDRESS TO THIS <NAMED_ENTITY>,smishing_imc25
+spam,"YOUR MOBILE NO HAS WON <DATE_TIME> FROM COCA-COLA COMPANY <LOCATION>. TO RECEIVE SEND YOUR NAME, AGE, SEX, MOBILE NUMBER, ADDRESS TO:",smishing_imc25
+spam,"<URL>pany . you win <URL>ize (MAHINDRA XUV500) Amount prize Rs-14,85,000.00 Service Charge Rs-8400/- CONTACT ME -<PHONE_NUMBER>.",smishing_imc25
+spam,"Congrats 7XX, You are selected to Win upto 20 Lac IND vs WI <US_DRIVER_LICENSE> Play Now.",smishing_imc25
+spam,"CONGRATS YOUR MOBILE NUMBER WIN Rs3.6CRORE ON CRICKET PROMO, KINDLY SEND YOUR DETAILS TO OUR EMAIL: <EMAIL_ADDRESS>",smishing_imc25
+spam,"CONGRATULATIONS You are lucky winner in my <NRP> online shopping. your prize Tata saffari storm four wheeler Luxury car.& car marketing value ammount 12,80,000=00 Your Cupon no:-90508 Myntra General manager <NAMED_ENTITY> My contact no<PHONE_NUMBER>T&C apply.",smishing_imc25
+spam,"Congratulations, Win Real Money by Playing Rummy online <US_DRIVER_LICENSE> Welcome Bonus Win Real Cash Withdraw Directly to Your Bank",smishing_imc25
+spam,"Dear Customer, You Are Shortlisted In SHOPCL <DATE_TIME> prize Mahindra XUV-500 Two options for receiving your prize 1-HOME DELIVERY 2-Marketing Value (RS-16,96,000) TR PAPER:9500 TDS:6500 Help Center:<PHONE_NUMBER> Visit:-<URL>",smishing_imc25
+spam,Dear customer Flipkart dhamaka offer Your name to open the lucky draw. 1 Mahindra XUV500Car 2 nd is Payment (<US_DRIVER_LICENSE>) The charge of registration service payment =4500 contact us:MD=<PHONE_NUMBER>,smishing_imc25
+spam,"Dear customer congratulations in <NAMED_ENTITY> company you are second lucky win Tata nexon car contact for = <PHONE_NUMBER>) Coupon 20, G.M NO :<PHONE_NUMBER>",smishing_imc25
+spam,"Your mobile number has won 450,000 and iPhone 12 in the ICC Cricket 2022 Kindly send your name,phone number,address to this email: <EMAIL_ADDRESS>",smishing_imc25
+spam,(MW9VnmQWj16H) Google is verifying the phone# of this device as part of setup. Learn more: <URL>,smishing_imc25
+spam,Dear Customer Your SIM Aadhar Documents Has been Expired please call Customer care No <PHONE_NUMBER> immediately Your SIM will be Deactivate <DATE_TIME> thank You,smishing_imc25
+spam,Dear Customer Your S'IM validity has been expired please submit your adhar kindly call customer care no <PHONE_NUMBER> immediately within <URL>ank you.,smishing_imc25
+spam,Welcome to Reliance jio Require Document Note- Please submit complete address 1. Aadhar card ka dono side ka photo 2. passport size photo 3. Marks sheet [ <DATE_TIME> & other ] 4. Personal contact number. Welcome in Reliance jio For more information home based job.,smishing_imc25
+spam,Dear Customer Your Airtel SIM Has Been Blocked due to KYC Update Within 24Hrs Please Contact Airtel Customer Care <PHONE_NUMBER> to Continue Your Service. Thank You,smishing_imc25
+spam,"Dear. Customer Your Airtel SIM Has Been Bloc,ked due to KYC Update Within 24Hrs Please Contact <PHONE_NUMBER> To Continue Your <URL>ank you",smishing_imc25
+spam,Dear Customer Your A!RTEL S.I.M <URL>C Has Been Expired Please Call Customer care No <PHONE_NUMBER> Immediately Your S.I.M will be Deactivated Thanku <DATE_TIME>,smishing_imc25
+spam,Dear BSNL user your KYC document verification is Pending please call our customer service at <PHONE_NUMBER> your service will be close within <DATE_TIME> thank you,smishing_imc25
+spam,Dear Customer Your SIM documents has been pending. Please call customer care no <PHONE_NUMBER> Immediately. Your SIM will deactivated <DATE_TIME>. Thanks You,smishing_imc25
+spam,Dear Vodafone VI user your documents verification is pending call our customers service at <DATE_TIME> your service will be blocked within <DATE_TIME>.,smishing_imc25
+spam,Dear Customer Your AIRTEL SIM eK.Y.C Has Been Expired Today Please Call Customer care No <PHONE_NUMBER> Immediately Your AIR'TEL SIM will be Deactivate within <DATE_TIME> Thank You,smishing_imc25
+spam,"Dear Customer, Your SIM Ducoment has been pending. Please call customer care No <PHONE_NUMBER> Immediately Your SIM, will blocked <URL>ank",smishing_imc25
+spam,Dear Airtel user. Your SIM Has been closed <DATE_TIME>. Please Update Your SIM. call us at <DATE_TIME> immediately. Your sim will be blocked within Sometimes.,smishing_imc25
+spam,"Dear customer your Airtel sim Number has been blocked for <DATE_TIME> please <NRP> Update submit Addhar Card <DATE_TIME> please call customer care <US_BANK_NUMBER> im,mediateley",smishing_imc25
+spam,Dear Customer Your Vodafone SIM KYC Has Been expired <DATE_TIME> please call Customer care No: <PHONE_NUMBER> Immediately your Vodafone SIM Will be close Within <DATE_TIME>,smishing_imc25
+spam,Dear customer your sim documents has bin expire call customer <PHONE_NUMBER>,smishing_imc25
+spam,Dear user Your sim docoments has been pending your service will stop within <DATE_TIME>. Call us immediately <PHONE_NUMBER> Thank you,smishing_imc25
+spam,Dear! Customer Your S'IM (K.Y.C) Has been pending. Your S'IM Will Be Blocked! Please call Customer Car <PHONE_NUMBER> Within 24Hrs Thank you.,smishing_imc25
+spam,MTNL KYC FORM INDIA <URL> /ql4pYLlRs3DI MTNL KYC FORM INDIA <URL> /ql4pYLlRs3DI,smishing_imc25
+spam,Dear customer Your Vodafone S.I.M <URL>c pending <URL>ll <PHONE_NUMBER> <URL> Immediately your mobile no will be stopped <DATE_TIME>.,smishing_imc25
+spam,Dear customer Your. SIM number 9! 1_3 document has been pending please call customer care no <PHONE_NUMBER> immediately your. SIM card will be deactivate within <DATE_TIME> .thanks you,smishing_imc25
+spam,Dear BSNL user your SIM' Card has been Suspended' Call customer' Care' 'Support <PHONE_NUMBER> immediately' Your BSNL SIM' Will be Blocked' 24Hrs. Team BSNL operator,smishing_imc25
+spam,"Dear ""Customer Your S.I.M e.K.Y.C Has Been Expired Please Call Customer care No <UK_NHS> Immediately Your S.I.M will be Deactivate 12 h",smishing_imc25
+spam,Dear Customer your BSNL SIM document has been pending <DATE_TIME> please call customer care no. <PHONE_NUMBER> immediately your BSNL Sim will be block within <DATE_TIME> thanks,smishing_imc25
+spam,"Dear customer, Your Air:tel SiM documents has been pending your sim will be stop within <URL>re inquiry call <UK_NHS> immediately thanks",smishing_imc25
+spam,Dear Customer Your SIM KYC Documents is Pending Please Call Customer Care No <PHONE_NUMBER> Immediately Your SIM will be Close Within <DATE_TIME> Thank You.,smishing_imc25
+spam,"Dear Customer, Your SI'M documents verification has pending. Your service will be blocked within 24Hrs. Please Contact Our OFFICE PH <PHONE_NUMBER>. Thank you",smishing_imc25
+spam,Dear S:<NRP> user your Document:K:YC is pending please call our customer: No <DATE_TIME> your service will Bloke within 24Hrs .thank you,smishing_imc25
+spam,"Dear Customer Your Air'tel S,<LOCATION> Has Been Blocked due to KYC Update Within 24Hrs. Please Contact Customer Care <PHONE_NUMBER> to Continue Your Service. Thank You",smishing_imc25
+spam,"Dear customer, your Airtel SIM documents have been pending your Number will be cancel within <DATE_TIME> more inquiry call us <US_BANK_NUMBER> immediately customer care Thanks",smishing_imc25
+spam,Dear BSNL USER your sim KYC verification is pending please call our customer service no <DATE_TIME> .you will be block with <URL>ank you.,smishing_imc25
+spam,Dear Customer Your AIRTEL SIM Card KYC DOCUMENT Verification Has been Pending Please Update your KYC Call Customer Care <PHONE_NUMBER> immediately Your sim will be deactivated,smishing_imc25
+spam,Dear Customer your jio will be close in <DATE_TIME><URL>ease submit your Aadhar in your number kindly please call customer care <URL>mediately,smishing_imc25
+spam,"Dear AirTel User, Your SIM Has Been Close <URL>ease Update Your SIM. Call us on <DATE_TIME> , immediately. Otherwise Your SIM will block in 20hrs Thanks",smishing_imc25
+spam,Dear Customer Your Vodaphone Sim Document Has Been Pending <DATE_TIME> Your Vodaphone Sim Card Service Will Be Disconnect Within <DATE_TIME> Please Call Customer Care <DATE_TIME> For More information. Thank You,smishing_imc25
+spam,"Dear Customer, Your vodafone SIM e-kyc Pending Documents. Call Vodafone helpline No <PHONE_NUMBER> immediately. Your Mobile no. Will be stopped <DATE_TIME>.",smishing_imc25
+spam,"Dear customer your Airtel sim Number has been blocked for <DATE_TIME> please Ek yc Update submit Ad dahr Card <DATE_TIME> please call customer care <PHONE_NUMBER> im,mediately",smishing_imc25
+spam,[Dear user your VI S|M Documents verification is pending please contact Quickly/no- <PHONE_NUMBER> your service will be on hold in <DATE_TIME>. thank you team-vi],smishing_imc25
+spam,DEAR customer your /// JIO SIM (KYC) has BEEN suspended ? your SIM card blocked within <DATE_TIME> (call) IMMEDIENTLY customer CARE <PHONE_NUMBER> thankyou,smishing_imc25
+spam,dear customer your BSNL SIM card document has been pending please contact the customer care number <DATE_TIME> for sim card service will be blocked with in <DATE_TIME> thank you,smishing_imc25
+spam,Dear BSNL user your KYC Has been Expired call immediately for verification well be blocked within 24hr BSNL OFFICE PH..,smishing_imc25
+spam,"BSNL- Security Alert- Dear Customer Your BSNL Sim KYC Has Been Expired Contact BSNL Customer Care No. <PHONE_NUMBER> , <URL>",smishing_imc25
+spam,Dear Customer your Vodafone sim <NAMED_ENTITY> has been suspended please contact customer care <PHONE_NUMBER> call me immediately <DATE_TIME> Thank you,smishing_imc25
+spam,Dear Customer Your Sim verification is pending. Please call our customer service at <DATE_TIME> immediately your SIM Will be close <DATE_TIME> . Thanks,smishing_imc25
+spam,"Dear Customer Your S'I,M K`Y'C Has <URL>r S'I,M Will Be BLocked Please Call Customer Care <DATE_TIME> Within 12Hrs Thank you.",smishing_imc25
+spam,"Dear BSNL SIM KYC document verification is pending Please call our Customer service at <PHONE_NUMBER>Your service will Blocked within. <DATE_TIME> Thank You <NAMED_ENTITY>,,,,,,",smishing_imc25
+spam,"Dear customer, Your S I M Ddocument has been pending. Please call customer care No <PHONE_NUMBER> Immediately Your S I M will deactivate within <DATE_TIME>. Thank You",smishing_imc25
+spam,Dear sim user your document verification is pending please call our customer at <PHONE_NUMBER>.,smishing_imc25
+spam,"Dear customer your Airtel sim Number has been b-locked for <DATE_TIME> please Ekyc Update submit <NAMED_ENTITY> <DATE_TIME> please call customer care <PHONE_NUMBER> im,mediately",smishing_imc25
+spam,Dear Customer Your SIM Card Document verification is Pending Please contact customer care <PHONE_NUMBER> Your service will be Blocked in <DATE_TIME> Thanks,smishing_imc25
+spam,Dear Vodafone Customer <DATE_TIME> Your Vodafone SIM Card KYC Documents Has Been Pending Your SIM Card Service Will Be Blocked Within <DATE_TIME> More Enquiry Please Call Customer Support <PHONE_NUMBER> Thank You,smishing_imc25
+spam,"Dear customer your <NAMED_ENTITY> sim Number has been b-locke,d for <DATE_TIME> please Ekyc Update submit Addhar Card <DATE_TIME> please call customer care <PHONE_NUMBER> immediately",smishing_imc25
+spam,Dear Customer Your AIR TEL number eK.Y.C Has Been Expired Today Please Call Customer care No <PHONE_NUMBER> Immediately Your AIR TEL number will be Deactivate within <DATE_TIME> Thank You,smishing_imc25
+spam,Dear AirTel User. Your AirTel SIM KYC Hass Been Expire <DATE_TIME>. Please Update Your KYC Call as <PHONE_NUMBER> immediately. Will Be Block Your SIM AirTel office.,smishing_imc25
+spam,Your SIM Document verification is pending please call offer <PHONE_NUMBER> your service will be hold in <DATE_TIME> thanks RKG,smishing_imc25
+spam,Dear Custome'r Your Vodafone/idea e.K.Y.C Document have been <URL><NAMED_ENTITY> <PHONE_NUMBER> immediately Otherwise your <URL> will be block in 24hrs,smishing_imc25
+spam,Dear User Your SIM D;ocuments Has Been Pending Please call Customer Care No-<PHONE_NUMBER> immediately Your SIM Will Deactivated 24Hrs,smishing_imc25
+spam,Dear customer your airTel SiM document has been pending your number will be Can'cel in <URL>re enquiry call <UK_NHS> immediately thanks,smishing_imc25
+spam,"Dear Customer Your VI SIM Has Been Bloc,ked due to KYC Update Within 24Hrs Please Contact VI Customer Care <PHONE_NUMBER> to Continue Your Service. Thank You",smishing_imc25
+spam,Dear Customer Your SIM documents has been <URL>ease call customer care no <PHONE_NUMBER> <URL>r SIM will deactivated <URL>ank You,smishing_imc25
+spam,"Dear customer, Your S I M Dcoment has been pending. Please call customer care No 8144...",smishing_imc25
+spam,Dear user your Airtel S I M documents has been pending for more enquiry call Customer care immediately at <DATE_TIME> your number will be stop <DATE_TIME>,smishing_imc25
+spam,Dear Customer your Vodafone :SIM Document has been Expire <DATE_TIME> Please call Customer care no<IP_ADDRESS> <PHONE_NUMBER>:Immediately Your vi: SIM WILL Block Within <DATE_TIME>,smishing_imc25
+spam,Dear S:<NRP> user your Document:K:Y:<NAMED_ENTITY> been pending please call our costomer:care <PHONE_NUMBER> your service will Block within 24Hrs .thank you,smishing_imc25
+spam,Dear Customer Your SIM-Documents is Pending. Your SIM-Will Be Blocked Please Call Customer Care <PHONE_NUMBER> Immediately Thank you.,smishing_imc25
+spam,Dear Customer Your JIO sim k-y-c has been Pending Please Call Customer Care no. <US_BANK_NUMBER> immediately Your JIO sim will deactivated <DATE_TIME>. Thankyou,smishing_imc25
+spam,"Dear customer, Your jio sim card will be block in <DATE_TIME> due to suspended KYC document please contact our helpline <UK_NHS> Thank you, <NAMED_ENTITY>",smishing_imc25
+spam,"Dear customer your sim <NAMED_ENTITY> has been b,locked for <DATE_TIME> please Ekyc Update submit Addhar Card <DATE_TIME> please call customer care <PHONE_NUMBER> im,mediately",smishing_imc25
+spam,ALERT! DEAR CUSTOMER YOUR SIM SERVICE WILL BE HOLD WITHIN 48HRS.DUE TO AADHAR PENDING. TO ACTIVATE YOUR SIM SERVICE PLEASE CALL CUSTOMER CARE NO. <PHONE_NUMBER>,smishing_imc25
+spam,Dear User Your Vodafone Number e.K.Y.C Has Been Expired <DATE_TIME>. Please Call Customer'r Care No <PHONE_NUMBER> Immediately Otherwise your Vodafone Number Will be Deactivated within <DATE_TIME> Thank you.,smishing_imc25
+spam,"Dear Customer, Your SIM e-kyc Pending Documents. Call helpline No <PHONE_NUMBER>",smishing_imc25
+spam,Dear customer your Vodafone sim document has been pending please call customer care no at.<PHONE_NUMBER> immediately your Vodafone sim well be block within 24hrs thanku.,smishing_imc25
+spam,"Dear customer your S,<LOCATION> document has been Reject your service will be deactive within <URL>ll us immediately <PHONE_NUMBER> Thank <URL>rvej",smishing_imc25
+spam,Dear SIM USER Your Sim documents verification is pending your SIM E kyc not Update plays call now <LOCATION> service no <PHONE_NUMBER> your SIM we will be blocked aftter <DATE_TIME> ok Thanks,smishing_imc25
+spam,<NAMED_ENTITY> user your Docoment Veriflcatino is pending please call our customer service at <DATE_TIME> your service will be blocked within <DATE_TIME>. Thank you,smishing_imc25
+spam,Dear S:<NRP> user your Document:K:Y:C:has been pending please call our customer: care <PHONE_NUMBER> your service will Block within <URL>ank you,smishing_imc25
+spam,Dear SIM user Your SIM AADHAAR Documents is pending Your service will be stopped within <URL>r Help call <PHONE_NUMBER> TEAM VI Thank you.,smishing_imc25
+spam,"Dear Airtel' user Your $IM"" Card verification is Suspended"" Call customer"" Care' 'Support<DATE_TIME> immediately"" Your Airtel' $IM"" Will be Blocked"" 24Hr$. Team airtel operator.",smishing_imc25
+spam,Dear Customer Your Sim Kyc Has Been Pending & Your Sim Card Will be Locked Within <DATE_TIME> Call Immediately Customer Care Number <PHONE_NUMBER> Thank you,smishing_imc25
+spam,Dear customer your SIM Number has been closed for <DATE_TIME>. please submit your Aadhar in your number kandly please call customer care <URL>mediately,smishing_imc25
+spam,Dear MTNL User Your MTNL KYC Has Been Expired Call immediately For Verification will be Blocked within 24hr MTNL OFFICE PH: <PHONE_NUMBER>,smishing_imc25
+spam,Dear customer your JIO sim document has been pending call customer care <PHONE_NUMBER> immediately sim within block 24hrs,smishing_imc25
+spam,"Dear Customer Your SIM Ducuments, has been <NAMED_ENTITY>.. Please call me customer care no <PHONE_NUMBER> immediately Your sim deactivate thank you",smishing_imc25
+spam,Dear Customer Your Vi Sim Verification is Pending. Please call our customer service at <PHONE_NUMBER>. Your service will be hold within <DATE_TIME>. Thank You,smishing_imc25
+spam,Dear customer your VODAFONE SIM Document Addhar KYC is pending please call customer care <PHONE_NUMBER> your SIM will be blocked within <DATE_TIME> Thank you Vi Team,smishing_imc25
+spam,Dear customer vodafone SIM k-y-c has been pending no <PHONE_NUMBER> immediately call SIM will deactivated 24hrs thankyou,smishing_imc25
+spam,"Dear Customer your <NAMED_ENTITY> verification is Pending Please call our customer Service office n<PHONE_NUMBER>Your Service Will Blocked within24 Hrs , call immediately",smishing_imc25
+spam,"Dear BSNL user your document has been rejected, your sim service will be deactivate within <URL>z Call Customer Care <PHONE_NUMBER> Thank you.",smishing_imc25
+spam,Dear Mr./Ms Your BSNL (SIM) aadhar (<NRP> been pending please call customer care <PHONE_NUMBER> right now immediately your sim will be deactivate <DATE_TIME>,smishing_imc25
+spam,Dear customer your SIM documents has been expired within <DATE_TIME> kindly immediately call customer care no. <PHONE_NUMBER> otherwise SIM will be blocked Thank you,smishing_imc25
+spam,Dear Customer Your vodafone SIM Card is Suspended <DATE_TIME> Due Incomplete Of EKYC For activation Contact Customer Care No Within <DATE_TIME> PH.<PHONE_NUMBER>,smishing_imc25
+spam,Dear customer your Vi SIM document has been pending <DATE_TIME> please call customer care <NAMED_ENTITY> immediately your <NAMED_ENTITY> will be block within <DATE_TIME> thanks,smishing_imc25
+spam,"Dear Customer. Your AIRTEL SIM Has been Bloc, ked Due to KYC Update Within <DATE_TIME> please contact <DATE_TIME> to continue <URL>rvice AIRTEL TEAM",smishing_imc25
+spam,Dear customer Your BSNL SIM KYC has been expired <DATE_TIME> please call customer care no <PHONE_NUMBER> immediately your BSNL SIM will be deactivated within <DATE_TIME>'s Thank you TEAM BSNL .,smishing_imc25
+spam,IMPORTANT: Dear Airtel:SIM user your SIM:KYC has been <NAMED_ENTITY> <DATE_TIME>. Please call customer Care <PHONE_NUMBER> immediately. Your S'I'M block within <DATE_TIME>,smishing_imc25
+spam,Dear Customer your <NAMED_ENTITY> has been Expired <DATE_TIME> please call customer service no <UK_NHS> immediately your Sim Will be block within <DATE_TIME> thanku,smishing_imc25
+spam,Dear customer your SIM documents has been pending please call customer care at <DATE_TIME> now 0therwise your sim will be disconnect within 24Hrs Thank you,smishing_imc25
+spam,Dear User Your AIRTEL KYC Had Been Suspended Immediately Your SIM Service Blocked Call <UK_NHS> Thank You Airtel Team,smishing_imc25
+spam,Dear Customer Your VI SIM Card KYC Documents Has been Pending Please Update your Kyc call Customer Care <PHONE_NUMBER> Immediately whitin <DATE_TIME> Thanks you.. <NAMED_ENTITY>,smishing_imc25
+spam,"IMPORTANT: Dear User, your Vodafone:SIM has been Suspended <DATE_TIME> Please call Customer care <PHONE_NUMBER> Immediately. Your SIM:Block Within <DATE_TIME>",smishing_imc25
+spam,Dear Customer Bsnl Sim Kyc Online Verification Request 100% deviceverify a0db0208-8867-456d-93ab-a03f156bae2 deviceverify 95b57184-2f2b-4249-bcd8-6d72b62a774 deviceverify 06f85e88-8ea2-444b-abf8-72aca42941f,smishing_imc25
+spam,DEAR Customer your /// <NAMED_ENTITY> (KYC) has been suspended ? your SIM card blocked within <DATE_TIME>. (CALL) IMMEDIATELY Customer CARE <PHONE_NUMBER> Thank you ???,smishing_imc25
+spam,"Dear customer your Airtel S,I'M <LOCATION> has been pending your number will be cancel within <DATE_TIME> more inquiry call customer care <US_BANK_NUMBER> urgent thank you",smishing_imc25
+spam,Dear Customer Your Outgoing Call Service Will be Stopped due to KYC Update Within 24Hrs Please Contact Customer Care <PHONE_NUMBER> Continue Your <URL>ank You,smishing_imc25
+spam,"Dear Customer Your Airtel SIM Has Been Block,ed due to KYC Update Withing <DATE_TIME> to Continue Your Sirvice Thank You",smishing_imc25
+spam,"Thank you for your message. We're available right now, but will respond as soon as possible.Welcome to Reliance Jio Require Document Note- Please submit complete address Send details (1). Full Name - (2). Pan Card & Aadhar Card ki photo (3). 8th 10th,12th ya Last qualification marksheet (4). One Passport Size Photo (5). Personal Mobile Number (6). Current address Welcome in Reliance Jio For more information",smishing_imc25
+spam,<NAMED_ENTITY> user your SIM' Card has been Suspended' Call customer 'Care' Support <PHONE_NUMBER> immediately' Your Vi SIM' blocked' 24hrs Team Vi operator.,smishing_imc25
+spam,<NAMED_ENTITY> user Your SIM verification is pending call customer care <DATE_TIME> immediately. Your VI SIM will be Blocked within <DATE_TIME>. Vi OFFICE,smishing_imc25
+spam,Dear customer your airtel sim Document hass been pending due to kyc update within <DATE_TIME> please contact <DATE_TIME> to continue your service thankyou,smishing_imc25
+spam,"Dear sim user our documents is pending,, please call customer service, at <DATE_TIME> Your service will be blocked,within <DATE_TIME>,,,,.",smishing_imc25
+spam,"Dear customer your <LOCATION>,<LOCATION>,i,M Docoument has been pending your number will be cancel within <DATE_TIME> more inquiry call customer care <UK_NHS> urgent thank you",smishing_imc25
+spam,Dear Customer your Bsnl SIM (KYC) has been Suspended your <NAMED_ENTITY> blocked within <DATE_TIME> (call) immediately Customer CARE No <PHONE_NUMBER> thankyou,smishing_imc25
+spam,"Dear Customer, Your MTNL Sim XYZ has been suspended. Your sim card will be blocked within <DATE_TIME>. Call immediately.",smishing_imc25
+spam,Dear Customer Your SIM Card Documents Has Been (Pending) <DATE_TIME> Your SIM Card Service Will Be (Disconnected) Within <DATE_TIME> Please Call Customer Support <PHONE_NUMBER> For More Information (<URL>),smishing_imc25
+spam,"Dear Customer, Your SIM e-kyc Pending Documents. Call helpline No.<PHONE_NUMBER> immediately. Your Mobile no. Will be stopped <DATE_TIME>.",smishing_imc25
+spam,Dear Customer Your BSNL SIM Documents Has Been Expired with 24hr Call customer care Number <PHONE_NUMBER> immediately Thank You,smishing_imc25
+spam,"Dear Customer Your AIR,TEL Numbar e.K.Y.C Have Been Expired Please Call Customer Care No <PHONE_NUMBER> Immediately Your AIR,TEL Numbar Will Be Block <DATE_TIME>",smishing_imc25
+spam,"Dear Customer, Your BSNL SIM CARD Document has been Pending Contact Customer Care No.",smishing_imc25
+spam,"Dear "" Customer Your Airtel SIM eKYC Has Been Ex-pired Please Call Customer care <DATE_TIME> Your Service will be Stopped for <DATE_TIME>",smishing_imc25
+spam,Dear customer Your documents has been panding Please contact customer care <PHONE_NUMBER> immediately. Your (BSNL) <URL> will be deactivated within 24Hrs thanks you.,smishing_imc25
+spam,"Dear customer, your MTNL sim KYC has been suspended. Your sim card will be blocked within <DATE_TIME>. Call immediately. Customer Care <PHONE_NUMBER> Thank you.u",smishing_imc25
+spam,"Dear sim user your document is pending,please call customer service at <PHONE_NUMBER> your service will be blocked,within <DATE_TIME>.....",smishing_imc25
+spam,Dear Airtel user Your SIM Card verification is pending Call customer Care Support <PHONE_NUMBER> immediately Your Airtel SIM Will be Blocked 24Hrs. Team Airtel,smishing_imc25
+spam,"IMPORTANT: Dear User, your S'I'M Validity has been Suspended <DATE_TIME> Please call Customer care <PHONE_NUMBER> Immediately. Your S'I'M Block:Within <DATE_TIME>",smishing_imc25
+spam,Dear Vodafone user your SIM' Card has been Suspended' Call customer Care' Support <PHONE_NUMBER> immediately' Your Vodafone SIM blocked 24hrs Vodafone operator.,smishing_imc25
+spam,"Dear user, Your Vodafone E K Y-C has been sus,pended imme.diately your sim service will be blocked. call <PHONE_NUMBER>EKYC Department thank you Vi team.",smishing_imc25
+spam,Call immediately! <NAMED_ENTITY> will be Blocked within <DATE_TIME>. Bsnl Team,smishing_imc25
+spam,Dear Cust0mer. Your AiRTEL S.I.M Has been <URL>d Due to K.Y.C Update Within <URL>s please Co.ntact <DATE_TIME> to continue <URL>rvice AiRTEL TEAM,smishing_imc25
+spam,<NAMED_ENTITY> sim user your documents is pending please Call our customers service <US_BANK_NUMBER> your service will block with in 24hr Team Vi.,smishing_imc25
+spam,Dear customer your sim kyc pending your service will be block <DATE_TIME> please call custom...,smishing_imc25
+ham,Thank you for availing Pay Later credit of Rs274.0. For more info click <URL>,bank_sms_parser
+ham,"Service Update Customer, We have received your repayment towards your Pay Later a/c on 5th March. You got a Personal loan upto Rs 4,00,000. Click to know more <URL>",bank_sms_parser
+ham,Your Pay Later bill of Rs 1338 will be debited on 5th of this month from registered bank a/c. View Bill <URL>,bank_sms_parser
+ham,"STORE LIMITED has requested money from you on CRED. On approving the request, Rs.49 will be debited from your account Click here to approve: <URL>",bank_sms_parser
+ham,"Update from CRED wallet: Rs.208.00 has been successfully credited to your CRED wallet. Your updated CRED wallet balance is Rs.243.00. For any queries or support, call <PHONE_NUMBER>.",bank_sms_parser
+ham,Sent Rs.750.00 From HDFC Bank A/C *1001 To AAHARA CAFE On 02/10/25 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>/SMS BLOCK UPI to <PHONE_NUMBER>,bank_sms_parser
+ham,"Sent Rs.1,250.50 From HDFC Bank A/C *1001 To <EMAIL_ADDRESS> On 03/10/25 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>/SMS BLOCK UPI to <PHONE_NUMBER>",bank_sms_parser
+ham,"Credit Alert! Rs.1,150.00 credited to HDFC Bank A/c XX1001 on 04-10-25 from VPA <EMAIL_ADDRESS> (UPI <PHONE_NUMBER>)",bank_sms_parser
+ham,"Received! INR 5,000.00 in HDFC Bank A/c xx1001 On 17-10-25 For IMPS - PAYMENTS LTD- <PHONE_NUMBER> Avl bal INR 45,549.08",bank_sms_parser
+ham,"IMPS INR 10,000.00 sent from HDFC Bank A/c XX1001 on 10-09-26 To A/c xxxxxxxxxx1007 Ref<PHONE_NUMBER> Not you?Call <PHONE_NUMBER>/SMS BLOCK OB to <PHONE_NUMBER>",bank_sms_parser
+ham,Withdrawn Rs.800 From HDFC Bank Card x1002 At ATM NAGAR On 2025-10-24:21:06:54 Bal Rs.40043.08 Not You? Call <PHONE_NUMBER>/SMS BLOCK DC 3271 to <PHONE_NUMBER>,bank_sms_parser
+ham,Spent Rs.2049 On HDFC Bank Card 1003 At BLUE LEAF STORES On 2025-11-11:11:04:40.Not You? To Block+Reissue Call <PHONE_NUMBER>/SMS BLOCK CC 8515 to <PHONE_NUMBER>,bank_sms_parser
+ham,Spent Rs.2 From DAILY FRESH MART On 2025-12-16:09:40:54 Bal Rs.95853.26 Not You? Call <PHONE_NUMBER>/SMS BLOCK DC 3271 to <PHONE_NUMBER>,bank_sms_parser
+ham,"UPDATE: INR 12,990.00 debited from HDFC Bank XX1001 on 18-DEC-25. Info: EXAMPLEAMC/<PHONE_NUMBER>-XXXXXXXXXX8730. Avl bal:INR 99,999.99",bank_sms_parser
+ham,HDFC Bank:Rs. 14000.00 debited from a/c *1001 on 01/02/26 to a/c **1004 (UPI Ref No. <PHONE_NUMBER>). Not you? Call on <PHONE_NUMBER>,bank_sms_parser
+ham,"E-Mandate! Rs.941.00 will be deducted on 04/07/26, 00:00:00 For FINANCIAL SERVICES mandate UMN <EMAIL_ADDRESS> Maintain Balance -HDFC Bank",bank_sms_parser
+ham,"Your UPI-Mandate for Rs 119.00 is successfully created towards MEDIA SERVICES from A/c No: **1001. UMN:<EMAIL_ADDRESS> If not you, kindly report on <PHONE_NUMBER>.",bank_sms_parser
+ham,"UPI Transaction Declined for your HDFC Bank account ending 1001 for security reasons.For assistance, Call <PHONE_NUMBER>",bank_sms_parser
+ham,SIP Txn Successful! Your Monthly SIP for Rs.1000.0 placed on 23/05/2026 in MF FOCUSED FUND. For details login to HDFC Bank SmartWealth.,bank_sms_parser
+ham,123456 is your OTP for HDFC Bank NetBanking. Do not share it with anyone.,bank_sms_parser
+ham,Sent Rs.99.00 From HDFC Bank A/C *1001 To INDIGO SALON On 02/10/25 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>/SMS BLOCK UPI to <PHONE_NUMBER>,bank_sms_parser
+ham,You made a Smart Move! Your Monthly SIP request is registered on HDFC Bank SmartWealth! SIP: Rs. 1000.0 In MF: FLEXI CAP FUND From 23/05/2026 to 23/04/2056,bank_sms_parser
+ham,"Update! INR 50,000.00 deposited in HDFC Bank A/c XX1001 on 02-SEP-26 for NEFT Cr-EXBK<PHONE_NUMBER>- PAYROLL SERVICES-Account Holder-EXBK<PHONE_NUMBER>.Avl bal INR 99,999.99. Cheque deposits in A/C are subject to clearing.",bank_sms_parser
+ham,"INR 2,995.00 spent using ICICI Bank Card XX1005 on 19-Feb-26 on STORE E. Avl Limit: INR 87,005.00. If not you, call 1800 2662/SMS BLOCK 6009 to <PHONE_NUMBER>.",bank_sms_parser
+ham,"Rs 16,275.00 spent on ICICI Bank Card XX1005 on 15-Aug-26 at GREEN CART Avl Lmt: Rs 53,789.23. To block, call <PHONE_NUMBER>.",bank_sms_parser
+ham,"Payment of Rs 4,535.00 has been received on your ICICI Bank Credit Card XX1005 through Bharat Bill Payment System on 23-MAR-26.",bank_sms_parser
+ham,STORE GROCERY refund of Rs 202.00 credited to ICICI Bank Card XX1005 on 17-MAY-26.,bank_sms_parser
+ham,"ICICI Bank Credit Card XX1005 Statement is sent to <EMAIL_ADDRESS> Total of Rs 5,227.02 or minimum of Rs 270.00 is due by 30-MAR-26.",bank_sms_parser
+ham,"We have activated Standing Instruction on ICICI Bank Credit Card 1005. Merchant: Saas, Maximum Amount: USD 150.00, Frequency: As Presented, Start Date: 28/04/2026, End Date: 28/04/2046, Mandate ID: ABCD1234.",bank_sms_parser
+ham,"Dear Customer, your transaction of Rs.3,587.00 on ICICI Bank Credit Card XX1001 at FITNESS STUDIO dated 08-Aug-26 at 19:31:50 PM has been reversed. A credit will reflect shortly.",bank_sms_parser
+ham,Rs.60 debited from your PayZapp Wallet on 08-10-2025 13:37:29 Bal: Rs.2440 Not you? Report: <URL> or SMS BLOCKPZW to <PHONE_NUMBER>,bank_sms_parser
+ham,Rs.2500 credited to your PayZapp Wallet On 08-10-2025 13:37:18 Bal:Rs.2500 Not you? Report:<URL> -HDFC Bank,bank_sms_parser
+ham,Your POWER URBAN (<PHONE_NUMBER>) bill of Rs 3448.00 is generated. Pay now on PayZapp. <URL>,bank_sms_parser
+ham,Important update on your Wallet. There will be changes in Wallet usage of Rs.500 coming into effect after 45 days.,bank_sms_parser
+ham,"You've paid Rs.3 via PhonePe gift card to HOSIERY on May 9, 2026 at 7:06:36 PM. Not you? Call us on <PHONE_NUMBER>. Remaining balance Rs.0.",bank_sms_parser
+ham,PhonePe UPI Circle payment request: 1948 has requested a payment of Rs.263 to PIZZA. Click to approve <URL>,bank_sms_parser
+ham,Dear UPI user A/C X1001 debited by 305.0 on date 08Oct25 trf to AAHARA CAFE Refno <PHONE_NUMBER> If not u? call<PHONE_NUMBER> for other services<PHONE_NUMBER>-SBI,bank_sms_parser
+ham,"Dear SBI User, your A/c X1003-credited by Rs.90 on 28Apr26 transfer from HILLSIDE DINER Ref No <PHONE_NUMBER> -SBI",bank_sms_parser
+ham,"Dear Customer, Your a/c no. XXXXXXXX4338 is credited by Rs.2.00 on 17-04-26 by a/c linked to mobile 1XXXXXX111- RIDES (IMPS Ref# <PHONE_NUMBER>)-SBI",bank_sms_parser
+ham,"Your A/C XXXXX100002 Credited INR 31,700.00 on 28/01/26 -Deposited by Cash by SELF. Avl Bal INR 34,302.79-SBI",bank_sms_parser
+ham,"Your A/C XXXXX100002 has credit for UPI/REVERSAL/<PHONE_NUMBER>/0112 of Rs 2.00 on 03/12/25. Avl Bal Rs 20,407.29.-SBI",bank_sms_parser
+ham,Your UPI-Mandate is successfully cancelled towards MUSIC LLP for 139.00 from A/c No.XXXXXX1001. UMN:<EMAIL_ADDRESS> -SBI,bank_sms_parser
+ham,"FD JOURNEY has requested Rs10000 frm u on a UPI app. Once approved, money will be debited frm ur a/c -SBI",bank_sms_parser
+ham,"Your A/C XXXXX100002 has Avl Bal Rs 20,407.29 as on 03/12/25.-SBI",bank_sms_parser
+ham,123456 is the OTP for your SBI transaction. Never share it with anyone.-SBI,bank_sms_parser
+ham,Complete your EMI payment of Rs.941 before your due date to avoid overdue interest and late payment penalty charges. Pay Now: <URL> - Zype,bank_sms_parser
+ham,"Dear customer, your Zype loan EMI of Rs.941 will be auto-debited from your bank account on 5th July 2026. Maintain sufficient balance - Zype",bank_sms_parser
+ham,"Dear customer, your Zype EMI of Rs.941 is due on 05 July 2026 - Zype",bank_sms_parser
+ham,"Dear customer, your Zype loan statement has been generated. Due Date: 05/10/2026 Due Amount: Rs.941. Open the app to pay.",bank_sms_parser
+ham,"Dear customer, Rs.7500 Zype loan was successfully transferred to your registered bank account ending 1001 - Zype",bank_sms_parser
+ham,Rs 10.00 debited via UPI on 15-12-2026 10:30:00 to VPA <EMAIL_ADDRESS> No <PHONE_NUMBER>.Small txns?Use UPI Lite!-Federal Bank,smsledger
+ham,Rs 1000.00 debited from your A/c using UPI on 16-12-2026 10:30:00 to VPA <EMAIL_ADDRESS> - (UPI Ref No <PHONE_NUMBER>)-Federal Bank,smsledger
+ham,Rs 100.00 sent via UPI on 15-12-2026 at 10:30:00 to RAVI KUMAR.Ref:<PHONE_NUMBER>.Not you? Call <PHONE_NUMBER>/SMS BLOCKUPI to 12345 12345 -Federal Bank,smsledger
+ham,Debited Rs 100.00 from a/c X1234 on 15Dec26 10:30 via UPI to Cafe. Ref <PHONE_NUMBER>.Bal Rs 1000.00. Not you?Call <PHONE_NUMBER> -Federal Bank,smsledger
+ham,"INR 10,000.00 spent on your credit card ending with 1234 at Online Store on 15-12-2026. Available limit Rs.1,000.00. Not you, call <PHONE_NUMBER> -Federal Bank",smsledger
+ham,"Rs.123 debited by ECOM Txn using your card XX1234 at STORE on 15DEC2026 10:30:00.BAL-Rs.1234.Call <PHONE_NUMBER>,if not done by you-Federal Bank",smsledger
+ham,Rs 2000 withdrawn@ TOWN on 15DEC26 10:30 Bal Rs 1000.00 Ref <PHONE_NUMBER>. Not you? Call <PHONE_NUMBER>/ SMS NO 1234 to <PHONE_NUMBER> -Federal Bank,smsledger
+ham,Rs500 <EMAIL_ADDRESS> TOWN on 16DEC26 10:30.BAL:Rs1000.00.Dispute/Not you?Click <URL> / call <PHONE_NUMBER>/SMS NO 1234 to <PHONE_NUMBER>-Federal Bank,smsledger
+ham,Rs 1 credited to your A/c XX1234 via IMPS on 15DEC2026 10:30:00 IMPS Ref no <PHONE_NUMBER> Bal:Rs 10.00 -Federal Bank,smsledger
+ham,"Hi,Rs.12000credited in your A/c XX1234 on 15DEC2026 10:30:00 using cash deposit machine at -TOWN. Current Bal: Rs.15000.00 - Federal Bank",smsledger
+ham,"Dear Customer, Rs.123 credited to your A/c XX1234 on 15DEC2026 10:30:00. BAL-Rs.456-Federal Bank",smsledger
+ham,Deposited Rs. 10000 in a/c XX1234 on 15DEC26 10:30 - View Passbook: <URL> -Federal Bank,smsledger
+ham,"Hi, Rs.123 is reversed to your A/c XX1234 on 15DEC2026 10:30:00 for transaction using your Debit card at . Avl Bal:Rs.1000.00 - Federal Bank",smsledger
+ham,Rs 1000.00 reversed to your XXXX1234 on 15-12-2026 for UPI Txn to <EMAIL_ADDRESS> UPI Ref No <PHONE_NUMBER> - Federal Bank,smsledger
+ham,"Dear Customer, Your mandate with ref no- <EMAIL_ADDRESS> registered against Music for Rs 1.00 successfully executed on 15-12-2026 10:30:00. TXN Ref No <PHONE_NUMBER>- Federal Bank",smsledger
+ham,"Hi, Txn of INR 1,000.00 at * STORE on 15-12-2026 has been declined on your Credit Card ending 1234 as Ecom txn is not enabled on your card. -Federal Bank.",smsledger
+ham,"Hi, Transaction of Rs. 1 is declined as online txns is disabled in card XX1234. To enable use FedMobile/FedNet or dial <PHONE_NUMBER> -Federal Bank",smsledger
+ham,"Dear Customer, Your UPI AutoPay mandate execution has failed towards App due to error - Federal Bank",smsledger
+ham,Rs 12345 due on your Credit Card XX1234 will be debited from your account XX1234 on 15-12-2026. Please maintain sufficient balance in your account. -Federal Bank,smsledger
+ham,"Payment of Rs 10,000.00 is received towards your credit card number ending with 1234 on 15/12/2026 -Federal Bank",smsledger
+ham,123456 is the OTP for txn of INR 500.00 at STORE on your Federal Bank card ending 1234. Do not share it with anyone.,smsledger
+ham,Sent Rs.250.00 From HDFC Bank A/C *1234 To SWIGGY On 15/12/26 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>,smsledger
+ham,"Sent Rs.12,500.50 From HDFC Bank A/C *5678 To RAVI KUMAR On 03/01/27 Ref <PHONE_NUMBER>",smsledger
+ham,"Rs.1,499.00 spent on HDFC Bank Card XX4321 at AMAZON on 10-12-2026",smsledger
+ham,Rs.320.00 spent on HDFC Bank Card XX4321 at ZOMATO on 11-12-2026,smsledger
+ham,123456 is the OTP for your transaction of Rs.500.00 at AMAZON. Do not share it with anyone.,smsledger
+ham,"Get a pre-approved loan up to Rs.5,00,000 today. Click the link to apply.",smsledger
+ham,Beware of fake alerts such as: Rs.320.00 spent on HDFC Bank Card XX4321 at ZOMATO on 11-12-2026,smsledger
+ham,Sent Rs.250.00 From HDFC Bank A/C *1234 To SWIGGY On 15/12/26 Ref <PHONE_NUMBER> Transaction failed,smsledger
+ham,Sent Rs.250.00 From HDFC Bank A/C *1234 To SHOP On 01/01/26 Ref <PHONE_NUMBER> On 15/12/26 Ref <PHONE_NUMBER>,smsledger
+ham,Rs.320.00 spent on HDFC Bank Card XX4321 at SHOP on 01-01-2026 on 11-12-2026,smsledger
+ham,Sent Rs.250.00 From HDFC Bank A/C *1234 To FAILED STORES On 15/12/26 Ref <PHONE_NUMBER>,smsledger
+ham,Rs.320.00 spent on HDFC Bank Card XX4321 at ZOMATO was declined due to low balance on 11-12-2026,smsledger
+ham,ICICI Bank Acct XX123 debited for Rs 1000.00 on 15-Dec-26; SHOP credited. UPI:<PHONE_NUMBER>. Call <PHONE_NUMBER> for dispute. SMS BLOCK 123 to <PHONE_NUMBER>.,smsledger
+ham,"Dear Customer, Acct XX123 is credited with Rs 1000.00 on 15-Dec-26 from RAVI KUMAR. UPI:<PHONE_NUMBER>-ICICI Bank.",smsledger
+ham,"Dear Customer, Acct XX456 is credited with Rs 50.00 on 16-Dec-26 from ASHA RAO. UPI:<PHONE_NUMBER>-ICICI Bank.",smsledger
+ham,ICICI Bank Credit Card XX1234 debited for INR 100.00 on 15-Dec-26 for UPI<PHONE_NUMBER>- Cafe. To dispute call <PHONE_NUMBER>/SMS BLOCK 1234 to <PHONE_NUMBER>,smsledger
+ham,"INR 100.00 spent on ICICI Bank Card XX5678 on 16-Dec-26 at STORE. Avl Lmt: INR 10,000.00. To dispute,call <PHONE_NUMBER>/SMS BLOCK 5678 to <PHONE_NUMBER>",smsledger
+ham,"Rs 10,000.00 spent on ICICI Bank Card XX1234 on 17-Dec-26 at .COM LTD. Avl Lmt: Rs 100.00. To dispute, call <PHONE_NUMBER>/SMS BLOCK 1234 to <PHONE_NUMBER>.",smsledger
+ham,"ICICI Bank Acc XX123 debited Rs. 10,000.00 on 15-DEC-26 NFS*CASH WDL*. Avb Bal Rs. 10,000.00. To dispute Call <PHONE_NUMBER> or SMS BLOCK 123 to <PHONE_NUMBER> .",smsledger
+ham,"ICICI Bank Acc XX123 debited Rs. 1,000.00 on 15-Dec-26 InfoACH* BANK.Avl Bal Rs. 100.00.To dispute call <PHONE_NUMBER> or SMS BLOCK 123 to <PHONE_NUMBER>",smsledger
+ham,"ICICI Bank Acc XX123 is debited with Rs. 10.00 on 16-Dec-26 VIN* APP. Available bal: Rs. 1,000.00. For dispute call <PHONE_NUMBER> or SMS BLOCK 123 to <PHONE_NUMBER>",smsledger
+ham,"Rs. 1,499.00 debited from ICICI Bank Acc XX123 on 18-Dec-26 VIN* MUSIC. Bal Rs. 2,000.00. If not you call <PHONE_NUMBER> or SMS BLOCK 123 to <PHONE_NUMBER>",smsledger
+ham,"Your account has been successfully debited with Rs 100.00 on 15-Dec-26 towards APP for Upi Mandate AutoPay, RRN <PHONE_NUMBER>-ICICI Bank.",smsledger
+ham,"ICICI Bank Account XX123 credited:Rs. 10,000.00 on 15-Dec-26. Info NEFT-<PHONE_NUMBER>- COMPANY. Available Balance is Rs. 10,000.00.",smsledger
+ham,"ICICI Bank Account XX123 credited:Rs. 10,000.00 on 15-Dec-26. Info INF*INFT*<PHONE_NUMBER>*123456. Available Balance is Rs. 10,000.00.",smsledger
+ham,"Your ICICI Bank Account XX456 credited:Rs. 1,00,000.00 on 16-Dec-26. Info BY CASH -. Available Balance is Rs. 1,50,000.00.",smsledger
+ham,"ICICI Bank Account XX123 is credited with Rs 100,000.00 on 15-Dec-26 by Account linked to mobile number XXXXX12345. IMPS Ref. no. <PHONE_NUMBER>.",smsledger
+ham,"Dear Customer, your ICICI Bank Account XXX123 has been credited with Rs 1000.00 on 15-Dec-26 as reversal of transaction with UPI: <PHONE_NUMBER>.",smsledger
+ham,Transaction of INR 100.00 at UPI<PHONE_NUMBER> on ICICI Bank Credit Card XX1234 was declined due to insufficient credit limit. Available Credit Limit is INR 10.00,smsledger
+ham,"Your account is not debited with Rs 1.00 towards APP for Autopay due to error code 1234, RRN <PHONE_NUMBER>-ICICI Bank.",smsledger
+ham,"ICICI Bank CREDIT Account XX123 will be debited for Rs 100.00 on 15-Dec-26 towards Autopay for APP, Autopay Mandate Number <EMAIL_ADDRESS>",smsledger
+ham,"App has requested money through Google-pay. On approval, Rs 1.00 will be debited from your Bank Account-ICICI Bank.",smsledger
+ham,"Dear Customer, Payment of INR 123 has been received towards your ICICI Bank Credit Card XX1234 on 15-DEC-26 through UPI. Thank you.",smsledger
+ham,"Dear Customer, Payment of INR 500 has been received on your ICICI Bank Credit Card Account 4xxx1234 on 17-DEC-26.Thank you.",smsledger
+ham,"Dear Customer, we have successfully processed the payment of INR 10.00 for Music, as per the Standing Instruction X1Test1ID, on 15/12/2026 for your ICICI Bank Debit Card 1234. To manage your Standing Instructions, visit <URL>",smsledger
+ham,Online Refund For UPI Shop refund of Rs 100.00 credited to your ICICI Bank Credit Card XX1234 on 15-DEC-26.,smsledger
+ham,Congratulations! Rs 1.00 cashback credited to ICICI Bank Credit Card on 15-Dec-26. For details check Card statement,smsledger
+ham,Hurray! Rs 75.00 cashback credited to ICICI Bank Credit Card on 21-Dec-26. For details check Card statement,smsledger
+ham,"Your Savings Account XX123 has been debited with Rs 1,000.00 for outstanding dues on ICICI Bank Credit Card XX1234. For queries call on 1800 1234",smsledger
+ham,"Dear Customer, your payment of INR 10.00 for Music to be debited from your ICICI Bank Debit Card 1234, as per Standing Instruction X1Test1ID, is due by 15/12/2026.",smsledger
+ham,"Dear Customer, payment of INR 10.00 for Music for Standing Instruction X1Test1ID on your ICICI Bank Debit Card 1234 could not be processed.",smsledger
+ham,"Pay Total Due of Rs 1,000.00 or Minimum Due Rs 100.00 by 15-Dec-26 for ICICI Bank Credit Card XX1234.",smsledger
+ham,123456 is OTP for INR 500.00 transaction at STORE on ICICI Bank Card XX1234. Do not share it with anyone.,smsledger
+ham,Rs.100.00 spent on your SBI Credit Card ending 1234 at STORE on 15/12/26. Trxn. not done by you? Report at <URL>,smsledger
+ham,"Transaction of Rs.1,000.00 at against E-mandate (SiHub ID - ) registered by you at merchant has been debited to your SBI Credit Card ending 1234 on 15-12-26. To manage E-mandate, click: <URL>",smsledger
+ham,"Dear SBI Cardholder, Trxn of Rs.10,000.00 on Card ending with XX1234 at STORE has been declined due to insufficient credit limit on 15-12-26. Your current available limit is Rs.1,000.00.",smsledger
+ham,"Trxn. of Rs.10,000.00 at STORE on 15-12-26 with your credit card ending 1234 was declined as Domestic Online usage is not enabled on your card. - SBI Card",smsledger
+ham,"Dear Customer, your payment of INR 1000.00 at APP Ltd is due on 15/12/2026 and will be processed through your credit card ending 1234 as per E-Mandate (SiHub ID: ) registered by you.",smsledger
+ham,"We have received payment of Rs.10,000.00 via UPI & the same has been credited to your SBI Credit Card. Your available limit is Rs.10,000.00.",smsledger
+ham,E-statement of SBI Credit Card ending XX12 dated 15/12/2026 has been mailed. Total Amt Due Rs 1200; Min Amt Due Rs 100; Payable by 30/12/2026.,smsledger
+ham,Dear UPI user A/C X1234 debited by 250.0 on date 15Dec26 trf to SHOP Refno <PHONE_NUMBER>. If not u? call <PHONE_NUMBER>. -SBI,smsledger
+ham,"Dear SBI UPI User, ur A/cX1234 credited by Rs500 on 15Dec26 by (Ref no <PHONE_NUMBER>)",smsledger
+ham,"Dear SBI User, your A/c X1234-credited by Rs.12000 on 15Dec26 transfer from RAVI KUMAR Ref No <PHONE_NUMBER> -SBI",smsledger
+ham,"Dear SBI User, your A/c X5678-credited by Rs.75 on 20Dec26 transfer from ASHA RAO Ref No <PHONE_NUMBER> -SBI",smsledger
+ham,"Dear Customer, Your a/c no. XXXXXXXX1234 is credited by Rs.1000.00 on 15-12-26 by a/c linked to mobile 9XXXXXX123-RAVI KUMAR (IMPS Ref no <PHONE_NUMBER>).If not done by you, call <PHONE_NUMBER>. -SBI",smsledger
+ham,"Dear Customer, INR 10,000.00 credited to your A/c No XX1234 on 15/12/2026 through NEFT with UTR <PHONE_NUMBER> by COMPANY, INFO: Salary-SBI",smsledger
+ham,"Dear Customer, INR 1,000.00 credited to your A/c No XX5678 on 01/01/2027 through NEFT with UTR <PHONE_NUMBER> by FUND PAYMENTS LTD, INFO: BATCHID:1234 /FAST///NOT TO ACCOUNT //SALARY//-SBI",smsledger
+ham,"Dear Customer, transaction number 600001 for Rs.1000.00 by SBI Debit Card X1234 done at <PHONE_NUMBER> on 15Dec26 at 10:30:00. Your updated available balance is Rs.10000.00. If not done by you, forward this SMS to <PHONE_NUMBER>/ call <PHONE_NUMBER>/<PHONE_NUMBER> to block card.",smsledger
+ham,"Dear SBI Customer, Rs.2000 withdrawn at SBI ATM S1NB<PHONE_NUMBER> from A/cX1234 on 15Dec26 Transaction Number 6001. Available Balance Rs.10000.00. If not withdrawn by you, forward this SMS to <PHONE_NUMBER> / call <PHONE_NUMBER> or <PHONE_NUMBER> to block your card. Call <PHONE_NUMBER> if cash not received.",smsledger
+ham,"Your A/C XXXXX121234 Credited INR 10,000.00 on 15/12/26 -Deposit by transfer from BANK LTD. Avl Bal INR 12,000.00-SBI",smsledger
+ham,Your A/C XXXXX125678 Credited INR 100.00 on 16/12/26 -Deposit by transfer from Mr. Ravi Kumar. Avl Bal INR 100.00-SBI,smsledger
+ham,"Dear Customer, Your A/C XXXXX121234 has a debit by transfer of Rs 100.00 on 15/12/26. Avl Bal Rs 10,000.00.-SBI",smsledger
+ham,"Your AC XXXXX121234 Debited INR 20.00 on 15/12/26 -SMS CHARGE DR. Avl Bal INR 10,000.00.-SBI",smsledger
+ham,"Dear SBI customer, your transaction at POS <PHONE_NUMBER> has been declined due to insufficient fund in your account.",smsledger
+ham,"Dear UPI User, UPI AutoPay for APP LTD debit of Rs.10.00 is due on .15/12/26, <EMAIL_ADDRESS> Please maintain sufficient balance in your account. -SBI",smsledger
+ham,"15/12/2026, 10:30 Avail Bal in A/c xxx123: Rs. 10000.00 CR 15/12/2026: 100.00 DR,TO 15/12/2026: 1000.00 DR,ATM WDL -SBI",smsledger
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. State Bank of India.,txnparse
+ham,INR 1500.00 credited to A/c XX1234 on 06-Nov-2026 from SENDER via IMPS. Ref . Available balance INR 11250.00. State Bank of India.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Kotak Mahindra Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Punjab National Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Bank of Maharashtra.,txnparse
+ham,INR 1500.00 credited to A/c XX1234 on 06-Nov-2026 from SENDER via IMPS. Ref . Available balance INR 11250.00. Punjab & Sind Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Karnataka Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Karur Vysya Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Tamilnad Mercantile Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Jammu & Kashmir Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Dhanlaxmi Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. AU Small Finance Bank.,txnparse
+ham,INR 1500.00 credited to A/c XX1234 on 06-Nov-2026 from SENDER via IMPS. Ref . Available balance INR 11250.00. Equitas Small Finance Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. NSDL Payments Bank.,txnparse
+ham,INR 250.00 debited from A/c XX1234 on 06-Nov-2026 for UPI to MERCHANT. Ref . Available balance INR 9750.00. Paytm Payments Bank (historical fixtures only).,txnparse
+ham,INR 1500.00 credited to A/c XX1234 on 06-Nov-2026 from SENDER via IMPS. Ref . Available balance INR 11250.00. Citibank India (historical fixtures only).,txnparse
+ham,Amt Sent Rs.166.50 From HDFC Bank A/C *1234 To On 25-09 Ref Not You? Call <HELPLINE>,txnparse
+ham,Rs.500 spent on HDFC Bank Card x1234 at STORE on 2024-09-25:19:19:33.Not U? To Block & Reissue Call <HELPLINE>,txnparse
+ham,Used Rs30.00 On HDFCBank Card 1234 At <EMAIL_ADDRESS> by UPI On 23-09 Not You? Call <HELPLINE>,txnparse
+ham,"INR 44.00 spent using ICICI Bank Card XX1234 on 21-Sep-24 on IND*. Avl Limit: INR 8,811.73. If not you, call <HELPLINE>.",txnparse
+ham,"Alert: You've spent INR 13,444.70 on your AMEX card ** 01234 at RETAIL on 23 September, 2024 at 07:40 PM IST. Call <HELPLINE> if this was not made by you.",txnparse
+ham,INR 45000.00 credited to A/c XX1234 by NEFT from EMPLOYER on 06-Nov-2026. Salary November. Bal INR 50000.00.,txnparse
+ham,INR 250000.00 debited from A/c XX1234 via RTGS to BENEFICIARY. Ref .,txnparse
+ham,"Cash withdrawal of Rs.3,000.00 made using Debit Card X1234 at ATM on 06-Nov-2026. Avl Bal Rs.7000.00.",txnparse
+ham,ATM withdrawal of INR 3000.00 has been reversed and credited to A/c XX1234. Ref .,txnparse
+ham,ATM withdrawal for INR 3000.00 failed. No amount debited.,txnparse
+ham,INR 849.50 spent using Debit Card XX1234 at GROCERY on 06-Nov-2026.,txnparse
+ham,INR 999.00 spent on Credit Card XX1234 at ONLINE SHOP. Available limit INR 100001.00.,txnparse
+ham,INR 2500.00 debited from A/c XX1234 towards NACH INSURANCE. Ref .,txnparse
+ham,Rs.1200.00 debited via ECS for SERVICE from A/c XX1234.,txnparse
+ham,Loan EMI of INR 12500.00 debited from A/c XX1234 on 06-Nov-2026.,txnparse
+ham,INR 23.60 debited from A/c XX1234 towards SMS charges including GST.,txnparse
+ham,Interest INR 125.50 credited to Savings A/c XX1234.,txnparse
+ham,Refund INR 499.00 credited to your Card XX1234 from SHOP for purchase Ref .,txnparse
+ham,UPI transaction Ref for Rs.250.00 reversed. Amount credited back to A/c XX1234.,txnparse
+ham,Cashback of Rs.10.00 credited to A/c XX1234 for OFFER.,txnparse
+ham,Payment of INR 5000.00 received towards your Credit Card XX5678. Thank you.,txnparse
+ham,INR 5000.00 debited from A/c XX1234 transferred to your A/c XX5678. Ref .,txnparse
+ham,INR 5000.00 credited to your A/c XX5678 from your A/c XX1234. Ref .,txnparse
+ham,INR 10000.00 debited from A/c XX1234 towards Fixed Deposit creation.,txnparse
+ham,"FD maturity proceeds INR 10500.00 credited to A/c XX1234, including interest INR 500.00.",txnparse
+ham,INR 340.00 credited to A/c XX1234 towards Sweep-in.,txnparse
+ham,INR 2000.00 debited from A/c XX1234 towards MUTUAL FUND SIP.,txnparse
+ham,UPI payment of INR 250.00 to STORE failed. Your account has not been debited.,txnparse
+ham,UPI transfer INR 250.00 to STORE is pending. Final status will be notified.,txnparse
+ham,"UPI payment INR 250.00 failed, but your account was debited. Reversal is pending.",txnparse
+ham,You have received a UPI collect request for INR 1500.00 from MERCHANT. Approve in your UPI app.,txnparse
+ham,Your A/c XX1234 will be debited INR 499.00 on 08-Nov-2026 for STREAMING mandate.,txnparse
+ham,UPI AutoPay mandate registered for SERVICE with maximum amount INR 5000.00.,txnparse
+ham,INR 499.00 debited from A/c XX1234 for UPI AutoPay SERVICE on 06-Nov-2026.,txnparse
+ham,OTP 000000 for transaction of INR 999.00 on Card XX1234. Do not share.,txnparse
+ham,OTP 000000 to authorize debit of INR 999.00 from A/c XX1234. Valid for 5 minutes.,txnparse
+ham,Available balance in your A/c XX1234 is INR 15000.00 as of 06-Nov-2026.,txnparse
+ham,Your account balance is below INR 1000.00. Maintain sufficient balance.,txnparse
+ham,Statement generated for Card XX1234. Total due INR 15000.00. Minimum due INR 750.00. Pay by 25-Nov-2026.,txnparse
+ham,Reminder: INR 15000.00 outstanding on your Credit Card XX1234. Pay before 25-Nov-2026.,txnparse
+ham,Your Card XX1234 transaction for INR 799.00 at STORE was declined due to insufficient limit.,txnparse
+ham,Your Credit Card limit increased to INR 200000.00. Available limit INR 185000.00.,txnparse
+ham,Dispute for INR 944.00 transaction on Card XX1234 was rejected. This is a dispute status update.,txnparse
+ham,"Rs. 1,23,456.78 debited from A/c XX1234 at STORE. Bal Rs.9,87,654.32.",txnparse
+ham,A/C X1234 debited by 284.0 on date 06Nov26 trf to MERCHANT Refno .,txnparse
+ham,INR 250.00 debited from A/c XX1234 To STORE Balance INR 9750.00,txnparse
+ham,ICICI Bank Acct XX1234 debited for Rs 110.00 on 06-Nov-26; MERCHANT credited.,txnparse
+ham,Your A/c XX1234 has been debited at STORE. Contact bank for details.,txnparse
+ham,"Hi, I debited INR 500 from my bank for your order. Please pay me.",txnparse
+ham,आपके खाते XX1234 से ₹250.00 का भुगतान STORE को किया गया। उपलब्ध शेष ₹9750.00।,txnparse
+ham,તમારા ખાતા XX1234 માંથી ₹250.00 STORE ને ચૂકવાયા. ઉપલબ્ધ બેલેન્સ ₹9750.00.,txnparse
+ham,USD 19.99 spent using Credit Card XX1234 at GLOBAL STORE. Avl limit INR 100000.00.,txnparse
+ham,EUR 12.50 spent using Credit Card XX1234 at GLOBAL STORE.,txnparse
+ham,AED 31.89 spent using Card XX1234 at STORE. Rewards AED 0.19. Balance AED 30.35.,txnparse
+ham,INR 250.00 debited from A/c XX1234 to STORE. UPI Ref .,txnparse
+ham,You paid INR 250.00 to STORE using linked bank A/c XX1234. UPI Ref .,txnparse
+ham,INR 1000.00 added to WALLET from bank A/c XX1234.,txnparse
+ham,INR 799.00 purchase at STORE using PAY LATER account XX1234.,txnparse
+ham,Repayment INR 799.00 received for PAY LATER account XX1234.,txnparse
+ham,INR 500.00 debited from A/c XX1234 towards UPI Lite top-up.,txnparse
+ham,Cheque for INR 8500.00 paid from A/c XX1234.,txnparse
+ham,Cash deposit INR 2000.00 credited to A/c XX1234 at BRANCH.,txnparse
+ham,INR 1000.00 withdrawn from A/c XX1234. Fee INR 23.60 charged separately. Total debit INR 1023.60.,txnparse
+ham,Your account XX1234 is active. Contact support on <PHONE_NUMBER>.,txnparse
