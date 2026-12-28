@@ -8,6 +8,7 @@ import pandas as pd
 
 DATA_PATH = "data/sms.tsv"
 INDIA_DATA_PATH = "data/india_sms.csv"
+CHECK_PATH = "data/check_messages.csv"
 
 
 def load_data(path=DATA_PATH):
@@ -26,7 +27,12 @@ def load_data(path=DATA_PATH):
 
 
 def load_india_data(path=INDIA_DATA_PATH):
-    """Indian scams and genuine bank messages (see build_india_data.py)."""
+    """Indian scams and genuine messages (see build_india_data.py)."""
+    return pd.read_csv(path)
+
+
+def load_check_messages(path=CHECK_PATH):
+    """Messages written by hand to check the model. Never train on these."""
     return pd.read_csv(path)
 
 

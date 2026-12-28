@@ -6,7 +6,7 @@ import sys
 
 import joblib
 
-from step2_train import MODEL_PATH
+from step2_train import MODEL_PATH, verdict
 
 # text_cleaning.py swaps details for these words; show them in plain English.
 READABLE = {
@@ -45,8 +45,8 @@ def main():
     if len(sys.argv) < 2:
         sys.exit('Usage: python step3_predict.py "your message here"')
     probability, words = predict(load_model(), " ".join(sys.argv[1:]))
-    print(f"{'SPAM' if probability >= 0.5 else 'NOT SPAM'}  (spam score {probability:.0%})")
-    if words:
+    print(f"{verdict(probability).upper()}  (spam score {probability:.0%})")
+    if words and verdict(probability) != "normal":
         print("Words that looked spammy:", ", ".join(word for word, _ in words))
 
 

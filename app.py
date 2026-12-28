@@ -6,7 +6,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from step2_train import MODEL_PATH
+from step2_train import MODEL_PATH, verdict
 from step3_predict import load_model, predict
 
 st.title("SMS Spam Detector")
@@ -20,9 +20,15 @@ message = st.text_area("Paste a message", placeholder="Congratulations! You have
 
 if st.button("Check") and message.strip():
     probability, words = predict(model, message)
-    if probability >= 0.5:
+    answer = verdict(probability)
+    if answer == "spam":
         st.error(f"Looks like spam (spam score {probability:.0%})")
-    else:
+    elif answer == "normal":
         st.success(f"Looks normal (spam score {probability:.0%})")
-    if words:
+    else:
+        st.warning(
+            f"Not sure (spam score {probability:.0%}). Don't tap links or call numbers in it. "
+            "Check in the company's official app or website instead."
+        )
+    if words and answer != "normal":
         st.write("Words that looked spammy: " + ", ".join(f"**{w}**" for w, _ in words))

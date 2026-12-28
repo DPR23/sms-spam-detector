@@ -2,8 +2,8 @@
 import pandas as pd
 import pytest
 
-from step1_explore import load_data, load_india_data
-from step2_train import build_models, is_spam
+from step1_explore import load_check_messages, load_data, load_india_data
+from step2_train import build_models, is_spam, verdict
 from step3_predict import predict
 from text_cleaning import clean_text
 
@@ -60,6 +60,26 @@ def test_scam_is_flagged(model, message):
 ])
 def test_genuine_message_is_not_flagged(model, message):
     assert predict(model, message)[0] < 0.5
+
+
+@pytest.mark.parametrize("message", [
+    "Out for delivery: your Flipkart package will be delivered today by 8 PM.",
+    "Dear customer, your SBI debit card has been dispatched. Track on YONO app.",
+    "Your refund of Rs 799 for the returned item has been initiated. -Myntra",
+])
+def test_everyday_service_message_is_not_called_spam(model, message):
+    assert verdict(predict(model, message)[0]) != "spam"
+
+
+def test_verdict_has_three_answers():
+    assert [verdict(p) for p in (0.1, 0.29, 0.3, 0.6, 0.89, 0.9, 1.0)] == [
+        "normal", "normal", "not sure", "not sure", "not sure", "spam", "spam"
+    ]
+
+
+def test_check_messages_are_not_in_the_training_data(data):
+    seen = set(data["message"].map(clean_text))
+    assert not seen & set(load_check_messages()["message"].map(clean_text))
 
 
 def test_words_are_explained(model):

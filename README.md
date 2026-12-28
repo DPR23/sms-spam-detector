@@ -1,6 +1,6 @@
 # SMS Spam Detector
 
-Paste in a text message and it tells you whether it looks like spam, and which words gave it away.
+Paste in a text message and it answers **spam**, **normal** or **not sure**, and shows which words gave it away.
 It knows modern Indian scams too: fake SBI/YONO and KYC alerts, SIM blocking, electricity disconnection and lottery wins.
 A beginner machine learning project in Python with scikit-learn and Streamlit.
 
@@ -30,32 +30,49 @@ pytest                         # run the tests
 
 ## Results
 
-Logistic Regression beat Naive Bayes (F1 0.968 against 0.906 in 5-fold cross-validation).
+Logistic Regression beat Naive Bayes (F1 0.950 against 0.898 in 5-fold cross-validation).
 
-The original data is from the UK and Singapore, from before 2012, so I added 1,055 Indian messages: 838 scams and 217 genuine
-bank messages. This is the same model trained without and with them, tested on messages it had never seen:
+The original data is from the UK and Singapore, from before 2012, so I added 1,576 newer messages: 837 Indian scams,
+328 fake parcel and job scams from several countries, and 411 genuine Indian messages (bank alerts, OTPs, deliveries,
+bills, tickets and KYC notices). This is the same model trained without and with them, tested on messages it had never
+seen, and counting any score of 50% or more as spam:
 
-| | Without Indian messages | With Indian messages |
+| | Without added messages | With added messages |
 |---|---|---|
-| Indian scams caught | 123 of 168 (73.2%) | **166 of 168 (98.8%)** |
-| Genuine Indian bank messages wrongly flagged | 21 of 43 | **5 of 43** |
-| Original spam caught | 121 of 131 (92.4%) | 122 of 131 (93.1%) |
-| Original normal messages wrongly flagged | 4 of 904 | 6 of 904 |
+| Indian scams caught | 123 of 165 (74.5%) | **163 of 165 (98.8%)** |
+| Fake parcel and job scams caught | 56 of 69 (81.2%) | **68 of 69 (98.6%)** |
+| Genuine Indian messages wrongly flagged | 51 of 82 | **10 of 82** |
+| Original spam caught | 121 of 131 (92.4%) | 120 of 131 (91.6%) |
+| Original normal messages wrongly flagged | 4 of 904 | 5 of 904 |
 
-Accuracy is left out on purpose. On the original data, a model that always says "not spam" would score about 87% and catch nothing.
+### Three answers instead of two
+
+Many false alarms had middling scores, so the app says "not sure" between 30% and 90% and suggests checking the
+company's official app. The limits were chosen with cross-validation on the training data. What a user sees:
+
+| | Spam | Not sure | Normal |
+|---|---|---|---|
+| Indian scams (165) | 159 | 4 | 2 |
+| Genuine Indian messages (82) | 6 | 10 | 66 |
+| Hand-written scams (28) | 20 | 5 | 3 |
+| Hand-written genuine messages (40) | 0 | 8 | 32 |
+
+The hand-written messages are in `data/check_messages.csv` and are never used for training. Round 1 influenced which
+kinds of messages I added, so round 2 was written afterwards, before retraining, as a fresh check.
 
 ### Keeping the test honest
 
-- **Near-copies removed.** Scammers resend one template with tiny changes. 3,634 collected messages became 1,055, so the model is not tested on something it has practically seen.
-- **No shortcuts.** The scam data hides details with tags like `<URL>`. A model could learn "`<URL>` means scam" and look brilliant while learning nothing. Real links and hidden links are turned into the same word, and removing those words completely gave equally good Indian results.
+- **Near-copies removed.** Scammers resend one template with tiny changes. 4,475 collected messages became 1,576, so the model is not tested on something it has practically seen.
+- **No shortcuts.** The scam data hides details with tags like `<URL>`. A model could learn "`<URL>` means scam" and look brilliant while learning nothing. Real links and hidden links are turned into the same word.
 
 ## Limitations
 
-- **Genuine service messages are often flagged.** The genuine Indian examples are nearly all bank transactions. On 14 extra messages written by hand, it caught 5 of 7 scams but wrongly flagged 4 of 7 genuine ones: an electricity bill, an Amazon delivery, a debit card dispatch and a KYC reminder. The 5 of 43 above is therefore optimistic for everyday use.
-- **Many genuine examples are anonymised or made up**, because nobody publishes their real bank messages.
-- **Little Hinglish.** It missed "Bhai aapka lottery laga hai 25 lakh ka" and a fake parcel customs fee.
+- **Some genuine messages still worry it**, mostly ones with words scammers love, such as "KYC" or "documents". Most of these now get "not sure".
+- **It misses some scams completely:** Hinglish lottery messages, fake traffic challan apps, and "Papa, this is my new number, send money".
+- **Many genuine bank examples are anonymised or made up**, because few people publish their real bank messages.
+- It is a learning project. Do not rely on it alone to decide whether a message is safe.
 
-**Next step:** collect genuine delivery, bill, recharge and KYC messages, with personal details removed.
+**Next step:** more genuine messages and Hinglish scams, with personal details removed.
 
 ## Data
 

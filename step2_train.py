@@ -11,10 +11,16 @@ from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import make_pipeline
 
-from step1_explore import load_data, load_india_data
+from step1_explore import load_check_messages, load_data, load_india_data
 from text_cleaning import clean_text
 
 MODEL_PATH = "model.joblib"
+
+# In between these two, the honest answer is "not sure". Chosen with
+# cross-validation: above 0.9 few genuine messages are flagged by mistake,
+# and below 0.3 very few scams slip through.
+SPAM_FROM = 0.9
+NORMAL_BELOW = 0.3
 
 
 def build_models():
@@ -46,9 +52,29 @@ def is_spam(df):
 
 def report(title, model, test):
     """Count what the model got right and wrong on messages it has never seen."""
-    tn, fp, fn, tp = confusion_matrix(is_spam(test), model.predict(test["message"])).ravel()
-    print(f"  {title:<32} spam caught {tp:>3}/{tp + fn:<3} ({tp / (tp + fn):.1%})   "
+    tn, fp, fn, tp = confusion_matrix(is_spam(test), model.predict(test["message"]), labels=[0, 1]).ravel()
+    print(f"  {title:<28} spam caught {tp:>3}/{tp + fn:<3} ({tp / (tp + fn):.1%})   "
           f"genuine wrongly flagged {fp:>2}/{fp + tn}")
+
+
+def verdict(spam_probability):
+    if spam_probability >= SPAM_FROM:
+        return "spam"
+    if spam_probability < NORMAL_BELOW:
+        return "normal"
+    return "not sure"
+
+
+def report_verdicts(title, model, test):
+    """Count what a person using the app would see."""
+    said = pd.Series([verdict(p) for p in model.predict_proba(test["message"])[:, 1]], index=test.index)
+    print(f"  {title}")
+    for label, name in [("spam", "scams/spam"), ("ham", "genuine")]:
+        counts = said[test["label"] == label].value_counts()
+        if len(counts):
+            print(f"    {name:<11} " + "   ".join(
+                f"{answer}: {counts.get(answer, 0)}" for answer in ["spam", "not sure", "normal"]
+            ))
 
 
 def main():
@@ -56,6 +82,8 @@ def main():
     uk_train, uk_test = split(load_data())
     india_train, india_test = split(load_india_data())
     train = pd.concat([uk_train, india_train])
+    parcel_or_job = india_test["source"] == "smishing_imc25_world"
+    check = load_check_messages()
 
     # Choose a model using the training part only (5-fold cross-validation).
     # F1 combines precision and recall into one number; 1.0 is perfect.
@@ -77,8 +105,17 @@ def main():
     after = models[best_name].fit(train["message"], is_spam(train))
     for title, model in [("BEFORE (no Indian messages)", before), ("AFTER (with Indian messages)", after)]:
         print(title)
-        report("Indian test messages", model, india_test)
+        report("Indian test messages", model, india_test[~parcel_or_job])
+        report("Parcel and job scams", model, india_test[parcel_or_job])
         report("Original test messages", model, uk_test)
+        for number, messages in check.groupby("round"):
+            report(f"Hand-written, round {number}", model, messages)
+
+    print("\nWhat the app says (spam from 90%, normal below 30%, otherwise not sure)")
+    report_verdicts("Indian test messages", after, india_test[~parcel_or_job])
+    report_verdicts("Original test messages", after, uk_test)
+    for number, messages in check.groupby("round"):
+        report_verdicts(f"Hand-written, round {number}", after, messages)
 
     joblib.dump(after, MODEL_PATH)
     print(f"\nSaved to {MODEL_PATH}")
