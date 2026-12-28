@@ -8,6 +8,8 @@ A beginner machine learning project in Python with scikit-learn and Streamlit.
 
 ## Run it
 
+Needs Python 3.12 or newer.
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
@@ -26,7 +28,7 @@ pytest                         # run the tests
 2. **Clean** (`text_cleaning.py`): replace links, phone numbers, dates and amounts with plain words, so "call 98765..." and "call 91234..." count as the same thing.
 3. **Train** (`step2_train.py`): turn each message into numbers with TF-IDF, then compare two models using cross-validation on the training data.
 4. **Predict** (`step3_predict.py`): score a new message and show the words that pushed it towards spam.
-5. **App** (`app.py`): the same thing in a web page.
+5. **App** (`app.py`): the same thing in a web page. If there is no saved model, it trains one when it starts.
 
 ## Results
 

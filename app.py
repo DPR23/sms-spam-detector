@@ -6,16 +6,29 @@ from pathlib import Path
 
 import streamlit as st
 
-from step2_train import MODEL_PATH, verdict
+from step2_train import MODEL_PATH, train_final_model, verdict
 from step3_predict import load_model, predict
 
+st.set_page_config(page_title="SMS Spam Detector")
+
+
+# cache_resource keeps the model in memory, so this runs once, not on every click.
+@st.cache_resource(show_spinner="Getting the model ready. This takes a few seconds the first time.")
+def get_model():
+    if Path(MODEL_PATH).exists():
+        return load_model()
+    # A new server has no model.joblib, because it is not stored on GitHub.
+    return train_final_model()
+
+
 st.title("SMS Spam Detector")
+st.write("Paste a text message to see whether it looks like a scam.")
+st.caption(
+    "Remove OTPs, names and account numbers first. This app does not save what you paste. "
+    "It is a learning project and makes mistakes, so don't rely on it alone."
+)
 
-if not Path(MODEL_PATH).exists():
-    st.error("No trained model yet. Run `python step2_train.py` first.")
-    st.stop()
-
-model = st.cache_resource(load_model)()
+model = get_model()
 message = st.text_area("Paste a message", placeholder="Congratulations! You have won...")
 
 if st.button("Check") and message.strip():

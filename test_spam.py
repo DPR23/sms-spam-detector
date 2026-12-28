@@ -1,6 +1,7 @@
 """Run:  pytest"""
 import pandas as pd
 import pytest
+from streamlit.testing.v1 import AppTest
 
 from step1_explore import load_check_messages, load_data, load_india_data
 from step2_train import build_models, is_spam, verdict
@@ -99,3 +100,13 @@ def test_naive_bayes_also_works(data):
     probability, words = predict(nb, "Free prize, call now")
     assert 0 <= probability <= 1
     assert words == []
+
+
+def test_app_works_without_a_saved_model(monkeypatch):
+    """A new server starts with no model.joblib."""
+    monkeypatch.setattr("step2_train.MODEL_PATH", "does-not-exist.joblib")
+    app = AppTest.from_file("app.py", default_timeout=60).run()
+    assert not app.exception
+    app.text_area[0].set_value("Your SIM will be blocked today, call 9876543210 to update KYC")
+    app.button[0].click().run()
+    assert "Looks like spam" in app.error[0].value

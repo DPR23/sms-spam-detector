@@ -57,6 +57,12 @@ def report(title, model, test):
           f"genuine wrongly flagged {fp:>2}/{fp + tn}")
 
 
+def train_final_model():
+    """Train the chosen model on the training messages. Takes a few seconds."""
+    train = pd.concat([split(load_data())[0], split(load_india_data())[0]])
+    return build_models()["Logistic Regression"].fit(train["message"], is_spam(train))
+
+
 def verdict(spam_probability):
     if spam_probability >= SPAM_FROM:
         return "spam"
