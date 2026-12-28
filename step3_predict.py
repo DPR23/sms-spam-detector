@@ -8,6 +8,15 @@ import joblib
 
 from step2_train import MODEL_PATH
 
+# text_cleaning.py swaps details for these words; show them in plain English.
+READABLE = {
+    "weblink": "a link",
+    "longnumber": "a phone or long number",
+    "emailaddress": "an email or UPI ID",
+    "datetime": "a date or time",
+    "number": "a number",
+}
+
 
 def load_model(path=MODEL_PATH):
     return joblib.load(path)
@@ -29,7 +38,7 @@ def predict(model, message):
     names = vectorizer.get_feature_names_out()
     words = [(names[col], push) for col, push in zip(pushes.col, pushes.data) if push > 0]
     words.sort(key=lambda pair: pair[1], reverse=True)
-    return spam_probability, words[:5]
+    return spam_probability, [(READABLE.get(word, word), push) for word, push in words[:5]]
 
 
 def main():
