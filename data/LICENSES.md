@@ -9,15 +9,16 @@ SMS Spam Collection by Tiago Almeida and José María Gómez Hidalgo, UCI Machin
 
 The `source` column says where each message came from.
 
-### smishing_imc25 (scams)
+### smishing_imc25 and smishing_imc25_world
 
 Agarwal, Papasavva, Suarez-Tangil and Vasek, "Fishing for Smishing: Understanding SMS Phishing Infrastructure
 and Strategies by Mining Public User Reports", IMC 2025, https://doi.org/10.1145/3730567.3764431.
 Data: https://github.com/reportsmishing/Smishing-Dataset-IMC25. Licence: CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/).
 
-Changes made: kept English messages sent from Indian numbers that use a common scam story, hid remaining personal
-details, and removed near-copies.
+Changes made: chose English messages as described in `build_india_data.py`, hid remaining personal details, and
+removed near-copies. The original authors did not label any message as genuine: the `ham` rows were read and labelled
+for this project (`hand_checked_rows.json`), so any labelling mistakes there are ours.
 
 ### bank_sms_parser, smsledger, txnparse (genuine messages)
 
@@ -46,3 +47,7 @@ All three use the MIT License:
 > LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
+
+## check_messages.csv
+
+Written by hand for this project.

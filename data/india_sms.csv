@@ -42,7 +42,6 @@ spam,Dear User Your SBI-YONO A/C has been Blocked <DATE_TIME> Update Your PAN Ca
 spam,Dear consumer your electricity Power will be disconnected <DATE_TIME> PM your <DATE_TIME> bill is not updated please connect customer care no <PHONE_NUMBER>,smishing_imc25
 spam,['Dear SBI user Your SBI Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now' 'Dear SBI user Your SBI Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now'],smishing_imc25
 spam,Dear Customer Your SBI Bank account will be suspend <DATE_TIME> please click here to link and update your Pan no immediately.,smishing_imc25
-spam,Dear Customer Your SBI YONO account has been blocked ! <DATE_TIME> Please update your Pan Card <URL>,smishing_imc25
 spam,Dear Customer Your Electricity power will be disconnected. <DATE_TIME> at10.30 <URL>cause your <DATE_TIME> bill not update. Please contact our officer,smishing_imc25
 spam,Dear Customer Your Jio SIM Card Will Be Blocked Your Document Expire Please immediately Call <PHONE_NUMBER> Jio Team Support Within <DATE_TIME>. Thank You,smishing_imc25
 spam,Dear User Your SBI YONO ACCOUNT Will Be Blocked <URL>ease Update Your PAN Card immediately. Click on below the link.,smishing_imc25
@@ -51,7 +50,6 @@ spam,Dear Customer Your SBI YONO Account will be Blocked <DATE_TIME>. Please reu
 spam,Dear customer Your SBI BANK account has been blocked. Please update your KYC in click here link -,smishing_imc25
 spam,Dear customer your HDFC-BANK- A/C blocked <DATE_TIME> due toincomplete k-Y-C update your PAN-card and activate-BANK- A/C click here link <URL>,smishing_imc25
 spam,Dear customer Your <NAMED_ENTITY> documents has been <URL>ease contact customer care <US_BANK_NUMBER> <URL>r <NAMED_ENTITY> will be blocked within <DATE_TIME>.,smishing_imc25
-spam,DEAR HDFC USER Your A/C will be blocked today.update PANCARD for <URL>rify your account login with NetBanking kyc Click here <URL>,smishing_imc25
 spam,Dear SBI yono user your account will be block <DATE_TIME>. please update your PANCARD immediately. click the link <URL>,smishing_imc25
 spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here link Thank you SBI..,smishing_imc25
 spam,DEAR SBI YONO USER Your A/C will be Suspended <DATE_TIME> update PANCARD for KYC verify your account login with NetBanking Click <URL>,smishing_imc25
@@ -76,6 +74,7 @@ spam,Dear_CUSTOMER YOUR State_Bank.YONO ACCOUNT Will be CLOSE TODAY Due TO Incom
 spam,Dear Customer your S.B.I <NAMED_ENTITY> will be suspended. <DATE_TIME> please Update your PAN Card visit the link,smishing_imc25
 spam,Dear Customer You have 3 missed calls from <PHONE_NUMBER> The last missed call was at <DATE_TIME> on <DATE_TIME> Thankyou <NAMED_ENTITY>. Congratulations you are winner of {Meesho} company online shopping you win lucky prize {dzire car} and amount Rs(<US_DRIVER_LICENSE>) Registration service charges Rs {999} TR PAPER Charges {999}. Details contact for you helpline no{<PHONE_NUMBER>} website {<PHONE_NUMBER>} Rp LUC,smishing_imc25
 spam,"Dear H.D.F.C Customer.r your H.D.F.C NET ""BANKING will be suspended <DATE_TIME> please update your PAN card now visit below the link",smishing_imc25
+spam,Dear S.B.I User your Account will be blocked <DATE_TIME> please update your PAN CARD click here to link <URL> SBI,smishing_imc25
 spam,Hi <US_BANK_NUMBER> Transaction Successfully done of Rs 88750/- to Your Rummy A/C XXXXX92206. Withdraw it Now,smishing_imc25
 spam,Dear HDFC User your HDFC Bank Account will be block <DATE_TIME>. Please update your PAN Card Number click here link.,smishing_imc25
 spam,You Have Won The Prize Of <DATE_TIME> By KBC Department Please Collect Your Prize Urgent Follow The Company Rules And Regulations.,smishing_imc25
@@ -84,7 +83,6 @@ spam,Dear User Your SBI Account will be blocked <DATE_TIME>. Please update your 
 spam,['Dear SBI user\nYour YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number.\n<URL> TEAM' 'Dear SBI user\nYour YONO Account will be blocked <DATE_TIME>. Please click on the link to update your PAN CARD Number.\n<URL> TEAM'],smishing_imc25
 spam,Dear User SBI Account Will Be Blocked <DATE_TIME> please update your PAN Card Number Thank You SBI Bank click here <URL> Thank you SBI Team,smishing_imc25
 spam,Dear Sbi user Your Sbi A/C Account has been blocked <DATE_TIME>. Please update your PAN card number Immediately. Click on the link: <URL> .SBI,smishing_imc25
-spam,DEAR SBI USER Your A/C has been blocked <DATE_TIME>. Update PANCARD verify your A/C with login <NAMED_ENTITY> for KYC open the link <URL>,smishing_imc25
 spam,Dear Customer your SBI YONO Account will be Suspended by <DATE_TIME> please update your PANCard just click on the link,smishing_imc25
 spam,Dear HDFC user Your HDFC A/ C has been Blocked Please Update your PAN Card Click here to login your Net Banking update PAN card <URL>,smishing_imc25
 spam,Dear Customer You Have Got A Gift From Meesho Online Marketing Organized A Lucky Draw Contest After Registration You Can Take Car ( TATA SAFARI ) Or Money ( Rs. <US_DRIVER_LICENSE> ) As Your Choice. Contact <DATE_TIME>,smishing_imc25
@@ -99,7 +97,6 @@ spam,DEAR SBI USER Your A/C will be blocked <DATE_TIME> update your PANCARD for 
 spam,Dear Customer your ICICI Account has been Suspended please <DATE_TIME> Update your PANCARD number Click here on the link,smishing_imc25
 spam,Dear user Your SBI account has been closed <DATE_TIME>. Please update your Pan Card via given link,smishing_imc25
 spam,Dear customer your SBI bank account has been suspended for KYC. Please complete your KYC click here link <URL> SBI TEAM,smishing_imc25
-spam,Dear SBI YONO USER Your A/C will be blocked <DATE_TIME> Update PANCARD for KYC Verify login <NAMED_ENTITY> with. <NAMED_ENTITY> here,smishing_imc25
 spam,Dear Customer your YONO SBI A/c will be blocked <DATE_TIME> update your PAN CARD immediately Click here <URL> Download apk,smishing_imc25
 spam,Dear Customer Your SBI YONO account has been blocked <DATE_TIME> please update your PAN Card Immediately via link,smishing_imc25
 spam,Dear customer Your HDFC bank A/C had been suspended <DATE_TIME>'s due to incomplete K-YC.. Update your pan card online. Click here,smishing_imc25
@@ -107,13 +104,11 @@ spam,Dear Customer Your SBI BANK A/C Will be blocked <DATE_TIME> please update y
 spam,DEAR Customer Your SBI NET BANKING Account Will be Suspended TodayPlease Update Your PAN CARD for KYCClick here link <URL> Thank You,smishing_imc25
 spam,<NAMED_ENTITY> this side from Reliance jio your recharge now pending & no response your side so your <NAMED_ENTITY> number processed for Deactivation now so check your number after some time deactivate now,smishing_imc25
 spam,Dear SBI USER A/C will be blocked Updated PANCARD Verify login <NAMED_ENTITY> with <NAMED_ENTITY> hare https://,smishing_imc25
-spam,Dear S.B.I user your Y0N0 Account will be blocked <DATE_TIME>. please update your pan card click here to link,smishing_imc25
 spam,Dear user your HDFC NetBanking will be Blocked <DATE_TIME> update your pancard immediately click here link <URL> thanks,smishing_imc25
 spam,Dear Customer Your SBI Net Banking Account will be Blocked <DATE_TIME>. Please click on the link to update your PAN card http://,smishing_imc25
 spam,D'ear HDFC C'ustomer your HDFC NET BANKING will be suspended <DATE_TIME> please update your PAN card visit below the link <URL>,smishing_imc25
 spam,Dear Customer Your HDFC Netbanking A/C will be blocked by <DATE_TIME> please update your PANCARD Just click on link <URL>,smishing_imc25
 spam,Dear SBI bank customer your ACCOUNT has been BLOCK due to KYC call to bank <DATE_TIME> and opan your Account Thank <NAMED_ENTITY> bank of <LOCATION>,smishing_imc25
-spam,Dear Customer your S.B.I <NAMED_ENTITY> will be <URL> please Update your PAN Card visit the link <URL>,smishing_imc25
 spam,Dear SBI Yono Users Your A/ C will be Blocked Today Please Click on The link to Update Your Pan card,smishing_imc25
 spam,Dear Customer Your SBI YONO A/c will be blocked <DATE_TIME> Please Update PAN CARD Click here Update,smishing_imc25
 spam,Dear Jio User Your Jio Sim kyc has expired please reupdate your Aadhaar. Call customer care <NAMED_ENTITY> immediately. Your <NAMED_ENTITY> black within <DATE_TIME>. TeamJio Thankyou,smishing_imc25
@@ -124,7 +119,6 @@ spam,Dear Customer your HDFC NETBANKING Account will be Blocked <DATE_TIME> kind
 spam,Dear consumer Your electricity power connection will be Disconnected <DATE_TIME>. Because your <DATE_TIME> bill was not updated please immediately call our electricity officer Mr. <NAMED_ENTITY>. <DATE_TIME>,smishing_imc25
 spam,Dear User Your SBI YONO Account will be Closed <DATE_TIME> plz Update Your PAN Card in 10 mint immediately Click in link <URL>,smishing_imc25
 spam,Dear customer your HDFC account will be hold <DATE_TIME> please update your KYC immediately click here <URL>t/CxlCg,smishing_imc25
-spam,Dear Customer Your SBI YONO Account will be Blocked <DATE_TIME>. Please update your PAN car,smishing_imc25
 spam,Dear user your bank account will be blocked. pls Reupdate your PAN card and AADHAR <URL>s click here <URL>,smishing_imc25
 spam,Dear Sir/mam Your Electric metre number is temporarily blocked. Your power will be disconnected <DATE_TIME> at <DATE_TIME> from electric office. because your <DATE_TIME> bill was not updated. Please immediately contact with our electric officer on this number <PHONE_NUMBER> Thank you.,smishing_imc25
 spam,Dear SBI user your A/c will be closed <DATE_TIME>. Click here on the link and update your KYC <URL> SBI BANK,smishing_imc25
@@ -133,14 +127,12 @@ spam,Dear SBI Customer Your Account Has Been Blocked Due To KYC <URL>ease Contac
 spam,Dear HDFC USER Your Account Will be block <DATE_TIME> due to incomplete kyc please open link and update your pan card details,smishing_imc25
 spam,Dear customer your Electricity will be dis-connected <DATE_TIME> 9.30pm <DATE_TIME> bll not update Please Call Electricity Customer Care,smishing_imc25
 spam,Dear customer your HDFC A/C will be suspended <DATE_TIME> due to incomplete KYC immediately update your PAN card Click here,smishing_imc25
-spam,Dear Canara bank customer your account has been blocked due to KYC update within <DATE_TIME> please contact customer care <PHONE_NUMBER> continue your service.,smishing_imc25
 spam,Dear Customer Your SBI Account is disabled. Please click the link to update your PAN Number https://,smishing_imc25
 spam,Dear Customer Your electri city power will be dis-connect night 9:30pm bill is not update please call electri city officer number <DATE_TIME> Thanks,smishing_imc25
 spam,DEAR SBI USER Your SBI A/C has been blocked <DATE_TIME>. Up...,smishing_imc25
 spam,Dear Customer your ICICI BANK Account will be blocked <DATE_TIME> please update your PAN CARD immediately Click here <URL>,smishing_imc25
 spam,<NAMED_ENTITY> customer your <NAMED_ENTITY> has been suspended call <NAMED_ENTITY> officer <PHONE_NUMBER> immediately. Your sim will be blocked within <DATE_TIME>. Thank you <NAMED_ENTITY> team,smishing_imc25
 spam,SBI YONO Dear user your account will be blocked <DATE_TIME> verify your pancad for kyc. login with NetBanking click here the link.,smishing_imc25
-spam,Dear customer your HDFC Account has been blocked <DATE_TIME> please update your Pan card.,smishing_imc25
 spam,Dear Customer your SBI YONO NETBANKING Account Blocked. <DATE_TIME> Update your PAN card for KYC immediately click the link <URL>,smishing_imc25
 spam,Dear Customer Your electricity will be disconnected. <DATE_TIME> at <DATE_TIME> Your <DATE_TIME> bill was not update. Plz More details:- <UK_NHS> Thanks,smishing_imc25
 spam,<NAMED_ENTITY> sim user your Document Suspended Verification Kyc Pending please call our Customer Services call <PHONE_NUMBER> Your Service will Blocked Within <DATE_TIME> sim Thank you <NAMED_ENTITY> team,smishing_imc25
@@ -150,6 +142,7 @@ spam,Dear user your SBI Netbanking A/C will be blocked <DATE_TIME>. Please updat
 spam,Dear Customer your Saraswat bank account has been blocked <DATE_TIME> please update your pan card immediately click hare to link,smishing_imc25
 spam,Dear HDFC user Your HDFC Netbanking will be suspended <DATE_TIME>. Please click on the below link and update your PAN CARD details immediately,smishing_imc25
 spam,Dear SBI USER A/C will be blocked Update PANCARD for KYC Verification login with <NAMED_ENTITY> here <URL>,smishing_imc25
+spam,DEAR SBI USER Your A/C will be blocked today.update your PANCARD <URL>rify your account login NetBanking kyc upload Click here <URL>,smishing_imc25
 spam,Dear SBI user your A/c will be blocked <DATE_TIME> update your PAN card login <NAMED_ENTITY> click link,smishing_imc25
 spam,Dear SBI account holder your account will be Blocked please update your PANCARD click here Link,smishing_imc25
 spam,Dear SBI Yono Users Your A/C will be Suspended Please Click on The link to Update Your Pan card,smishing_imc25
@@ -158,6 +151,7 @@ spam,Dear. Customer Your Electricity Power will disconnect at 9:30pm as your <DA
 spam,Dear Customer Your Jio SIM Document Verifications is Pending Please Call Our Customer No <PHONE_NUMBER> Your Service Wlll Be Blocked Within24 HrsCall immediately,smishing_imc25
 spam,Dear Consumer This is inform That Your Electricity Power Will Be (Disconnected) <DATE_TIME> At <DATE_TIME> From Electricity Office Because Your <DATE_TIME> Bill Was Not Updated Please immediately Contact With Our Electricity Officer Or Send WhatsApp payment screenshot <PHONE_NUMBER> Thank You..,smishing_imc25
 spam,Dear Customer your SBI BANK A/C will be blocked <DATE_TIME> please update your PAN number follow the link <URL> Thank You,smishing_imc25
+spam,Dear user Your SBI YONO account has been blocked ! <DATE_TIME> Please update your Pan Card,smishing_imc25
 spam,Dear Customer your Paytm 'Account will be suspended by <DATE_TIME> please.Update your. PANCARD Click here link~,smishing_imc25
 spam,Dear Customer your HDFC bank Debit Credit card has been blocked <DATE_TIME> please update your pan card immediately click link and update,smishing_imc25
 spam,Dear Customer SBI Your YONO Account Will be blocked <DATE_TIME> please update your PAN Card details via given link.,smishing_imc25
@@ -197,6 +191,7 @@ spam,Dear Customer your Paytm wallet account has been block <DATE_TIME> please U
 spam,Dear Customer your HDFC Bank Account Will be Suspended Today Please <NAMED_ENTITY> now visit <URL>,smishing_imc25
 spam,Dear Customer Your SBI Net Banking Account will be Blocked <DATE_TIME>. Please click on the link to update your PAN card,smishing_imc25
 spam,Dear consumer Your electricityts will be disconnected <DATE_TIME> at 9.30pm because your <DATE_TIME> bill is not updated. Please Contact electricityts officer <DATE_TIME>,smishing_imc25
+spam,Dear Customer your S.B.I <NAMED_ENTITY> will be <URL> please Update your PAN Card visit the link <URL> -SBIpan,smishing_imc25
 spam,Notification. Dear Consumer Your {Electricity} Power Will Be (Disconnected) <DATE_TIME> At <DATE_TIME> From {Electricity} Office Because Your <DATE_TIME> Bill Was Not Updated Please immediately Contact With Our E'lectricity Officer Or Send WhatsApp Payment Screen Shot Or <NAMED_ENTITY>.. <PHONE_NUMBER> Thank You,smishing_imc25
 spam,Dear customer Your H D F C. Net banking will be Block <DATE_TIME>. Click on the link to update your P A N. Immediately- <URL>,smishing_imc25
 spam,Dear SBI Account User Your Account has been blocked <DATE_TIME> please update PAN card again Update Online Processing Self Verify here <URL> SBI TEAM,smishing_imc25
@@ -209,9 +204,9 @@ spam,Dear Customer your SBI NET-BANKING Account Will be Blocked Today Please <NA
 spam,NEW DHAMAKA OFFER HDFC BANK Providing Personal loan @10.35% loan amount Maximum 75lakh & 7yrs No locking period No hidden charges Apply call <PHONE_NUMBER>,smishing_imc25
 spam,SBI Account Will Be Blocked <DATE_TIME> please update your PAN Card Number Thank You SBI Bank click here <URL>tp://<URL> SBI Team,smishing_imc25
 spam,"Dear user your ""PAYTM"" account will be blocked within <DATE_TIME>. please update your PAN card click in link and update your Paytm <URL>",smishing_imc25
+spam,Dear Canara Bank Customer Your Account has been blocked due to KYC update within <URL>s Please Contact <UK_NHS> to continue your <URL>ank you,smishing_imc25
 spam,YONO AC-COUNT will be Blocked <DATE_TIME> please update your PAN Card number Click here link.,smishing_imc25
 spam,Dear SBI customer your account has been blocked due to KYC is pending. Please call our executive at Service <PHONE_NUMBER> to Thank you,smishing_imc25
-spam,DEAR SBI Coustomer Your Y0N0-SBI A/C Has Been Blocked Due To Kyc Within <DATE_TIME> Please update Pan-Card Click here <URL>,smishing_imc25
 spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here link..,smishing_imc25
 spam,Dear customer your electricity connection will be disconnected soon please contact your electricity officer for details. Please immediately call on the number given below. <US_BANK_NUMBER>,smishing_imc25
 spam,DEAR SBI YONO USER YOUR A/C WILL BE BLOCKED TODAY PLEASE UPDATE PAN CARD FOR EKYC AS RBI GUIDELINES THROUGH <URL> here.,smishing_imc25
@@ -226,14 +221,13 @@ spam,Dear SBI customer your account has been blocked due to KYC kindly contact c
 spam,Your A/C will be blocked By <DATE_TIME> Please update your PAN Card Number click here...,smishing_imc25
 spam,Dear Customer Your HDFC bank account KYC has been Suspended <DATE_TIME> please update your PAN Card Immediately via link <URL> Thank you,smishing_imc25
 spam,Alert Dear Customer Your ICICI BANK Account Has Been blocked <DATE_TIME> please Immediately Update Your PAN CARD please imobile <URL>le down side give you Our complete your KYC Thank your Team ICICI Bank,smishing_imc25
-spam,Dear customer your SBI Account YONO and netbanking will be block <DATE_TIME>. Please update your pan card now click,smishing_imc25
 spam,Dear User Your SBI Y0N0 A-C will be suspended please updat...,smishing_imc25
+spam,Dear User your S.B.I <NAMED_ENTITY> will be <URL> please Update your PAN Card visit the link <URL>,smishing_imc25
 spam,Dear SBI User Your tele-verification is pending. Please call our executive <PHONE_NUMBER> Service will be stopped within <DATE_TIME> Thanks SBI,smishing_imc25
+spam,Dear CANARA BANK Customer Your Account Has Been Blocked Due To KYC within <DATE_TIME> To Continue Your Servicess,smishing_imc25
 spam,"Dear Customer your ""HDFC"" Bank A/C Has Been blocked <DATE_TIME>. Please Follow the Link And update your 'Pan number' Now <URL>",smishing_imc25
 spam,Dear user your HDFC Account is blocked pls update PAN CARD Click here link-,smishing_imc25
 spam,Dear Customer your HDFC Account has been blocked <DATE_TIME>. Please update your PAN Number via link,smishing_imc25
-spam,Dear consumer your electricity powar will be disconnected to night at <DATE_TIME> form electricity office because your <DATE_TIME> bill was not update please call <PHONE_NUMBER> thanks you,smishing_imc25
-spam,Dear SBI user your Y0N0 NetBanking Account will be Blocked <DATE_TIME>. please update your Pan Card click here below the link <URL>,smishing_imc25
 spam,Dear customer HDFC Bank account will be Suspend <DATE_TIME> please click here to link and update your PAN no.,smishing_imc25
 spam,Dear Paytm user Your paytm account has been blocked <URL>ease update your PAN <URL>mediately click on the link: <URL>,smishing_imc25
 spam,Dear SBI Customer your Account will be Blocked <DATE_TIME>. Please KYC / PAN Card update below link <URL>,smishing_imc25
@@ -243,7 +237,6 @@ spam,Dear Customers your HDFC Netbanking Account will be blocked .Today please U
 spam,Pre-approved loan of Rs...,smishing_imc25
 spam,Congratulations! You are eligible for Lifetime Free AU Bank Credit Card with limit upto 10 Lakhs. No income document required,smishing_imc25
 spam,Dear SBI YONO User your account will be blocked please update your PAN CARD immediately given via link,smishing_imc25
-spam,Dear Customer Your ElectrIcIty power will be disconnect at 9:30pm as your <DATE_TIME> bill wasn't update Call us <PHONE_NUMBER> Immeditely Thank you.,smishing_imc25
 spam,Dear Customer your paytm wallet account has been blocked <DATE_TIME> please update your pan card immediately click hare to link,smishing_imc25
 spam,SBI <NAMED_ENTITY> USER Dear Your a/c suspend <DATE_TIME> please immediately upload your pan card with net banking login click here the link.,smishing_imc25
 spam,Dear SBI Customer Your SBI yono. A/ c-will be Suspended Today Update Your PANCard number-Click here website,smishing_imc25
@@ -266,20 +259,18 @@ spam,Dear customer your SBI Net banking account has been blocked <DATE_TIME>. up
 spam,Dear User Your SBI YONO A/C Will Be Blocked please Update Your PAN card immediately Click on link <URL> SBI,smishing_imc25
 spam,Dear SBI user your SBI Account will be Block Today Please click on the link and update your PAN no. immiedately-,smishing_imc25
 spam,Dear SBI Customer Your SBI Netbanking will be blocked <DATE_TIME>. Please click here the link. And update your PAN CARD Number Immediately,smishing_imc25
-spam,DEAR SBI YONO USER Your A/C has been BLOCKED <DATE_TIME>. Please update PAN CARD for EKYC through.. <NAMED_ENTITY>. click here.,smishing_imc25
 spam,DEAR SBI Y0N0 USER Your Account will be blocked <DATE_TIME> please update your PANCARD & immediately click here link.,smishing_imc25
+spam,Dear SBI YONO USER Your A/C will be blocked <DATE_TIME> Update PANCARD for KYC Verify login <NAMED_ENTITY> with.. <NAMED_ENTITY>,smishing_imc25
 spam,Dear customer your icici bank debit/credit card has been blocked <DATE_TIME>. Please update your pan card. Click link and update Now,smishing_imc25
-spam,Dear SBI Customer Your SBI YONO Account has been Suspended <DATE_TIME> please Update Your PAN Card number Click here link http://,smishing_imc25
 spam,Dear India Post Payment Bank User Your Account Has been blocked <DATE_TIME> please update your pan card click here the link,smishing_imc25
 spam,Dear Customer_YOUR_State_Bank Y0N0_ACCOUNT Will be CLO5E TODAY Due To Incomplete kyC plz Update YOUR PAN-Number 0pen The Link_,smishing_imc25
 spam,Dear customer your HDFC account has been block <DATE_TIME> please update your pan card <URL>ik the <URL>,smishing_imc25
 spam,Dear Customer your SBI NET-BANKING will be block <DATE_TIME>. please update your PAN-CARD click here link,smishing_imc25
-spam,Dear SBI User Your Netbanking Account will be suspended by <DATE_TIME> please Update your PANCARD Click here link <URL>,smishing_imc25
 spam,Dear HDFC Customer. Your HDFC Net. BANKING will be Suspended. <DATE_TIME> pleaseUpdate Your PAN CARD. Now visit below <URL> thank you,smishing_imc25
 spam,DEAR SBI YONO USER Your A/c.will be Blocked <DATE_TIME> update PANCARD for <URL>rify your account with <URL> here <URL>,smishing_imc25
 spam,Dear Customer Your PayTm A-C K Y C has been Suspended. Please Re-verify your K Y C follow the link and Update - <URL>,smishing_imc25
-spam,Notification. Dear Consumer Your Electricity power.will be disconnected. <DATE_TIME> at <DATE_TIME> from electricity office. because your <DATE_TIME> bill .was not update. Please immediately contact with our electricity officer <DATE_TIME> Thank you.,smishing_imc25
 spam,KYC update is due for HDFC account! please update it by clicking <URL> else your account will be blocked thanks.,smishing_imc25
+spam,Dear SBI User Your SBI YONO Account will be Blocked Today Please <NAMED_ENTITY> here link.,smishing_imc25
 spam,Dear Customer your 'S.B.I' NET BANKING Account will be Blocked by <DATE_TIME> Please Update Your Pan card now visit the link<URL> thank you,smishing_imc25
 spam,Dear SBI customer your account has been BLOCKED due to KYC is pending. Immediately call to BANK <US_BANK_NUMBER> and open your account Thank you SBI,smishing_imc25
 spam,Dear Coustmer your HDFC Account will be blocked please update your PAN CARD immediately given via link <URL>,smishing_imc25
@@ -287,12 +278,13 @@ spam,Dear SBI user your SBI Account will be Block Today Please click on the link
 spam,Dear Electricity Customer Your Electricity Power will be disconnected <DATE_TIME> at <DATE_TIME> from Electricit.y office becaus'e your <DATE_TIME> bill.was not update. Please contact immediately' office <PHONE_NUMBER> Thank you',smishing_imc25
 spam,Dear Customer Your ELECTRICITY POWER Will Be DISCONNECTED .TONIGHT at <DATE_TIME> From ELECTRICTY <URL>cause Your <DATE_TIME> <NAMED_ENTITY>. Please Immediately CONTECT With Our EIECTRICITY Officer. <DATE_TIME> .Thank You,smishing_imc25
 spam,Dear HDFC User Your HDFC account will be deactivated <URL>ease click on the Link below and update PAN card immediately,smishing_imc25
+spam,Dear SBI user Your SBI Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now <URL>,smishing_imc25
 spam,Dear customer your sbi YONO account will be suspended by <DATE_TIME> please update your pan card now visit the link https://,smishing_imc25
 spam,Dear consumer Your electricity's will be disconnected <DATE_TIME> at 9.30pm because your <DATE_TIME> bill not updated. Please Contact electricity's officer <DATE_TIME>,smishing_imc25
 spam,Dear user your S.B.I Netbanking A/C will be Hold <DATE_TIME> please update PAN Card click the link,smishing_imc25
 spam,Dear Customer Your <NAMED_ENTITY> Has Been Pending. Please Call. <PHONE_NUMBER>. Customer Care no. Immediately. Your Sim Will Deactivate Within <DATE_TIME>. JIO Team !!,smishing_imc25
 spam,Dear SBI user your A/C will be suspended <DATE_TIME>. Please update your pan card click here link <URL>,smishing_imc25
-spam,DEAR Customer SBI yono USER your A/C will be blocked <DATE_TIME>. Please update your PAN CARD number <DATE_TIME> is last date Click here link,smishing_imc25
+spam,Dear Customer your SBI Netbanking A/C will be Suspended <DATE_TIME> please Update your PANCARD number Click the link <URL>,smishing_imc25
 spam,Dear Customer your 'S.B.I!' NET BANKING Account will be Blocked by <DATE_TIME> Please Update Your Pan card now visit the link <URL>,smishing_imc25
 spam,Dear consumer Your electricity power connection will be Disconnected <DATE_TIME>. Because your <DATE_TIME> bill was not updated please immediately call our electricity officer Mr <NAMED_ENTITY> of power would like to clarify that although we encourage our consumer's to always keep updated. Now you update your bill by just calling our electricity helpline number : CALL NOW. <PHONE_NUMBER> Follow our official social media accounts @ministryofpower on twitter facebook instagram and <LOCATION>.,smishing_imc25
 spam,Dear customer your jio 'SIM' documents has been Expired <DATE_TIME>. please call customer care no <PHONE_NUMBER> immediately your <NAMED_ENTITY> 'SIM' blocked within <DATE_TIME> thank you. <NAMED_ENTITY>,smishing_imc25
@@ -301,6 +293,7 @@ spam,Dear user your HDFC Netbanking Account will be Closed <DATE_TIME> please up
 spam,Dear user your HDFC bank Account will be suspended ! <DATE_TIME> please update your PAN CARD click here thank you!,smishing_imc25
 spam,Dear c𝚞stomer your (SIM) use Document has been expired <DATE_TIME> .please call customer care number <UK_NHS> immediately. your(SIM)will be blocked <DATE_TIME>. Thank you <NAMED_ENTITY>.,smishing_imc25
 spam,DEAR Customer your S.B.I A/C will be blocked <DATE_TIME> please update your PAN follow the <URL>,smishing_imc25
+spam,Dear customer your SBI Account Y0N0 and netbanking will be block <DATE_TIME>. Please update your pan card now click here,smishing_imc25
 spam,User Your H.D.F.'C_Netbanking A/C has been BLOCKED. <DATE_TIME> Update Your PAN:Card <URL> here,smishing_imc25
 spam,Dear customer your hdfc-bank netbanking. And A/C will be block <DATE_TIME>. Please update your Pan card now click here <URL>,smishing_imc25
 spam,Ola Money Legal department. Please make the payment. You taken <DATE_TIME> from company without any intimation. Legal has been started against you. You will be punishable for false commitment we have mail your legal documents (Pan card) to the legal department. Your file is in legal process and your bank account will be <LOCATION> within <DATE_TIME>. If anything happens with you and your legal document (Pan card) it's full of your responsibility. Sorry to say you that we have started call on your all reference numbers. now we are going to call your refrence.,smishing_imc25
@@ -310,9 +303,9 @@ spam,Dear user Your SBI YONO ACCOUNT Will Be Blocked <DATE_TIME> please update y
 spam,DEAR SBI YONO USER Your A/C will be Suspended todey update PANCARD for KYC varify Your account for login With Net banking click,smishing_imc25
 spam,Hello [redacted] Transaction successfully done of Rs.99860/- into Your Rummy Account on <DATE_TIME>. Withdraw it now.,smishing_imc25
 spam,Dear Customer Your HDFC Credit Card Rewards Points Worth Rs.4987 will expire <DATE_TIME> Kindly Redeem your points in Cash Click here <URL>,smishing_imc25
-spam,DEAR SBI YONO USER Your A/C will be Suspended <DATE_TIME> update PANCARD for KYC verify your account login with NetBanking Click'hear,smishing_imc25
 spam,Dear User Your HDFC NetBanking.will be Suspended <DATE_TIME> Please update your PAN Card No Click here Link <URL>,smishing_imc25
 spam,I am khusboo from HDFC bank Documents.. 👉 Pan card 👉 Aadhar card 👉 Passport size photo 👉 <DATE_TIME> latest credit card statement Send me these all documents,smishing_imc25
+spam,Dear SBI Customer your YONO Account will be blocked <DATE_TIME> please update your PAN Card within <DATE_TIME> click the link,smishing_imc25
 spam,SBI yono user your A/C will be blocked <DATE_TIME> update PAN NUMBER for EKYC click here,smishing_imc25
 spam,Dear Customer your Paytm A/C will be blocked <DATE_TIME> due To incomplete kyc 10 min click here link <URL>,smishing_imc25
 spam,Dear User Your SBI ACCCOUNT Will Be Block <DATE_TIME>. Please Update Your PAN Card <URL> on the link,smishing_imc25
@@ -322,17 +315,14 @@ spam,Dear customer your Paytm kyc has been suspend to verify your kyc click in l
 spam,Good News Transaction successfully done of Rs.98650/- into Your Rummy Account on <DATE_TIME>. Withdraw it now.,smishing_imc25
 spam,Mudra Yojana 2023 - Rs.<US_DRIVER_LICENSE> is ready to sanctioned - Verify your mobile number and check Loan eligibility in <DATE_TIME>!,smishing_imc25
 spam,Dear IPPB User Your INDIA POST PAYMENT BANK Account will be blocked <DATE_TIME>. Kindly Update Your Pan No. immediately via link-<URL>,smishing_imc25
-spam,Dear SBI user Your SBI YONO account has been blocked <DATE_TIME> please update your PAN Card Immediately by link <URL> SBI TEAM,smishing_imc25
 spam,DEAR USER Your HDFC Netbanking will be Block <DATE_TIME>. Click on the link to update your PAN no. <URL>way <URL> DEAR USER Your HDFC Netbanking will be Block <DATE_TIME>. Click on the link to update your PAN no. <URL>way <URL>,smishing_imc25
 spam,Dear Customer your SBI BANK ACCOUNT Will Suspend Re-verify KYC Updated your ACCOUNT follow the link <URL> sbibank Team Thank you,smishing_imc25
 spam,Dear Customer HDFC A/C will be block <DATE_TIME> please update your pan immediately Follow the link https://,smishing_imc25
 spam,Dear User Your HDFC-NetBanking A/C Will be Block <DATE_TIME> Update Your PAN Card <URL> here <URL> Dear User Your HDFC- NetBanking A/C Will be Block <DATE_TIME> Update Your PAN Card <URL> here <URL>,smishing_imc25
 spam,<NAMED_ENTITY> Your A/C Will be Blocked Some <DATE_TIME>. please update your PAN CARD Click here link.,smishing_imc25
 spam,hello Your car loan EMI still pending We are trying to contact you but o response by your side . please pay <DATE_TIME> and send payment proof for update. otherwise your case will auto refer to field team and team will visit to your reg. address . NOTE -: Delay of payment will effect your cibil score and it shows red flag on your PAN number.,smishing_imc25
-spam,['Dear HDFC UserYour A-C will be suspended please update your pancard IMMEDIATELY click <URL>' 'Dear HDFC UserYour A-C will be suspended please update your pancard IMMEDIATELY click <NAMED_ENTITY>],smishing_imc25
 spam,['Dear User Your SBI-YONO A/C has been Blocked <DATE_TIME> Update Your PAN Card <URL> here link' 'User Your H.D.F.C_Netbanking A/C has been BLOCKED. <DATE_TIME> Update Your PAN:Card <URL> here'],smishing_imc25
 spam,Dear HDFC User Your HDFC account will be blocked <DATE_TIME>. Please click on the link given below and update PAN number immediately.,smishing_imc25
-spam,Dear user your HDFC Netbanking A/C will be blocked <DATE_TIME>. Please update PAN CARD Immediatelly. <URL>,smishing_imc25
 spam,Important notice from the official please pay attention ! ! ! ! Hello dear customer your Easy Money loan is due <DATE_TIME>!!! Please repay in time to avoid overdue overdue we will contact your family. Maintaining a good credit repayment rating will help you get higher loan amounts and better deals. Now we are just kindly contacting you without notifying other emergency contacts please complete the loan kindly. Easy Money link: <URL>,smishing_imc25
 spam,Now our company offer online part-time job that only needs to watch the YouTube video about 10-20 seconds give a LIKE SUBSCRIBE the YOUTUBE . Each YouTube is 50rs and this is just a task for new hires. After you become a regular employee you can earn at least 2000 to 30000 Rupees a day using mobile devices in your free time.,smishing_imc25
 spam,Dear Customer Your electricity will be disconnected. <DATE_TIME> at <DATE_TIME> Your <DATE_TIME> bill was not update. Call electricity office Immediately'y <PHONE_NUMBER>.,smishing_imc25
@@ -344,12 +334,10 @@ spam,(MEESHO company)Dear Customer You are winner of Meesho company online shopp
 spam,HDFC BANK PERSONAL LOAN Rate of interest starts at 10.30% within 24hrs Disbursement No locking period No hidden charges To apply Call <PHONE_NUMBER>,smishing_imc25
 spam,DEAR HDFC Netbanking will be Blocked <DATE_TIME> Please click on the link to update your Pan_Card no .immediately-<URL>,smishing_imc25
 spam,Dear Customer Your Jio SIM Document Verification is Pending Please Call Our Customer No <PHONE_NUMBER> your Service Will Be Blocked Within <DATE_TIME><URL>ll immediately,smishing_imc25
-spam,Dear Customer your HDFC NET-BANKING Account Will be Blocked Today Please Update,smishing_imc25
 spam,Your HDFC Bank Credit card Reward point Rs 6000 expired <DATE_TIME>. kindly deposit your point into cash by click here,smishing_imc25
 spam,DEAR CUSTOMER CONGRATULATIONS IN FLIPKART COMPANY YOUR SECOND LUCKY WINNER TATA NEXON CAR CONTACT FOR=<PHONE_NUMBER> WHATSP <URL>MBER=<PHONE_NUMBER>,smishing_imc25
 spam,Dear User Your HDFC NetBanking will be Suspended. Today Please Update Your Pan Card no Click here link,smishing_imc25
 spam,Dear HDFC Customer Your HDFC Account has been Blocked Due to KYC please Update Pan-Card by link,smishing_imc25
-spam,Dear Customer Your HDFC Netbanking Account will be blocked by <DATE_TIME>. please Update your PANCARD now,smishing_imc25
 spam,HDFC Bank : Dear Customer Your Bank Account will be blocked <DATE_TIME>. Please Update your KYC click to link - https://,smishing_imc25
 spam,HDFC Bank : Dear Customer Your Bank Account will be blocked <DATE_TIME>. Please Update your KYC click to link - <URL> HDFC Team,smishing_imc25
 spam,Dear customer your H.D.F.C Bank account will be Blocked by <DATE_TIME> please update your PAN card click to link <URL>,smishing_imc25
@@ -418,7 +406,7 @@ spam,Dear Customer Your (ATM-DEBIT) CARD Has been BLOCKED For SECURITY REASONS. 
 spam,Dear Customer Ur PayTM KYC Has been expired <URL>ease call Customer care no <PHONE_NUMBER> immediately. Ur PayTM Account blocked within <URL>ank YOU,smishing_imc25
 spam,Your Business loan request has been accepted. Check your loan amount.,smishing_imc25
 spam,Congrats your A/C No. XXXXX can be Credited with Rs. 500 Verify your Email Id and <NAMED_ENTITY> now,smishing_imc25
-spam,"Hello Dear, <NAMED_ENTITY> selected_under BusinessLoan_Yojana of Rs. 69,85000. Verify your details >> <URL> Loan for existing Business only!",smishing_imc25
+spam,"Hello, <NAMED_ENTITY> selected_under BusinessLoan_Yojana of Rs. 69,85000. Verify your details >> <URL> Loan for existing Business only!",smishing_imc25
 spam,Congratulations your PAYTM A/C No. XXXXX can be Credited upto Rs. 5000 Register now,smishing_imc25
 spam,Dear customer your wallet kyc verification done successful get your cashback activated Rs 1205 receive click here link and login your paytm.,smishing_imc25
 spam,Dear SBI user your SBI YONO Account will be block <URL>ease click here link update your PAN CARD Number. Thank you,smishing_imc25
@@ -449,7 +437,6 @@ spam,"Dear Customer, Your application ID RRN/567/xxx67 has approved for MSME Bus
 spam,Dear customer your <LOCATION> has been suspended verify your KYC click in link and login to Paytm <URL> Call our customer service <PHONE_NUMBER>,smishing_imc25
 spam,MSME Business loan Ref. No. is LN57-121Z62-XXX6 Generated successfully. Verify your details Now -,smishing_imc25
 spam,Dear Customer your SBI bank account has been suspended for Verification please complete your KYC By click here link <URL>,smishing_imc25
-spam,Dear customer your account has been blocked due to KYC Update within <DATE_TIME>. Please contact customer care <DATE_TIME> to continue your <URL>ank you,smishing_imc25
 spam,Dear Customer Your SBI YONO Verification is Pending <DATE_TIME>. Your <NAMED_ENTITY> is Going To Blocked After Some Time Kindly Please Update Your Pan Card Please Click This Link For Update,smishing_imc25
 spam,"Dear, Customer Your SBI A/C has been suspended. Please update your KYC immediately. Click here website,",smishing_imc25
 spam,Dear A/c Holder Your SBI Bank Account will be Blocked Update your Document Now visit SBI website <URL> Update by Net Banking,smishing_imc25
@@ -464,7 +451,6 @@ spam,DEAR SBI CUSTOMER YOUR SBI YONO ACCOUNT & DEBIT CARD WILL BE BLOCK ON <DATE
 spam,Dear AXIS Bank Customer your AXIS Bank savings Account has been Block on 24 hr's To continue your account Please Update your bank account immediately kindly please visit below the link <URL>,smishing_imc25
 spam,Dear SBI customer your account has been blocked and hold your Amount due to KYC Updated within <DATE_TIME>. Please contact customer care <PHONE_NUMBER> thanks for sbi,smishing_imc25
 spam,"Dear customer your SBI A/C KYC has been not completed, <URL>plete your kyc Click here link submit your details",smishing_imc25
-spam,Dear Customer Your State Bank of India A/C will be suspended. Please update your KYC details immediately. Click here link,smishing_imc25
 spam,Congratulations..!! Your Loan Amount for Rs.90000.00 is Successfully Approved Check Your Loan Status,smishing_imc25
 spam,Dear Customer your Paytm KYC has been suspended. Please update your Paytm Video KYC click here link -,smishing_imc25
 spam,"Dear customer, Your State bank of india account has been suspended. Please Aadhaar card update in your account click here link - <URL>",smishing_imc25
@@ -476,7 +462,6 @@ spam,Dear SBI user Your SBI YONO And Sbi Account will be blocked within <DATE_TI
 spam,"Small cash Hello, how come your loan has not been paid off? Please pay off the loan <DATE_TIME>. If we do not receive your repayment before <DATE_TIME>. We will notify your family and friends and upload your information to the national blacklist. In the future, all your loans will be deemed invalid, and no loan company or bank will support you. After the repayment is successful, you can borrow again, and the loan amount will increase to 10000-15000. At the same time, the loan days increase Small cash App download address:",smishing_imc25
 spam,MY Dear Customer Your <NAMED_ENTITY> bank Accounts KYC has been suspended please update your KYC click in link and activate your icic bank account,smishing_imc25
 spam,Dear SBI user your SBI Bank Account KYC will be suspend <DATE_TIME>. Please click here link to Update your PAN CARD Number. <URL> Thank You SBI.,smishing_imc25
-spam,"Dear, Customer Your SBI Account Will be Suspended! Please Re KYC Verification Update Click here",smishing_imc25
 spam,Dear Bank of maharashtra customer your accounts will be suspended on <DATE_TIME> To Reactivate your accounts Please visit below the links,smishing_imc25
 spam,ICICI Bank Dear customer your Account ATM card has been Blocked Unblock Account ATM card please follow the link <URL>,smishing_imc25
 spam,Dear customer your SBI Bank account has been suspended please complete your KYC in <DATE_TIME> immediately click here link <URL> .Thank you,smishing_imc25
@@ -495,9 +480,10 @@ spam,"['Dear user your hdfc Bank Account will be blocked! <DATE_TIME> please upd
 spam,Dear customer your SBI Bank account is Blocked due to Incomplete KYC plz Complete your KYC to call immediately <DATE_TIME>. Team SBI.,smishing_imc25
 spam,"Dear customer, Your SBI account has been blocked. Please update your KYC in click here link – <URL>",smishing_imc25
 spam,"Dear SBI User, Your A/C will be Blocked <DATE_TIME>, Up-date your Pan Card, for KYC. Verify your account with Net-Banking click here <URL>",smishing_imc25
+spam,Dear user your YONO SBI. Netbanking account will be suspended <DATE_TIME> please update your PAN card click here link,smishing_imc25
 spam,"Dear user your, HDFC bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here <URL> thank you!",smishing_imc25
-spam,"DEAR SBI USER, Your A/C will be blocked today.update your PANCARD for <URL>rify your account login NetBanking kyc upload Click here.",smishing_imc25
 spam,Dear HDFC customer your bank Account will be blocked! <DATE_TIME> so please update your PAN CARD click here <URL> thank you.,smishing_imc25
+spam,Dear Customer Your SBI YONO account has been suspended <DATE_TIME> please update your PAN Card Immediately given link,smishing_imc25
 spam,"Dear Customer your ""SBI Net Banking will be deactivated <DATE_TIME>. Please <NAMED_ENTITY> details. Now visit the link <URL>",smishing_imc25
 spam,"Dear SBI User's, Your SBI Y0N0 ACCOUNTS Will Be Block <DATE_TIME> Due To Incomplete KYC, For The Re-Update your PAN CARD, Follow The Link:-<URL>",smishing_imc25
 spam,DEAR CUSTOMER Your Hdfc Account has been blocked <URL>ndly update your pan card <URL>a link-<URL>,smishing_imc25
@@ -509,7 +495,6 @@ spam,Dear Coustmer your SBI Netbanking A/C has been Blocked Today Please update 
 spam,"Dear Customer Your SBI Bank Net Banking Account Has Been Suspended by <DATE_TIME>. Please update your Pancard, now visit the link.",smishing_imc25
 spam,Dear SBI customer debited INR 4332.00 for chief verification charge from your account and your debit card has been blocked. Thank you for connecting us Contact customer care:<PHONE_NUMBER> Team SBI.,smishing_imc25
 spam,"DEAR SBI Y0N0 USER Your(A/C)will be blocked <DATE_TIME> update your PANCARD for €KYC verify your login with ,NetBanking,Click link, <URL>",smishing_imc25
-spam,Dear SBI user your SBI YONO Account will be blocked <DATE_TIME>. Please click here link to online update your PAN CARD Number.,smishing_imc25
 spam,"Dear customer your sbi account has been block <DATE_TIME>, please open link or Update. Pan number and use continue, Thanks",smishing_imc25
 spam,Dear Customer your SBI BANK Account will be blocked <DATE_TIME> please up-date your PAN CARD click here <URL>,smishing_imc25
 spam,"Dear SBI YONO users, your YONO account will be blocked <DATE_TIME> due to incomplete KYC, for the updating < PAN CARD > number follow link :-",smishing_imc25
@@ -539,7 +524,6 @@ spam,"Dear user Your SBI,YONO Account .will be block <DATE_TIME> plz update your
 spam,Dear user your hdfc Bank Account will be blocked! <DATE_TIME> please update your PAN Card klik to link <URL> thank you,smishing_imc25
 spam,Dear User Your SBI.YONO Account. will be Suspended plz Re Update your PAN card in 10mint immediately Click link,smishing_imc25
 spam,"Dear paytm user, Your Paytm Account will be blocked <DATE_TIME>. To continue please update <NAMED_ENTITY> immediately. Click on the link: <URL>",smishing_imc25
-spam,DEAR SBI USER Your A/C will be blocked <DATE_TIME>. Update your PANCARD for KYC. Update your account login NetBanking KYC upload. Click <URL>,smishing_imc25
 spam,Dear HSBC Customer Your Account Has Been Blocked Due To KYC Update Within <DATE_TIME> Contact Customer Care <PHONE_NUMBER> To Continue Your Service A/cxxxx4006,smishing_imc25
 spam,Dear Customer your HDFC NET BANKING ACCOUNT Will be Suspended <DATE_TIME> please update your PAN card now visit below the link http:// <URL>ine,smishing_imc25
 spam,DEAR HDFC USER Your HDFC Netbanking will be Block t...,smishing_imc25
@@ -569,7 +553,6 @@ spam,Dear User Your SBI A/C Will Be Blocked please Update Your PAN Card immdiate
 spam,Dear Customer Your PYTM Account Will be Suspended Re-Verify KYC Update Your Account follow the link <URL> thank you,smishing_imc25
 spam,Dear Customer your SBI Credit card has been blocket <DATE_TIME> Update your pancard immediately Follow the link and update Now <URL>,smishing_imc25
 spam,"Dear sbi user your sbi <NAMED_ENTITY> Ac- count will be block <URL>ease click here"" link update your pan-card number thank YOU sbi.",smishing_imc25
-spam,Dear user your SBI. Netbanking account will be suspended <DATE_TIME> plz update your PAN card click here link,smishing_imc25
 spam,Dear Customer your Paytm Account will be Blocked <DATE_TIME> Please update Your PAN Number immediately click here to link,smishing_imc25
 spam,Your all contact list call start ok sir not pay your loan sir <NAMED_ENTITY> sir app,smishing_imc25
 spam,Dear SBI user your SBI YONO Account will be blocked <DATE_TIME>. Please click here on the link...,smishing_imc25
@@ -587,13 +570,10 @@ spam,Dearcustomer ur RBL credit Card points worth Rs 6127 Will expire <DATE_TIME
 spam,Dear Customer Your Hdfc Bank account has been suspended on <DATE_TIME>. To Reactivate please visit the below link,smishing_imc25
 spam,Dear sbi user your sbi yono account will be blocked <DATE_TIME> due to incomplete kyc please Update Your pan card online follow the link,smishing_imc25
 spam,Dear User your ICICI NET BANKING Account Will be Suspended by <DATE_TIME> Please <NAMED_ENTITY> visit the link,smishing_imc25
-spam,Dear User Your SBI Y0N0 ACCOUNT will be suspended please update your PAN CARD IMMEDIATELY click here the link: Thank you SBI,smishing_imc25
 spam,"DEAR SBI USER, Your A/C will be blocked <DATE_TIME>.Login NetBanking Update your PANCARD for <URL> here,<URL>",smishing_imc25
 spam,"Dear customer, Your Paytm account KYC has been Suspended. Please Verify your Pan Card Video KYC follow the link and Update -",smishing_imc25
 spam,Dear User Your SBL Y0NO A/C has been suspending...,smishing_imc25
-spam,Deer user your HDFC bank Account will be blocked! <DATE_TIME> please update your PAN CARD click here <URL> Thank you.,smishing_imc25
 spam,Dear customer Your user S-BI Y0N0 A/C has been suspended <DATE_TIME> Update Your PAN number Click here on the llnk: <URL>,smishing_imc25
-spam,Dear SBI user your SBI Y0N0 Account will be suspended <DATE_TIME>. Please click here link update your PAN CARD Number.,smishing_imc25
 spam,"Dear customer, we regret to inform you that your Kredit Fund loan is overdue. Despite our best efforts to contact you multiple times to request payment, your loan has not been repaid. If you do not pay, it will be considered a serious violation and we will take legal action against you. Worst of all, you will be found as a wilful defaulter, will be convicted of wilfully defrauding the loan, and can bring criminal proceedings under Sections 403 and 415 of the Indian Penal Code (IPC), <DATE_TIME>. Your case will be heard in public and your family, friends, colleagues and leaders will be contacted for hearings. Your reputation will take a huge hit. So please consider this information our last chance to remind you. (*Important*: After payment, please must upload 12-digit UTR, otherwise payment may be invalid) Please reply immediately upon receipt, Please copy the link and open it in your browser Kredit Fund download link",smishing_imc25
 spam,"Special offers on personal loan <DATE_TIME>,prec",smishing_imc25
 spam,AXIS BANK Personal loan Starts @10.85% with Part Payment 0%,smishing_imc25
@@ -609,7 +589,7 @@ spam,Congratulation you have selected for 1st prize by Amazon company. This is v
 spam,"RBI:THE NEW RBI GOVERNOR IS GIVEN 1.5 CRORE TO 50 SELECTED INDIAN FROM THE UNHOLD LOTTO FUND, TO RECEIVE YOUR FUND, SEND YOUR NAME/MOBILE NO, TO:<EMAIL_ADDRESS>",smishing_imc25
 spam,Congratulations <PHONE_NUMBER> You are qualified for a Rs.<US_BANK_NUMBER> Term Plan Under Pradhan mantri <NAMED_ENTITY>.,smishing_imc25
 spam,Congrats 5 Lac Benefits of PM yojana No Documents Already Approved submit your Details Get Now,smishing_imc25
-spam,Notice Dear customer your Electricity power will be disconnected to night 9:<URL>om electricity officer your bill was not update please contact <DATE_TIME>,smishing_imc25
+spam,Dear customer your electricity power will be disconnected to night 9:30p.m because <DATE_TIME> bill was not update please call office no <PHONE_NUMBER>,smishing_imc25
 spam,Notification Dear Consumer your Electricity Power will be disconnected <DATE_TIME> at <DATE_TIME> from electricity officer. Your <DATE_TIME> bill was not update Please contact with EB officer <PHONE_NUMBER> and send us the photo of payment Thanks,smishing_imc25
 spam,"Dear consumer, your MSEDCL Electricity power will be disconnected <DATE_TIME> at <DATE_TIME> because your <DATE_TIME> bill is not updated, please update online or contact customer care <PHONE_NUMBER> for further details thankyou.",smishing_imc25
 spam,YOUR MOBILE NO HAS GOT YOU 3CRORE 8LAKH RUPEES FROM COCA-COLA COMPANY <LOCATION>. TO RECEIVE SEND YOUR NAME AGE GENDER MOBILE NUMBER ADDRESS,smishing_imc25
@@ -629,12 +609,12 @@ spam,"Congratulations) You are winner of PAYTMMALL (Online shopping) you win <UR
 spam,"CONGRATULATIONS You are lucky winner in my Online Snapdeal <URL>r prize.tata safari <URL>ur wheeler luxury car.& 12,<URL> office <URL>17Plot. <URL>upon no.<US_DRIVER_LICENSE> My Custumber NO. <DATE_TIME> <URL>. <PHONE_NUMBER>. my <URL>:- <PHONE_NUMBER>",smishing_imc25
 spam,Congratulations Dear costomer you are lucky winner in my (Flipkart) online shopping company you win 2nd prize tata nexon car your coupon code- 1007 contact no -<PHONE_NUMBER>,smishing_imc25
 spam,"DEAR WINNER, YOUR WHATSAPP NO HAS WON RS. 2 CR 75 LAKH IN THE WHATSAPP GLOBAL AWARD <DATE_TIME>. FOR CLAIM, SEND NAME:AD:MOB NO:AGE:JOB:TO:",smishing_imc25
+spam,"DEAR WINNER,YOUR WHATS-APP NO HAS WON RS. 2 CRORE 75 LAKH IN THE WHATSAPP GLOBAL AWARD <URL>R CLAIM,SEND NAME:ADD:MOB NO:JOB:AGE:TO:",smishing_imc25
 spam,"Congratulation you are winner of Flipkart company online shopping you won 1st prize Tata nexon car and amount RS 6,90,000/- plz you have pay government services tax RS 6900/- in state bank of <LOCATION> date <DATE_TIME> deposit details helpline number",smishing_imc25
 spam,"Dear customers Congratulations You are winner from paytm mall online company. you win <DATE_TIME> (Tata safari car) And Amount price Is Rs.15,80000.00 Registration Service Charge - Rs.6500.00 -TR paper service charge=Rs.6500.00- on <DATE_TIME> Deposit only for Details Contact and SMS Us Helpline no:- <DATE_TIME>",smishing_imc25
 spam,"Welcome to you PATANJALI online shopping <URL> Dear Customer Congratulation You are Product order <NAMED_ENTITY> shopping Result are out in the selected for name of <NAMED_ENTITY> name to open the lucky <URL> have two options 1st Tata Car 2nd Cash Payment is 12,60,148.00/ Helpline <PHONE_NUMBER>)",smishing_imc25
 spam,Your Reference Id TMYU781P is Generated for Rs 1 Cr cover. Register now to Check. This offer is for lucky ones,smishing_imc25
 spam,Congrats You have been rewarded with Rs.20000 bonus. Use it now.,smishing_imc25
-spam,"DEAR WINNER,YOUR WHATS-APP NO HAS WON RS. 2 CRORE 75 LAKH IN THE WHATSAPP GLOBAL AWARD <URL>R CLAIM,SEND NAME:ADD:MOB NO:OCCUPATN:AGE:TO:",smishing_imc25
 spam,"Dear customer. You are first winner of company online flipkart You win 1st prize Maruti Suzuki Swift dzire car and amount Rs.-8,30000. You need Registration charge pay only and receive your prize thanks. Call help line number <URL> no. <PHONE_NUMBER> Thanks.",smishing_imc25
 spam,"CONGRATULATIONS You are lucky winner in our SNAPDEAL. You won Tata Safari Storm Four Wheeler Luxury Car. OR 12,80,000 Your cupon no - 30503 For registration charge - 8500/- registration dial - <DATE_TIME> General manager - <US_BANK_NUMBER> T&C(.....)",smishing_imc25
 spam,"Congrats your Wallet Amount Rs. 45,999 is Transferred Download and Register now",smishing_imc25
@@ -673,10 +653,11 @@ spam,"I am a ""Monster"" customer service staff, this is your part-time job Inve
 spam,Congratulation! You are Selected for Rs.5250 Directly in Your Account Register for Free now,smishing_imc25
 spam,"Hello, I am an Amazon receptionist Our job is very simple, mainly to create virtual orders in our Amazon store to increase the sales of our Amazon products. The job is to complete the tasks sent by the Amazon Mall. After completing the task, you will receive a commission. Are you interested? You only need a mobile phone to complete the tasks sent by the system, you can get the corresponding commission Please tell me your age, so that we can check for you whether you are suitable for this part-time job",smishing_imc25
 spam,Dear consumer You Electricity power will be disconnected ((tonight))9:30pm from Electricity office because your <DATE_TIME> bill was not ((update)) please immediately contact with our ((office)) <DATE_TIME> ((thank you...,smishing_imc25
-spam,Dear Customer your electricity power will be disconnect <DATE_TIME> your bill is not update please contact electricity office department number <PHONE_NUMBER> thank you,smishing_imc25
 spam,"CONGRATS!!YOUR WHATS-APP NO. WON $<US_DRIVER_LICENSE> USD IN THE WHATSAPP DRAW GLOBAL 2022, FOR CLAIMS,SEND YOUR NAME:ADD:MOB NO:JOB:AGE:TO:",smishing_imc25
 spam,"Dear S,<LOCATION>/user your Document (K.Y.C) is pending please call our customer care right now <PHONE_NUMBER> otherwise your service will Blocked within <DATE_TIME>.",smishing_imc25
 spam,"GOOD NEWS SAMSUNG COMPANY HAVE SELETED YOUR MOBILE NUMBER ANNUAL REWARD 2022 TO PROCESS URGENT SEND YOUR NAME,AD DRESS,PHONE NO,AGE TO: <EMAIL_ADDRESS>",smishing_imc25
+spam,Your Electricity Power will disconnect at 9:30pm as your <DATE_TIME> bill wasn't updated Call us <PHONE_NUMBER> immeditely,smishing_imc25
+spam,Dear. customer your electricity power will be disconnect to night <DATE_TIME> your bill is not update please contact electricity office number <US_BANK_NUMBER> thank you.,smishing_imc25
 spam,Dear custmer ur Electricty power willbe disconnected <DATE_TIME> at <DATE_TIME> from electricty officer. Ur <DATE_TIME> bill was not updated Please immediatly contact with electricity officer <DATE_TIME> Thanks,smishing_imc25
 spam,"Dear customer,""congratulation""in FYND online shopping company you are second lucky winner in TATA nexon car contact us aministration:<US_SSN>",smishing_imc25
 spam,"urgently recruiting part-time/ full-time employees, and now cooperates with major e-commerce platforms, earning 1000/28000RS per day, <NAMED_ENTITY> t miss the opportunity to make money, join the consultation and click. Whatsapp:<PHONE_NUMBER> <URL>",smishing_imc25
@@ -688,7 +669,6 @@ spam,please Update Your PAN Card number Click here link <URL>,smishing_imc25
 spam,"You are selected for the Work from Home job offer Get your payment 8,000-30,000Rs per day. [Click the window below to inquire].",smishing_imc25
 spam,Dear customer your Electri'cit'y powe® will be disconnected. <DATE_TIME> at <DATE_TIME> from electric'city oficer your <DATE_TIME> bill was not update Please immediately contact with Electri'cit'y oficer <PHONE_NUMBER> Thanks you. Or send payment photo,smishing_imc25
 spam,"Dear Customer Your bijli bill. electricity power will be disconnected <DATE_TIME> at <DATE_TIME> from electricity bijli bill office. because your <DATE_TIME> bill was not update, please immediately contact with our electricity <PHONE_NUMBER> Thank you.",smishing_imc25
-spam,Dear customer your Electri'city powe® will be disconnected. <DATE_TIME> at <DATE_TIME> from electri'city oficier your <DATE_TIME> bill was not update Please immedately contact with Electri'city oficier <UK_NHS> Thank you. Or send payment photo,smishing_imc25
 spam,NOTICE Dear customer your previous electricity bill was not updated your electricity will disconnecte'd <DATE_TIME> call electricity office <PHONE_NUMBER>Thanks you,smishing_imc25
 spam,"Hi! My name is <NAMED_ENTITY>. I'm a (DLF Mall) online recruiter! Our mall is recruiting part-time/full-time employees who can work from home, and the <DATE_TIME> salary is around 1000Rs-10000Rs. How old are you and do you have <DATE_TIME> of free time every day? Job description and requirements: 1. Be at least 18 years old. 2. Part-time job requires <DATE_TIME> of working time per day. 3. After completing 3-5 part-time tasks, you can apply for full-time. 4. Have an ordinary smart phone. I will send you a job description, please read it carefully. If there are no problems, we will start working part-time soon.",smishing_imc25
 spam,"Now you need to sign up for an account first. 60Rs will be rewarded after successful registration. Then use that account to work part-time at the mall. Part-time wages and commissions will be sent to this account. You can withdraw funds to UPI or a bank account at any time. Store account registration link : <URL> Invitation code (required): <US_DRIVER_LICENSE> After registration is complete, please send me a screenshot of your username. I will apply for a part-time job for you.",smishing_imc25
@@ -800,7 +780,6 @@ spam,Dear customer your SIM documents has been expired within <DATE_TIME> kindly
 spam,Dear Customer Your vodafone SIM Card is Suspended <DATE_TIME> Due Incomplete Of EKYC For activation Contact Customer Care No Within <DATE_TIME> PH.<PHONE_NUMBER>,smishing_imc25
 spam,Dear customer your Vi SIM document has been pending <DATE_TIME> please call customer care <NAMED_ENTITY> immediately your <NAMED_ENTITY> will be block within <DATE_TIME> thanks,smishing_imc25
 spam,"Dear Customer. Your AIRTEL SIM Has been Bloc, ked Due to KYC Update Within <DATE_TIME> please contact <DATE_TIME> to continue <URL>rvice AIRTEL TEAM",smishing_imc25
-spam,Dear customer Your BSNL SIM KYC has been expired <DATE_TIME> please call customer care no <PHONE_NUMBER> immediately your BSNL SIM will be deactivated within <DATE_TIME>'s Thank you TEAM BSNL .,smishing_imc25
 spam,IMPORTANT: Dear Airtel:SIM user your SIM:KYC has been <NAMED_ENTITY> <DATE_TIME>. Please call customer Care <PHONE_NUMBER> immediately. Your S'I'M block within <DATE_TIME>,smishing_imc25
 spam,Dear Customer your <NAMED_ENTITY> has been Expired <DATE_TIME> please call customer service no <UK_NHS> immediately your Sim Will be block within <DATE_TIME> thanku,smishing_imc25
 spam,Dear customer your SIM documents has been pending please call customer care at <DATE_TIME> now 0therwise your sim will be disconnect within 24Hrs Thank you,smishing_imc25
@@ -837,13 +816,556 @@ spam,Call immediately! <NAMED_ENTITY> will be Blocked within <DATE_TIME>. Bsnl T
 spam,Dear Cust0mer. Your AiRTEL S.I.M Has been <URL>d Due to K.Y.C Update Within <URL>s please Co.ntact <DATE_TIME> to continue <URL>rvice AiRTEL TEAM,smishing_imc25
 spam,<NAMED_ENTITY> sim user your documents is pending please Call our customers service <US_BANK_NUMBER> your service will block with in 24hr Team Vi.,smishing_imc25
 spam,Dear customer your sim kyc pending your service will be block <DATE_TIME> please call custom...,smishing_imc25
+spam,"The Amazon package has arrived at the warehouse but could not be delivered due to incomplete address information. Please confirm your address at the link. <URL> VAjb (Please reply 1, then exit the text message and open it again to activate the link, or copy the link and open it in your Safari browser). The Amazon team wishes you a wonderful day!",smishing_imc25
+spam,Please complete your KYC verification process to continue using SBI YONO services. Your cooperation is highly appreciated. <URL> Thank you,smishing_imc25
+spam,Dear User Account number XXXX38103 is credited with Rs. 38000 Registered and - Claim <URL> - the cash now - HDFSDY,smishing_imc25
+spam,Successfully Transfer Rs. 20XXXX4 your Bank Account Click now and check your amount <URL>,smishing_imc25
+spam,"Dear Customer, Your Paytm eKYC is pending. Please call for verify <PHONE_NUMBER> Immediately. Your a/c service will block within <DATE_TIME>. Thank you.",smishing_imc25
+spam,"Hi, Your account can be credited with Rs.76282/- on successful verification",smishing_imc25
+spam,"<PHONE_NUMBER>, received payment of Rs <PHONE_NUMBER> by PAYTM. Txn ID 9908XX25X. Download now and <NAMED_ENTITY> to Receive your amount. TnC <URL>",smishing_imc25
+spam,"Dear Customer, Your Paytm eKYC will expire <URL>ease call for verify <DATE_TIME> <URL>r a/c service will block within <DATE_TIME><URL>ank you paytm team",smishing_imc25
+spam,Instant redeem your Kotak credit card points before expiring by <DATE_TIME> worth INR 5670 visit here <URL>,smishing_imc25
+spam,Instant redeem your Indusind Credit card points before expiring by <DATE_TIME> Worth 7279 INR. Visit here <URL> .RABAPA,smishing_imc25
+spam,"Dear <NAMED_ENTITY> , [IncomeTax]e-filing requires you to follow <URL> in-order to submit a formal request for your approved refund of Rs20,852.09 which is your accumulated excesses over <DATE_TIME> according to your payment column.",smishing_imc25
+spam,"Dear <NAMED_ENTITY>, Central Board of Incometax requires you to click <URL> to submit a formal refund request form for the remittance of your entitlement of Rs41,750.93 which has accumulated over <DATE_TIME>.",smishing_imc25
+spam,"Dear <NAMED_ENTITY>, {IncomeTax}e-filing requires you to follow <URL> in order to submit a formal request for your approved refund of Rs37,322.09 which is your",smishing_imc25
+spam,"Dear <NAMED_ENTITY> , Incometax(e-filing) requires you to click <URL> in-order to submit a formal refund request for the remittance of your overdue accumulated benefits of Rs50,322.19 according to your payment column over <DATE_TIME>.",smishing_imc25
+spam,"<NAMED_ENTITY>/Madam, your incometax refund is ready. The IT Department requires you to click <DATE_TIME> to submit a formal request for the payment of your overdue tax-refund of 19,600 INR.",smishing_imc25
+spam,"<NAMED_ENTITY>/Madam, the Incometax_Department requires you to click <URL> to submit a formal request for the payment of your overdue tax_refund of Rs.19,800.",smishing_imc25
+spam,"<NAMED_ENTITY> , IncomeTax requires you to click <URL> and submit a formal request for the crediting of Rs48,105.95 which is your overdue refund according to your tax payment column.",smishing_imc25
+spam,"Dear -- We discovered a miscalculation in your Income Tax Return for AY <DATE_TIME> amounted to Rs 1,64,932. Please follow <URL> to claim immediately. Please ignore if you have already submitted a response. Income Tax Department",smishing_imc25
+spam,FASTag Your FASTag is going to expire <DATE_TIME> due to unverified E-KYC. call our customer care number <PHONE_NUMBER> immediatly to continue your service. Thank You,smishing_imc25
+spam,"Dear <NAMED_ENTITY>, your IT Refund of Rs.59,109 is ready. kindly click <URL> to submit a refund request to enable us process the same at the earliest. Regards, <NAMED_ENTITY>",smishing_imc25
+ham,<DATE_TIME> is your Amazon OTP. Do not share it with anyone.,smishing_imc25
+ham,"Amazon: Your code is <PHONE_NUMBER>. Don't share it. If you didn't request it, deny here <URL> Amazon: Your code is <US_DRIVER_LICENSE>. Don't share it. If you didn't request it, deny here <URL> Amazon: Your code is <US_DRIVER_LICENSE>. Don't share it. If you didn't request it, deny here <URL>",smishing_imc25
+ham,SIMPL never calls for <NAMED_ENTITY>. DO NOT SHARE it with anyone. - Authorize your Zomato purchase using <NAMED_ENTITY>: _ - Simpl Pay,smishing_imc25
+ham,PNR-<PHONE_NUMBER> Trn:11107 Dt:12-05-23 Frm GWL to CKTD Cls:SL <US_DRIVER_LICENSE>-<US_DRIVER_LICENSE>-WL1 <US_DRIVER_LICENSE>-WL2 <US_DRIVER_LICENSE>-WL3 <US_DRIVER_LICENSE>-WL4 Chart Prepared For Enquiry/Complaint/Assistanceplease dial 139 <LOCATION>,smishing_imc25
+ham,E-stmt for your SBI Card ending with XX41 dated <DATE_TIME> has been sent to your registered email ID. Total Amt Due: Rs 1042 Min Amt Due: Rs 1042 is payable by <DATE_TIME>. SMS ENRS to <US_DRIVER_LICENSE> if not received within <DATE_TIME>. Click <URL> to pay your SBI Credit Card bill.,smishing_imc25
+ham,Dear Customer Shadow amount Rs. 69960.00 marked in your a/c XXXXX592658 for ticket no <PHONE_NUMBER>. Please contact your home branch for submitting necessary documents.- SBI,smishing_imc25
+ham,overdue by Rs. 20622 for <DATE_TIME>. Plz pay overdue immediately to avoid penal interest Plz ignore if paid. PNB,smishing_imc25
+ham,IMPORTANT. As per RBI guidelines Online Contactless & International transactions on your HDFC Bank Credit Card are temporarily disabled. Please enable instantly through My Cards: <URL> or WhatsApp Banking: <URL> To set PIN please call <DATE_TIME> or visit our NetBanking site.,smishing_imc25
+ham,Pickup Completed: Orient Electric 65 <LOCATION>... with tracking ID FMPR<PHONE_NUMBER> was picked up by an Ekart delivery executive <DATE_TIME>. Share feedback: <URL>,smishing_imc25
+ham,ALERT: We have received your request to register <NAMED_ENTITY> for HDFC Bank BillPay service against,smishing_imc25
+ham,Toll Paid Rs. 40 At: Nashik Sinner Tollways Limited On: <DATE_TIME> 20:27:16 Vehicle No: XX Via HDFC Bank NETC FASTag <NAMED_ENTITY>: Rs 180.5 Reload via <NAMED_ENTITY>: <URL> #FirsTAGyourseatbelt,smishing_imc25
+ham,Ecom Express Executive <PHONE_NUMBER> PIN <DATE_TIME> will deliver your STORZOSHIP order <DATE_TIME>. Pay Rs 500.0(by CASH UPI Payment Link),smishing_imc25
+ham,Dear Customer Thank you for the transaction done <DATE_TIME> at SBI 10670 branch. Plz click on the given link to share your experience. <URL> The feedback may be provided before <DATE_TIME>. No Personal Information would be captured. SBI,smishing_imc25
+ham,Dear Customer Your Request No. <PHONE_NUMBER> for Update SMS Alerts has been initiated. If not done by you please contact your Branch immediately. SBI Dear customer your Request No. <PHONE_NUMBER> for SMS Alerts update has been processed successfully. If you have not done it kindly report to SBI YONO customer Care.,smishing_imc25
+ham,Payment successful ₹2824.92,smishing_imc25
+ham,Dear Customer As per Govt of India's Cyber Swachhta Kendra your device(s) linked to this contact number is probably infected with botnet malware. You are requested to visit <URL> for more information and remediation.,smishing_imc25
+ham,Thank you for ordering from JioMart your order # <PHONE_NUMBER>A has been dispatched and will be delivered by Delivery Associate <NAMED_ENTITY>. Please pay Rs. 258 to the delivery agent. To pay via UPI or other modes ask Delivery Associate for details. Your Delivery Confirmation Code is __. Track your order on,smishing_imc25
+ham,Your HDFC Life Group policy has been issued. Download Certificate of Insurance from <URL> within <DATE_TIME>. Password: Date of birth in ddmmyyyy format.T&C apply–GR_HDFC Life,smishing_imc25
+ham,Arriving <DATE_TIME>: Your Meesho order with rider <PHONE_NUMBER>. Opt for contactless delivery:<URL>,smishing_imc25
+ham,Confirmed: Hey! Your order of 1 item(s) worth INR 356 is confirmed. We will ship your order in the next <DATE_TIME>. Track status: <URL> Please be careful of fraudulent calls and <NAMED_ENTITY>! Nykaa will never call you with offers pertaining to free gifts or prizes or ask for payments through links. Team Nykaa.,smishing_imc25
+ham,Dear Customer address has been changed in A/c No XXXXX149880. If not requested please contact your branch.-SBI,smishing_imc25
+ham,Ekart Update: Golden Water Resistant Watc... will be delivered by <DATE_TIME>. Track: <URL>,smishing_imc25
+ham,Dear Customer your account is KYC deficient. Please contact {SBI GARDEN REACH11:00 AM-04:00PM} with KYC & 1 photo. {ON <DATE_TIME> or ON HOLIDAY <DATE_TIME>} {TO AVOID BLOCKING OF ACCOUNT} STATBK.,smishing_imc25
+ham,Dear Customer Your PMJJBY policy renewal premium of Rs 436 is due by <DATE_TIME>. Please maintain sufficient balance in your UBI account. Regards SUD Life,smishing_imc25
+ham,Pymt of Rs. 50000 for HDFC Bank <URL>d ending 6534 returned on 01/APR/2023 .Make alternate pymt imdly,smishing_imc25
+ham,Your new & upgraded lifetime-free HDFC Bank Credit Card is on its way. Reason: Your Card INTERMILES PLATINUM is phased out. Check email/letter sent to your registered details.,smishing_imc25
+ham,Placed: Flipkart Order for realme <US_DRIVER_LICENSE> (Rainy Nigh... is placed & will be delivered by <DATE_TIME>. Manage: <URL> Placed: Flipkart Order for realme <US_DRIVER_LICENSE> (Rainy Nigh... is placed & will be delivered by <DATE_TIME>. Manage: <URL>,smishing_imc25
+ham,Flipkart Update: Sorry the seller is unable to fulfil your return request for ADIDAS .... Please check your email for more details.,smishing_imc25
+ham,Your <NAMED_ENTITY> for Meesho login is 10*** and is valid for <DATE_TIME>. Please DO NOT share this <NAMED_ENTITY> with anyone to keep your account safe. oBc***** Meesho,smishing_imc25
+ham,Alert! Incoming services on Airtel No. ********* will stop on <DATE_TIME>. Recharge with your favorite Unlimited Pack <DATE_TIME> <URL> Ignore if recharged.,smishing_imc25
+ham,Your login for Paytm App has started. Do not share SMS with OTP/Code to anyone...,smishing_imc25
+ham,Your HDFC Bank Debit Card is dispatched via Blue Dart Awb #<US_BANK_NUMBER> & will be delivered by <DATE_TIME>. Track here <URL>,smishing_imc25
+ham,Dear Guest Your booking PNR XX for flight <NAMED_ENTITY> from <LOCATION> to <LOCATION> on 24AUG is confirmed. You can check-in online <DATE_TIME> prior to departure. We look forward to welcoming you on board! -Air <LOCATION>,smishing_imc25
+ham,Last-Call:00:00:17 Charge:Rs70.00 Main-Bal:<US_DRIVER_LICENSE>.39 OG-Validity:<URL>r Bal/Product info dial*121#,smishing_imc25
+ham,Your HDFC Life Group Credit Protect plus Policy no.<US_DRIVER_LICENSE> has been <URL>r any queries or clarification please contact IDFC FIRST BANK LIMITED. T&C apply.,smishing_imc25
+ham,Dear Customer Your AEPS Balance Enquiry transaction for SBI account number <US_DRIVER_LICENSE> is successful. Your balance is 14.83 CR. RRN <US_BANK_NUMBER>. -SBI Dear Customer Your AEPS Balance Enquiry transaction for SBI account number <US_DRIVER_LICENSE> is successful. Your balance is 51.83 CR. RRN <US_BANK_NUMBER>. -SBI,smishing_imc25
+ham,You have successfully added your A/c no. XX to Google Pay UPI app - Axis Bank,smishing_imc25
+ham,Your refill record shows your HP Gas cylinder might be empty. Your refill is booked. DAC- <URL> cancel or pay use <NAMED_ENTITY>,smishing_imc25
+ham,Ekart Update: Woven Kanjivaram Jacquard ... will be delivered by <DATE_TIME>. Track: <URL>,smishing_imc25
+ham,<NAMED_ENTITY> is the <NAMED_ENTITY> for you transaction of INR XXXX at <NAMED_ENTITY>. Do not share it with anyone.,smishing_imc25
+ham,<US_DRIVER_LICENSE> is the verification code to log in to your Flipkart account. Please DO NOT SHARE THIS ...,smishing_imc25
+ham,<NAMED_ENTITY> for online purchase of Rs. 1.00 at Yes Pay thru State Bank Debit Card 4591*****19 is <US_DRIVER_LICENSE>. Do not share this with anyone.,smishing_imc25
+ham,Flipkart Refund Unsuccessful: Rs. 699.0 could not be refunded based on bank account details shared. Refund will be done within <DATE_TIME> once you update bank account details here: <URL>,smishing_imc25
+ham,Arriving <DATE_TIME>: Your Amazon Fresh order for <DATE_TIME> delivery.,smishing_imc25
+ham,INR 105 toll paid from IDFC FIRST Bank Tag 3XXX2460 for vehicle no. XX at <NRP> pavasa toll plaza. Avbl. <NAMED_ENTITY>.: INR44.,smishing_imc25
+ham,Dispute Credit : Wrt dispute on HDFC Bank Debit Card for Rs. your a/c has been credited on <DATE_TIME>. Kindly check your statement through <NAMED_ENTITY> for details.,smishing_imc25
+ham,<NAMED_ENTITY> is <DATE_TIME> to link your Paytm Account to Reliance Jio. Do not share OTP with anyone. Not you? Report <URL> -,smishing_imc25
+ham,<DATE_TIME> is SECRET OTP for txn of INR 203.00 on Axis Bank card XX at SWIGGY on <DATE_TIME> 22:40:43. OTP valid for <DATE_TIME>. Please do not share this OTP.,smishing_imc25
+ham,Your subscription for <NAMED_ENTITY> is due for renewal on <DATE_TIME>. <DATE_TIME> amt of Rs49 will be deducted from ur d2h a/c. Recharge now with 49.00 to enjoy uninterrupted OTT subscription. Click <URL> to recharge Optout option available via Watcho App/<URL>C apply.,smishing_imc25
+ham,Flipkart Update: We've been trying to reach you as requested but were not successful. For assistance reach us here: <URL>,smishing_imc25
+ham,Technician Visit Scheduled: Technician Visit for SAMSUNG 363 L Frost Free Double Door 2 Star Refrigerator with Flipkart order ID OD<PHONE_NUMBER> has been scheduled with our authorized partner samsung. Your service request number for the same is <NAMED_ENTITY> and will be done by <DATE_TIME>.,smishing_imc25
+ham,IndiGo: Dear flyer due to operational reasons your flight 6E 2518BOM-DEL on 27Apr PNR XX is delayed. The revised departure is at 0200hrs. For any queries ask <NAMED_ENTITY>. We deeply regret the inconvenience caused. Regards IndiGo.,smishing_imc25
+ham,Dear BOI Customer please ensure your PPS mandate for cheque of value Rs.5 Lakh and above was submitted by <DATE_TIME> for realizing the same on next clearing session if otherwise is in order. For details plz contact nearest branch or visit our website.,smishing_imc25
+ham,Payment received for Rs.420 on <DATE_TIME> for <URL>:0 by Online Ref: Subject to reconciliation-TANGEDCO,smishing_imc25
+ham,Dear Customer Your AEPS Cash Withdrawal from A/c No.<US_DRIVER_LICENSE> with SBI is successful. Rs.1750.0 is debited on <DATE_TIME> PM. RRN,smishing_imc25
+ham,Dear Passenger Due to unavoidable reasons the bus for your trip dated <DATE_TIME> from <LOCATION> to <LOCATION> with PNR XX has been cancelled. Please contact your booking agent for refund/alternate arrangement regards Team BOGDS,smishing_imc25
+ham,Kotak alert -Total Due on Card 4580 is Rs.7477 Min amt Rs.373.85 Due <DATE_TIME> view statement please visit <NAMED_ENTITY> at <URL>. Pls ignore if paid.,smishing_imc25
+ham,Cash Memo <US_DRIVER_LICENSE> of Rs.1082.00 generated for Booking <URL>k cyl on <NAMED_ENTITY>.<LOCATION> opt for refill portability by booking cyl with distributr of ur choice....,smishing_imc25
+ham,We have received payment of Rs. **** via Auto Debit for your SBI Card no xxxx17 on <DATE_TIME>. Credit would be subject to realization.,smishing_imc25
+ham,"Dear Customer, we regret to inform that your Debit Card request on Mar/Apr 2017 thru Onlinesbi could not be processed due to technical reasons. Plz re-apply.",smishing_imc25
+ham,Paid Rs.10.00 to Art of Living Yoga at <DATE_TIME>. Order ID: QR24BA6FCC188E3140. Updated Balance: Paytm Wallet- Rs 2611.65,smishing_imc25
+ham,"EMI due on<PHONE_NUMBER> in a/c XXXXX338547. Please pay in time. Please ignore, if already paid. Thanking you for banking with SBI.",smishing_imc25
+ham,"Rs 3000 w/d at SBI ATM S5NA<PHONE_NUMBER> BAWANA,<LOCATION> cx2637on22/<DATE_TIME>.Txn#4559.Avl <NAMED_ENTITY> not done by you, forward this SMS from mobile number registered with SBI to <PHONE_NUMBER> to block your card. You may also call <URL> YONO @ <URL>",smishing_imc25
+ham,"Rs 3000 withdrawn from A/c xx 9101 on <DATE_TIME> at IIB ATM <US_DRIVER_LICENSE>.Txn# <US_BANK_NUMBER> .Avl <NAMED_ENTITY> ...If not done by you, forward this SMS from mobile number registered with SBI to <PHONE_NUMBER> to block your card. You may also call <PHONE_NUMBER>",smishing_imc25
+ham,Rs 255.0 spent on card ending 5109 at FUEL JUNCTION on <DATE_TIME> towards fuel. Expect a refund of Rs 1.91 shortly.,smishing_imc25
+ham,"Dear SBI Cardholder, Regret to inform that request for voucher can't be processed as you have already availed the offer.",smishing_imc25
+ham,You have initiated a txn of INR 1595.00 at Grofers In on ICICI Bank Card 8003. OTP is <DATE_TIME>. DONT SHARE IT WITH ANYONE. BANK NEVER CALLS TO VERIFY OTP. You have initiated a txn of INR 1529.00 at Grofers In on ICICI Bank Card 8003. <NAMED_ENTITY> is <DATE_TIME>. DONT SHARE IT WITH ANYONE. BANK NEVER CALLS TO VERIFY <NAMED_ENTITY>.,smishing_imc25
+ham,We have received your SBI Card Application. Pls give us <DATE_TIME> to process your <URL>. <US_BANK_NUMBER>. The <DATE_TIME> fee on SBI Card PRIME is INR 2999. You can track your application status online at <URL>.,smishing_imc25
+ham,"Dear SBI Cardholder, Your EMI Booking amount of Rs.12388 at Flipkart Intern has been converted to 12 EMIs at 14% reducing rate of interest on <DATE_TIME>. TnC apply.",smishing_imc25
+ham,"Thank you for using your SBI Debit Card <US_DRIVER_LICENSE> for a purchase worth <US_DRIVER_LICENSE>.0 on POS <US_BANK_NUMBER> at PAYTM txn# <US_DRIVER_LICENSE>.If not done by you, forward this SMS from mobile number registered with SBI to <PHONE_NUMBER> to block your card. You may also call <PHONE_NUMBER>. <US_DRIVER_LICENSE> is your One Time Password for online purchase of Rs.",smishing_imc25
+ham,OTP is <PHONE_NUMBER> for txn of INR 5000.00 at Yes Pay on card ending <DATE_TIME>. Valid till 10:42:03. Do not share OTP for security reasons.,smishing_imc25
+ham,"Your UPI registration for <LOCATION> app has begun If it is not you, please report it immediately at <DATE_TIME>. Do not share your card details/OTP/CVV to avoid any loss",smishing_imc25
+ham,"Dear Customer, ICICI Bank FASTag linked vehicle no. MA3EWB22SJ509418 has been debited with Rs 70.00 on <DATE_TIME> for toll charges with trip number <US_PASSPORT> at <LOCATION> on <DATE_TIME> 11:11:49. Avl. bal. is Rs 1564.18. Call <PHONE_NUMBER> in case of dispute. Call <PHONE_NUMBER> in",smishing_imc25
+ham,<NAMED_ENTITY> is for txn of INR <US_DRIVER_LICENSE>.00 at Flipkart Internet Private on card ending 6347. Valid till <DATE_TIME>. Do not share OTP for security reasons.,smishing_imc25
+ham,Payment for your Canaracard xxxx xxxxx 8001 is due on <DATE_TIME>. Amount billed is Rs 8985.05. The minimum amount due is Rs 449.25.Ignore this message if already paid.,smishing_imc25
+ham,Your A/c no. XXXX260 is debited with Rs 9.00 on <DATE_TIME> for recharge. Ref no <PHONE_NUMBER>. Current A/c Bal Rs 4.03.,smishing_imc25
+ham,"Refund Processed: The refund of Rs. 111.0 for your order OD<PHONE_NUMBER> is successfully transferred to your account and it will be credited by <DATE_TIME>. In case of delay, you may contact the bank's customer care using the number mentioned on the back of your card with the refund reference number: <US_BANK_NUMBER>.",smishing_imc25
+ham,"<DATE_TIME> is the <NAMED_ENTITY> for your transaction of INR 5,250.00 at Nxtify Technologies on your RBL Bank Credit Card ending with 1286. Valid for one time use. Do not share it with anyone.",smishing_imc25
+ham,Paytm never calls you asking for <NAMED_ENTITY>. <NAMED_ENTITY> gives anyone full access to Paytm balance. OTP for linking your <LOCATION> account to <LOCATION> is <DATE_TIME>.,smishing_imc25
+ham,Your Paytm Bank Savings A/C <US_BANK_NUMBER> will become dormant on <DATE_TIME> due to inactivity. Please transact to avoid inconvenience. Query?,smishing_imc25
+ham,"Dear Customer, fund transfer of Rs. 50000 to Account <US_BANK_NUMBER> has been initiated through INSTA Banking. Please quote Reference No.MFTA<PHONE_NUMBER> at the counter. You will get another SMS confirming the completion of transaction. Request for a hard copy receipt, if you do not receive the confirmation SMS.",smishing_imc25
+ham,Fund transfer request of Rs. 50000 from Account <PHONE_NUMBER> to Account <PHONE_NUMBER> has been completed on <DATE_TIME> vide transaction reference MFTA<PHONE_NUMBER>.,smishing_imc25
+ham,Cheque No. <DATE_TIME> for INR.<US_DRIVER_LICENSE> recd in clg. Will be paid if fund in order. Pls contact ur branch by 12.30PM <DATE_TIME> if not issued by you,smishing_imc25
+ham,"Paytm login request received from a new phone at <DATE_TIME>, <DATE_TIME>. If you didn't attempt, please contact @ <URL> or call @ <PHONE_NUMBER> Paytm never calls you asking for <NAMED_ENTITY>. Sharing it with anyone gives them full access to your Paytm Wallet. Your confidential <NAMED_ENTITY> is <DATE_TIME>.",smishing_imc25
+ham,0778 is <NAMED_ENTITY> for your ATM Cash WDL TXN through ATMID S5NE<PHONE_NUMBER> of Rs.15000 from SBI Acct 5962. Do not share with anyone. Download YONO@ <URL>,smishing_imc25
+ham,"Dear HDFC Bank Cardholder, by missing your due date you will have to pay INR 1377.37 extra on your Credit Card number <NAMED_ENTITY>. Pay before your due date. Pay Now <URL>",smishing_imc25
+ham,"Dear Customer, Your request for UPI registration is initiated. Please report to your Bank, if not initiated by you. UPI PIN is always used for deducting money. Use it only on your apps page. Do not share your card details/OTP/CVV/UPI PIN to anyone-Federal Bank",smishing_imc25
+ham,174*** is the <NAMED_ENTITY> to complete your MobiKwik wallet txn for amount Rs. 6933 at <URL>.i. Don't share it with anyone. We don't call/email you to verify OTP.,smishing_imc25
+ham,"Now login at <URL> through registered mobile number to check balance, recharge, view transaction details, etc. for your ICICI Bank.",smishing_imc25
+ham,Rs.20000 is Credited to A/c ... 3336 on <DATE_TIME> 17:44:10 (<NAMED_ENTITY> Rs.20100) By NEFT Ref:ALLAH<PHONE_NUMBER>. TollFree <PHONE_NUMBER> (24X7),smishing_imc25
+ham,Your Amazon Pay balance account will be marked financially inactive on <DATE_TIME>. Load money or complete KYC to continue usage:,smishing_imc25
+ham,Your FasTag Account has been Debited for Rs. 265 towards Toll Transaction. Balance amount in the Account is Rs. 3479 - AXIS Bank Ltd.,smishing_imc25
+ham,"Your registration for UPI app has started. If it was not you, report now to your bank. Do not share card details/OTP/CVV with anyone to avoid financial loss.",smishing_imc25
+ham,"Dear Customer, payment of Rs. 5249 received for your Axis Bank Credit Card XXXX7122 on <DATE_TIME>. Available Limit: Rs. -2198.37",smishing_imc25
+ham,"Dear Customer,We have not received the scheduled payment of Rs. 0.02 on your HDFC Bank CARD ending X. Please log onto <URL> to remit this amount. Please ignore if you have already paid.",smishing_imc25
+ham,₹1474.0 as refund will be added to your DBS VISA Debit Card <US_DRIVER_LICENSE>*******1780 by <DATE_TIME>.,smishing_imc25
+ham,"Dear Customer, Your FasTag A/c has been debited for Rs. 173 for transaction by Vehicle MHA**** at <LOCATION>. Balance amount in the A/c is Rs. **** - HDFC Bank Ltd.",smishing_imc25
+ham,We confirm receipt of the on-line payment made via PayTM for Rs 600 against Refill Booking No:,smishing_imc25
+ham,"Ur registration for SBI Pay has started. If it's not u, plz report to ur bank immediately. DON'T SHARE ur card details/OTP/CVV to avoid any financial loss.",smishing_imc25
+ham,"Your Complaint has been Registered for txn <LOCATION>, Ticket No-<PHONE_NUMBER>. Pls quote the same for future enquiries.- Team SBI(CMS)",smishing_imc25
+ham,<DATE_TIME> is OTP for txn of INR 3976.00 at HOME CREDIT Gurgaon on ICICI Bank Debit Card <US_DRIVER_LICENSE>.OTPs are SECRET. DO NOT disclose it to anyone. Bank NEVER asks for <NAMED_ENTITY>.,smishing_imc25
+ham,Your Credit Card XXXXXX0857 statement of Rs. 6427.35 with due date <DATE_TIME> is generated and will reach you shortly.Min Amt Due Rs.562,smishing_imc25
+ham,"Dear SBI Cardholder, we regret to inform that your request <DATE_TIME> for <DATE_TIME> Fee Reversal of Rs. 499 on your SBI Credit Card ending XXXXXXXXXXXXXXXX09 couldn't be processed due to our internal policy.",smishing_imc25
+ham,Refill booking no:<URL> dist clrd Booking upto <URL>y on <LOCATION> and get upto Rs 900 back. <URL> TnC. BPCL @PayTmcare reply We request you to kindly share the offer screenshot of the offer against which you have concern to get this checked.,smishing_imc25
+ham,"Your account maintained with us is KYC overdue as per RBI guidelines. Please arrange to provide self-attested KYC documents at the earliest. Regards, SBI",smishing_imc25
+ham,"Hello,Rs 2794 is due for payment on <DATE_TIME> on Axis Bank Credit Card 0391. Rs.140.00 will be deducted from a/c <US_DRIVER_LICENSE> as per Auto Debit request",smishing_imc25
+ham,Paytm never calls you asking for <NAMED_ENTITY>. <NAMED_ENTITY> gives anyone full access to Paytm balance. OTP for linking your <LOCATION> account to E Commerce is <US_DRIVER_LICENSE> Paid Rs.6873.86 to E Commerce from Paytm Balance. Updated Balance: Paytm Wallet- Rs 136.14. More Details: <URL>,smishing_imc25
+ham,"<NAMED_ENTITY>, we regret to inform you that basis our SBI Cards internal policy, we are unable to issue a credit card to you at this time",smishing_imc25
+ham,"Dear SBI Credit Cardholder, we request you to please confirm if the residence address registered with us in our records, is also your current address. Kindly confirm by clicking on <URL>",smishing_imc25
+ham,"Dear Customer, Get your pension information at your fingertips by registering yourself on new SBI PENSIONSERVA portal. It's simple and works on your android or iOS Mobile also. Please ignore if already registered.",smishing_imc25
+ham,"Your IndusInd Bank UPI registration is successful. Your Virtual Address for UPI Payment is ""<EMAIL_ADDRESS>"" - IndusInd Bank",smishing_imc25
+ham,"Dear Customer, <DATE_TIME> is the <NAMED_ENTITY> for your request initiated through ICICI Bank Internet Banking. OTPs are SECRET. DO NOT disclose it. Bank NEVER asks for <NAMED_ENTITY>.",smishing_imc25
+ham,"Dear Customer, total amount due of Rs 4882.45 on Credit Card <US_DRIVER_LICENSE> was due on <DATE_TIME>. Please pay the Minimum Amount Due of Rs 250.00 immediately for uninterrupted usage of the card. For payment options, visit <URL> Please ignore if already paid. Watch the Video to know about payment process through UPI <URL>",smishing_imc25
+ham,"Dear Customer,Your mobile number is not registered for this facility,to register for SBI Quick facility,senda SMS REG Account Number to <PHONE_NUMBER>",smishing_imc25
+ham,ACH Debit mandate registered for Rs. 35000.00 /- with frequency ADHO in HDFC Bank A/c <URL>XXXXXXX26282 for Razorpay software pvt ltd with UMRN No.HDFC<PHONE_NUMBER>.,smishing_imc25
+ham,Complaint No: <US_BANK_NUMBER> Your Complaint Has Been Registered. We Will Get Back To You Soon With Transaction Status. THANKYOU.-NPCI,smishing_imc25
+ham,Txn of Rs. 1.00 made on SBI Card <US_DRIVER_LICENSE> at GOOGLE *TEMPORARY HOLD on <DATE_TIME> has been declined due to incorrect expiry date. Please re-attempt with the correct expiry date.,smishing_imc25
+ham,"-Paytm never calls for <NAMED_ENTITY>. Do not share it with anyone. <NAMED_ENTITY>: **** Not You? Report <NAMED_ENTITY> has been stopped upon your request for <DATE_TIME>. This will get unblocked at <DATE_TIME>, 05 Apr. To unblock immediately: <NAMED_ENTITY>",smishing_imc25
+ham,"Dear Customer, You have voluntarily submitted your Aadhaar details for opening account through e-KYC. After successful verification of the account, all the DBT / Government benefits you get will be received in the Fino bank account. Thank you.",smishing_imc25
+ham,"Dear Customer, Your recharge for AIRTEL PREPAID - account <PHONE_NUMBER> for Rs 5000.00 with reference no YONOWBDI<PHONE_NUMBER> has been received and recharge will be initiated with the operator shortly. -SBI",smishing_imc25
+ham,Thank you for choosing ICICI Bank. Your unique KYC identifier issued by Central KYC Registry is,smishing_imc25
+ham,"Dear Customer, The transaction on your IndusInd Bank Credit Card ending 5000 for INR 30,300.00 on <PHONE_NUMBER>:20:48 pm at <LOCATION> technologies is Approved. Available Limit: INR 10,251.03. If not done by you or to block your Card instantly, SMS BLOCK 5000 to <US_DRIVER_LICENSE> from your registered mobile number or call <DATE_TIME> for query",smishing_imc25
+ham,"Dear Customer, you have a recurring payment instruction on your Kotak Mahindra Bank Credit/Debit Card <US_DRIVER_LICENSE> of Rs. 25000.00, for Google Workspace. As per RBI guidelines on e-mandates, going forward you will receive a notification prior to any debit transaction. To manage/cancel this e-mandate instruction, visit:",smishing_imc25
+ham,"Dear Customer, your ECS mandate for TP BAJAJ is expiring on <DATE_TIME> on your A/c XXXXXXXXXX4, contact your home branch for continuation of ECS facility.- SBI",smishing_imc25
+ham,"Your HDFC Netbanking login code is <US_DRIVER_LICENSE>. If you did not ask for it, please visit <URL>",smishing_imc25
+ham,Your <NAMED_ENTITY> for Debit Card ending <DATE_TIME> is [hidden]. Use this at HDFC Bank ATM to create ATM PIN before 15Feb21. Never share OTP with anyone. Bank never asks for <NAMED_ENTITY>.,smishing_imc25
+ham,- Paytm never calls for <NAMED_ENTITY>. Do not share it with anyone. Login OTP: <DATE_TIME>. Not You? Report,smishing_imc25
+ham,"<URL>sit your SBI Branch with PAN,AADHAR(orig&xerox),photo for KYC-AOF updation immediately,else account will be kept on <URL>s ignore if already submitted.",smishing_imc25
+ham,is the <NAMED_ENTITY> to login to SBI Card Customer Assist Portal for your Credit Card ending <US_DRIVER_LICENSE>. OTP valid for one <NAMED_ENTITY>. or 10 mins only. Do not share it with anyone.,smishing_imc25
+ham,"Dear Customer,Your transaction of Rs 941 from ICICI Bank was successfully credited to the beneficiary LazyPay Repayment NBFC account XXXXXXXXXXUAC on <DATE_TIME> 16:30:04 with RRN <US_BANK_NUMBER>. In case the beneficiary has not received the amount, then please share the reference number with the beneficiary, to check with their bank.",smishing_imc25
+ham,"Dear Customer, txn of Rs.82.24 at <URL> using Kotak Bank Debit Card <US_DRIVER_LICENSE> on <DATE_TIME> IST is <URL><NAMED_ENTITY>:<URL>t you?Visit <URL>",smishing_imc25
+ham,"Dear EMT Customer, . We have successfully processed a refund of Rs.4899 in your corresponding mode of payment. Please find details & breakup of",smishing_imc25
+ham,Your OlaMoney Postpaid bill of Rs.337.00 is due since <DATE_TIME>. Rs.50.00 late fee is added due to payment delay. Pay Now:<URL>,smishing_imc25
+ham,"Do not click on links embedded in <LOCATION> emails received from unknown sources. These could lead to frauds. Do not respond to any SMS/email containing link that leads to web-page asking details like username, password, card details or OTP. Report such messages to <EMAIL_ADDRESS>. -SBI Infosec Team.",smishing_imc25
+ham,"Dear Customer,Your request for Switching On ECOM service for card No:XXXX9061 couldn't be processed due to:Expired card (ATM) -SBI Dear Customer,Your request for Switching On ECOM service for card No:XXXX0305 is processed successfully! Reference No.:SM<PHONE_NUMBER> -SBI",smishing_imc25
+ham,"Dear Customer, OTP to approve transaction of Rs. <US_DRIVER_LICENSE>.00 from your A/c No. ending **** to ICICI Bank Credit card is ****. Do not share with anyone. -SBI",smishing_imc25
+ham,"Dear Customer, Your Address is updated with HDFC Bank Customer ID <US_DRIVER_LICENSE> For any queries visit nearest branch.",smishing_imc25
+ham,"Dear Customer, OTP for Quick Transfer of Rs. 24876 from your A/c ending 9467 to hdjsj A/c, ending 2131 is <US_BANK_NUMBER>. Do not share with anyone. -SBI",smishing_imc25
+ham,"Good news! Your transaction with UPI RRN number <US_BANK_NUMBER> dated <DATE_TIME>, <DATE_TIME> has been refunded to your Tripura Gramin Bank account. You should have received a refund of ₹1,999 on <DATE_TIME>. Check your bank statement to confirm.",smishing_imc25
+ham,Know more about your Policy & explore Self-Serve options on HDFC Life Mobile App! Android <URL> ; Apple <URL>,smishing_imc25
+ham,"Alert! Your HDFC Bank FASTag has been issued under Minimum KYC. To avoid credit freeze on wallet, complete your KYC by emailing Wallet ID or <URL>le No & self-attested copies of ID & Address proof (Doc List : <URL> from your registered email ID to <EMAIL_ADDRESS> by <DATE_TIME> Ignore if already shared.",smishing_imc25
+ham,"Dear Customer; Your Request No. <DATE_TIME> for Update SMS Alerts has been initiated. If not done by you, please contact your Branch immediately. SBI",smishing_imc25
+ham,"Chq <US_DRIVER_LICENSE> for INR 41,227.00 fvr SISTERS OF CHARITY O recd in clg wl be paid if in <URL> <DATE_TIME> branch by 12.30pm <DATE_TIME> if not isud by you-SBI Please do not reply to this auto generated email. For any query, please contact our toll free number <PHONE_NUMBER> & <PHONE_NUMBER>.",smishing_imc25
+ham,"Dear Customer, Please activate your e-com transaction mode by SMS SWON ECOM last 4 digits of your card to <PHONE_NUMBER> from your registered mobile number.-SBI",smishing_imc25
+ham,"HDFC Bank: UPI payment registration on Google Pay app has begun. If it is not initiated by you please report immediately to your bank to avoid any financial loss HDFC Bank: You have successfully registered for UPI payment on Google Pay. If not you, please report immediately to your bank. Do not share your card details/<NAMED_ENTITY>/ATM PIN with anyone.",smishing_imc25
+ham,"Dear Customer, statement for ICICI Bank Credit Card <US_DRIVER_LICENSE> has been sent to <EMAIL_ADDRESS>. Total amount of Rs 590 or Minimum amount of Rs 100 is due by <DATE_TIME>. Total Amount of INR 590 and Minimum Amount of INR 100 is due by <DATE_TIME> on your ICICI Bank Credit Card <US_DRIVER_LICENSE>. Pls ignore if already paid.",smishing_imc25
+ham,"Dear Customer, your service request no. <US_BANK_NUMBER> has been closed. For details, please refer to: <URL> .Rgds,HDFC Bank",smishing_imc25
+ham,Important! Your payment for RBL Bank Credit Card XXXXXXXXXXXXXXXXXXXX6925 is due on <DATE_TIME>. Total Amount due is Rs. 884.59. Please make a payment for Minimum Amount Due of Rs. 335 to enjoy uninterrupted services on your Card by visiting <URL> to pay now. Please ignore if already,smishing_imc25
+ham,"Dear Customer, your PAN details XX157B will be updated for the secondary holder in ICICI Bank Account <US_DRIVER_LICENSE>. A confirmation message will be sent to your registered mobile number once it is updated. For any query, please call our Customer Care on <PHONE_NUMBER>.",smishing_imc25
+ham,"<NAMED_ENTITY>, An enquiry was made by <URL> to check the validity of your SBI Card. We wish to inform you that the same has been successfully validated.",smishing_imc25
+ham,Your OLMARTESHOP shipment with AWB Number <US_BANK_NUMBER> & Order no. <US_BANK_NUMBER> is out for delivery. Please keep Rs 2999.0 cash ready. Track your shipment here:,smishing_imc25
+ham,"Order Placed: Your order for Philips SHE1455BK/94 H... with order id OD<PHONE_NUMBER> amounting to Rs.491 has been received. You can expect delivery by <DATE_TIME>, <DATE_TIME>. We will send you an update when your order is packed/shipped. You can manage your order here.",smishing_imc25
+ham,"Your FLIPKART order AwB <US_BANK_NUMBER> was undelivered as you were not available. For further instructions, click <URL>",smishing_imc25
+ham,"Your order for Honor Play (Navy Blue, 6GB + 64<LOCATION>) is cancelled. If you have already paid, refund will be initiated shortly. Details: <URL> Refund success on )EMI on BFL card (ending with 5273: 23999.0 INR. Please contact us for details at <URL>",smishing_imc25
+ham,Your PASSION PRO is Ready for Delivery. Expected bill Rs 582. Upon delivery share your experience code as 6493 if SATISFIED or <DATE_TIME> if DISSATISFIED.,smishing_imc25
+ham,"Out for Delivery: FurnCentral Engineered... with tracking ID FMPP<PHONE_NUMBER> from <URL>, will be delivered <DATE_TIME> by an EKART Service Partner (call <US_BANK_NUMBER>).",smishing_imc25
+ham,"Out for Delivery: Mi LED Smart TV 4A Pro... with tracking ID FMPP<PHONE_NUMBER> from <URL>, will be delivered <DATE_TIME> by an EKART Wish Master (call <US_BANK_NUMBER>, PIN 105).",smishing_imc25
+ham,Shipped: Your Flipkart SmartBuy Vege... has been shipped. It will be delivered by <DATE_TIME>. Manage,smishing_imc25
+ham,Your Flipkart package with AWB <US_BANK_NUMBER> will be delivered <DATE_TIME>. Pay Rs.495.0 by cash/DC/UPI .Any query? Call <PHONE_NUMBER>,smishing_imc25
+ham,Cashmemo 5-<US_BANK_NUMBER> of amount Rs. 615 generated for booking no. 2-<US_BANK_NUMBER> shall be delivered shortly. please share the OTP Number 3181 at the time of delivery.,smishing_imc25
+ham,"Dear Customer, Your order ORD0 has been delivered successfully and request for refund Rs.160.44/- has been received. We will notify you in the next 2-3 working days once processed successfully. Thanks for shopping at <URL>. Hope to see you again.",smishing_imc25
+ham,Your Swiggy order #<US_BANK_NUMBER> has been cancelled since you failed to respond to our delivery executive's calls. You will be charged Rs 593.0 as cancellation fee.,smishing_imc25
+ham,McDonald's <NAMED_ENTITY> : Your Order number is 381. Your receipt for the same from Mcdonald'S Sarsan for Rs. 1050.94 can be viewed from the following link,smishing_imc25
+ham,"Out for Delivery (Replacement): Mi 4X 108 cm (43) Ultr... with tracking ID FMPP<PHONE_NUMBER> from <URL> will be delivered on successful pickup verification, <DATE_TIME> by an EKART Wish Master (call <PHONE_NUMBER>, PIN 127). Keep the product ready with all accessories and tags for verification.",smishing_imc25
+ham,"Your order number <CREDIT_CARD> has been booked with <NAMED_ENTITY>, For a total amount of Rs.3,049. Do check your mail for additional details. Thank You.",smishing_imc25
+ham,Cash Memo no. <US_DRIVER_LICENSE> of Rs. 594.00 generated for booking No. <US_BANK_NUMBER>. Plz pay the cash memo amount and share PIN <US_DRIVER_LICENSE> to deliveryman at the time of cylinder delivery.,smishing_imc25
+ham,Delivered: Your Flipkart Supermart order OD<PHONE_NUMBER> was delivered <DATE_TIME>. Click to give feedback:,smishing_imc25
+ham,We could not deliver your Bajaj Finserv RBL Bank Supe... vide AWB No. <US_BANK_NUMBER> as we were unable to reach you. For Feedback visit <URL> - Delhivery,smishing_imc25
+ham,Hello! Your Wefast order #79746 for Rs.371 is confirmed. A courier partner will be assigned shortly. Wefast delivery <DATE_TIME> from 13:15 to 15:14. Check the order status: <URL>,smishing_imc25
+ham,"Dear Consumer, Advance Payment of Rs. 911.50 for your Order No.78692 Received Successfully...",smishing_imc25
+ham,"Dear Sir/Mam, We apologize for the inconvenience you have faced and are forwarding your complaint against the delivery agent for updating the wrong remarks and strict action will be taken against him. Meanwhile, we are sharing the issue with our team and request you to allow us <DATE_TIME> for the next update against AWB-<US_BANK_NUMBER>. Best Regards <NAMED_ENTITY> Customer Experience Delhivery",smishing_imc25
+ham,Pickup Cancelled: Pickup of Axor Apex Hunter Motor... with tracking ID FM<MEDICAL_LICENSE>346 from flipkart has been cancelled as requested. Contact <URL> CS for further assistance. Click to give feedback: <URL>,smishing_imc25
+ham,Issue Resolved: Hope the issue with your Flipkart order of SanDisk <US_DRIVER_LICENSE> 128 <NAMED_ENTITY>... is resolved. Manage issue and share feedback: <NAMED_ENTITY>,smishing_imc25
+ham,"Out for Delivery:SPYKER Men Blue Super ... with tracking ID MYNC<PHONE_NUMBER>, will be delivered <DATE_TIME> by an EKART Service Partner (call <PHONE_NUMBER>, PIN 171). Please pay Rs.1374.0 by cash..",smishing_imc25
+ham,"Flipkart Return Request Call Rescheduled: Sorry, your conversation with our executive to resolve the issue with order OD<PHONE_NUMBER> was not complete. We will make a final attempt to reach you on <DATE_TIME>. Please note, if we are unable to reach you, the return request may not be fulfilled. Change slot here: <URL>",smishing_imc25
+ham,We're sorry about your experience with order <DATE_TIME> :( Use OZUQ51GYHH8U to get ₹140 worth of benefit on your next Zomato order. Valid till <DATE_TIME>.,smishing_imc25
+ham,"Out for Pickup: Jamini Printed Bollywood Co... with tracking ID FMPR<PHONE_NUMBER> from <URL>, will be picked up before <DATE_TIME> by an EKART Wish Master (call <PHONE_NUMBER>, PIN 169). Keep the product ready with all accessories and tags for verification. Ekart Update: We tried reaching you for shipment FMPR<PHONE_NUMBER>. Please call delivery executive <DATE_TIME> on <DATE_TIME>, pin 169.",smishing_imc25
+ham,"Ekart Update: We tried reaching you for shipment FMPR<PHONE_NUMBER>. Please call delivery executive <DATE_TIME> on <PHONE_NUMBER>, pin 169",smishing_imc25
+ham,Ekart Update: Rastic Portable Electronic ... will be delivered <DATE_TIME>. Track: <URL>,smishing_imc25
+ham,"Confirmed: Thank you for shopping on <NAMED_ENTITY>. We're prepping your order with 1 Roadster Tshirts and 1 more item. In these tough times, our team is working hard while ensuring highest safety standards, deliveries may take longer than usual. We'd love to hear about your experience: <URL> Stay Home, Stay Safe. - Team Myntra.",smishing_imc25
+ham,"Out for Delivery:KREDO Men Black Dial &... with tracking ID MYNC<PHONE_NUMBER>, will be delivered <DATE_TIME> by an EKART Service Partner (call <PHONE_NUMBER>, PIN 171). Please pay Rs.9875.0 by cash..",smishing_imc25
+ham,Invoice generated for Rs. <URL>are DAC 1267 on delivery. Download elinvoice <URL> INDIANE Order for Cons No <US_BANK_NUMBER> is registered with Ref No.2-<US_BANK_NUMBER>. Refil expected delivery: <DATE_TIME><URL>y by <LOCATION> Your order is delivered with invoice no. 5-<US_BANK_NUMBER>. elinvoice & give feedback <URL> INDIANE,smishing_imc25
+ham,Your FLIPKART order AwB <US_BANK_NUMBER> was undelivered as you refused to accept it - ECOM EXPRESS,smishing_imc25
+ham,Return On Hold: Your return request for Mast & Harbour Shirts has been put on-hold as it did not pass our quality check. Please contact our customer care for further help by clicking here <URL> - Team Myntra.,smishing_imc25
+ham,"Hi, We apologize for the delay in delivery of your last order. As a token, we've added Rs.50 to your Flipkart Health+ Wallet. Flipkart Health+ <URL>",smishing_imc25
+ham,"Delivery Failed: Sorry, We were unable to deliver your order. We'll be back with 1 HIGHLANDER Shirts. Let us know if you have any feedback <URL> - Team Myntra.",smishing_imc25
+ham,Rs 608.50 credited to your bank a/c xxx88 for free LPG under PM <NAMED_ENTITY>. Book thru IVRS/WhatsApp <PHONE_NUMBER> from registered mobile & pay on delivery,smishing_imc25
+ham,"Application under the Pradhan Mantri Fasal Bima Yojana scheme for your <NAMED_ENTITY> (<NAMED_ENTITY>) crop has been filled in <LOCATION> <DATE_TIME>. Sum insured for your 0.33400 hectare area is 26222.67 for which, you have paid a premium of 524.45 INR to the AGRICULTURE INSURANCE COMPANY and subsidy given by the Government is 1263.92 INR.",smishing_imc25
+ham,"PNR-<PHONE_NUMBER> Trn:15279 Dt:03-11-22 Frm SV to ANVT Cls:2A <US_DRIVER_LICENSE>-WL,5 Chart Prepared For Enquiry/Complaint/ Assistance,please dial 139 <LOCATION> Your Tickets are not confirmed.",smishing_imc25
+ham,Your <NAMED_ENTITY> to register/access CoWIN is <DATE_TIME>. It will be valid for <DATE_TIME>. - CoWIN Your OTP to register/access CoWIN is <DATE_TIME>. It will be valid for <DATE_TIME>. - CoWIN,smishing_imc25
+ham,"Recharge done on <DATE_TIME>,MRP:<US_DRIVER_LICENSE>.00,PF: 345.96,STax:Rs52.04,Talktime: Rs1.00,Balance:Rs0.35,TransID: <US_PASSPORT>,Benefit:Unlimited all Local and STD calls with 250MB data. For 4G Handset with 4G SIM extra 1<LOCATION> data. Validity <DATE_TIME>. T and C apply.",smishing_imc25
+ham,"Dear Candidate, Received Rs. 283 against Application no. <US_DRIVER_LICENSE> With Transaction no. <PHONE_NUMBER> for Group-3 Sub Engineer- Civil/Electrical/Mechanical/Draftsmen Combined Recruitment - 2018 on Date 02 Aug <DATE_TIME>",smishing_imc25
+ham,Pongal Gift-1.0pkt was billed on your card on <DATE_TIME> for Rs.0/-,smishing_imc25
+ham,"Dear consumer, this is a confirmation receipt for online payment of Rs. 759.500 (txn chgs extra), against Refill booking ref no <US_BANK_NUMBER>.",smishing_imc25
+ham,"PNR-<US_BANK_NUMBER> Trn:11302 Dt:07-12-19 Frm PUNE to <LOCATION> Cls:2S <US_DRIVER_LICENSE>-WL,2 Chart Prepared Helpline No.: Customer Care 138 , Security 182 Your Tickets are not confirmed.",smishing_imc25
+ham,"Dear Passenger, Bus Journey details from <LOCATION> to <LOCATION> on <DATE_TIME> are PNR: XX, Seat No: 16,15, Boarding: Mahamaya Flyover at <DATE_TIME>, Address:Mahamaya Flyover, Bus No: 1 2, Sleeper/Seater, AC, Video (68 seats) and Driver details: and Checking Inspector: and Pickup Url: -- <URL>avel, Helpline: <PHONE_NUMBER>, Stage Contact number: <PHONE_NUMBER> --",smishing_imc25
+spam,"US Post) - Your courier is stuck at the transit center, fill in the delivery address and re-deliver: <URL>",smishing_imc25_world
+spam,AN POST: Your package has a €1.90 unpaid fee. To pay this visit <URL> . If this is not paid the package will be returned.,smishing_imc25_world
+spam,<DATE_TIME> your parcel but no one answered. Reschedule & track parcel at: <URL> <URL>,smishing_imc25_world
+spam,"SingaPost : Your Reffrence Number <US_BANK_NUMBER> Is ready for collection, Or you can add an address if you want to receive your item by post <URL> 8Kefks40G9",smishing_imc25_world
+spam,"ID:13319 [Track Packages] Your package has arrived at the warehouse and cannot be delivered due to incomplete address information. Please confirm your address at the link: <URL> (reply to 1 to get a secure link) Or (Copy the link to your Safari browser and open it) Sincerely, USPS Support Team",smishing_imc25_world
+spam,"[USP-postal] Sorry because your delivery address is wrong, your package has been stopped, please update the address: <URL>",smishing_imc25_world
+spam,"USPS service: Package was delayed due to incomplete door number. Reply to [ CHK ], please reconfirm your address. <URL> Please update it timely.Open link in browser",smishing_imc25_world
+spam,"We would like to inform you that there are pending instructions required for your shipment with Tracking Number 1Z46R46R<PHONE_NUMBER>. To expedite the delivery process, kindly confirm the address details by visiting the following link: <URL> Best Regards.",smishing_imc25_world
+spam,"Your shipment could not be delivered, due to an unpaid duty fee. To reschedule a delivery date, continue now: <URL> Regards, UPS Depo",smishing_imc25_world
+spam,"The USPS package has arrived at the warehouse and cannot be delivered due to incomplete address information. Please confirm your address in the link within <DATE_TIME>. <URL> (Please reply to Y, then exit the SMS, open the SMS activation link again, or copy the link to Safari browser and open it) The <LOCATION> Postal team wishes you a wonderful day",smishing_imc25_world
+spam,We have detected an issue with your recent shipment; invalid shipping information. Access <URL> to update your shipping address.,smishing_imc25_world
+spam,USPS - We regret to inform you that we are unable to deliver your package due to a missing address. Update address: <URL>,smishing_imc25_world
+spam,PO: Order delayed; reschedule at <URL>,smishing_imc25_world
+spam,Canada Post - The package has arrived at the warehouse and cannot be delivered due to incomplete address information. Please confirm your address at the link. <URL>?token=kLiSsmaTxrkYPhNN The Canada Post team wishes you a great day!,smishing_imc25_world
+spam,"We were unable to deliver your parcel, To redeliver please visit: <URL> and schedule a redelivery.",smishing_imc25_world
+spam,"Your shipment AWB1D5MUIO3 has been reverted. To reschedule, go to <URL>",smishing_imc25_world
+spam,"Delivery service: Provide the correct delivery address to avoid delay in receiving the goods due to incomplete door number. After replying ""OK"", reconfirm your address <URL> Please update it timely.Open link in browser",smishing_imc25_world
+spam,Package Tracking: Your package arrived at the transit center but could not be delivered due to incomplete address information. Detail info: <URL>,smishing_imc25_world
+spam,"Welcome to join our βtC discussion Study Group , where you can learn to earn 500-5000 per day, Please click <URL>",smishing_imc25_world
+spam,From USPS: Your package cannot be delivered due to the wrong delivery address. Please change the correct delivery address from the following URL: <URL> Reply Y Click the link to inquire.,smishing_imc25_world
+spam,"Hello, are you looking for a part-time job now? We provide sales growth services for Amazon, and you can get a stable income of $30-200 in <DATE_TIME> a day. You do not need to pay any deposit or membership fee, regardless of gender, <DATE_TIME>, and the Commission is paid <DATE_TIME>. If you are interested, please add my telegram.",smishing_imc25_world
+spam,ArrowBar: Now Hiring Part-Time Mystery Shoppers. Pay Rate: $295. Apply <DATE_TIME> online: <URL> Text STOP to opt-out,smishing_imc25_world
+spam,"You have an expedited courier document that could not be delivered due to incorrect address, pls check <URL>",smishing_imc25_world
+spam,UPS: <US_DRIVER_LICENSE> is subject to customs duties. Please visit <URL> to arrange for return shipment.,smishing_imc25_world
+spam,"U are selected for the Work from Home job offer, receive your <DATE_TIME> salary 2,500Tk, contact WhatsApp: <URL>",smishing_imc25_world
+spam,"We were unable to complete your delivery UPS-NBVUVJQD - To reschedule, please navigate below: <URL>",smishing_imc25_world
+spam,USPS: Your delivery has not completed due to address validation issues. Access <URL> for assistance with delivery.,smishing_imc25_world
+spam,"Hi dear, Your CV has passed, please receive a salary of 2000Taka per day. Contact information: <URL>",smishing_imc25_world
+spam,"our companys courier couldnt make the delivery of parcel to you address at <DATE_TIME> please input again your adress at: <URL> to drive back your package regards, usps - 61BX5B",smishing_imc25_world
+spam,/USPS/ ; Your delivery Address need to be corrected here <URL> in order to enable re-delivery for your returned items..,smishing_imc25_world
+spam,RoyalMail: We were unable to finish the delivery <DATE_TIME> because there was no reply. Visit <URL> for a new redelivery.,smishing_imc25_world
+spam,Urgent Notification: Your DHL Express parcel requires immediate customs clearance to avoid potential return. Please promptly settle the $1.25 handling fee using the secure link provided: <URL> Your prompt attention to this matter is greatly appreciated.,smishing_imc25_world
+spam,USPService : We could not ship your package for address <URL>r need to confirm your address to ensure the delivery.,smishing_imc25_world
+spam,MyUPS: This is your last chance to make changes to the delivery of your missed package from <DATE_TIME>: <URL>,smishing_imc25_world
+spam,Your package cannot be delivered due to incorrect house number. Please fill in the correct address online for re-deliver: <URL>,smishing_imc25_world
+spam,Royalmail: Your package has arrived at the warehouse but cannot be delivered due to incomplete address details. Please open the link to view: <URL>op <NAMED_ENTITY> wishes you a great day!,smishing_imc25_world
+spam,Delivery On Pause: Incomplete Address Detected. Please update your details at:<URL>,smishing_imc25_world
+spam,"URGENT ALERT: <NAMED_ENTITY>, please confirm the address details for package ID: I24R9 HERE: <URL> Sender: AMAZON REWARDS. Reply STOP to mute",smishing_imc25_world
+spam,"USPS mail package in the process of transportation, due to damage to the outer package, address information is lost, can not be delivered. Please be sure to update the delivery address information in the link within <DATE_TIME>. <URL> (Please reply <NAMED_ENTITY>, then exit the SMS, re-open the SMS activation link, or copy the link to open in Safari) The USPS team wishes you a great day!",smishing_imc25_world
+spam,"Hello, Are you interested in a $20 <DATE_TIME> working from home JOB? Training: <DATE_TIME>. Payment: (Con't) 2 of 2 Weekly. Experience : Not needed . Location: Anywhere of your choice. Kindly reply with ""YES"" to proceed(End)",smishing_imc25_world
+spam,(UPS) notice about your order package: #UPS-IXZYJTSL On Hold. confirm your zip code: <URL>,smishing_imc25_world
+spam,JOB AT WORLD HEALTH ORGANISATION Help us fight CORONAVIRUS by working from home - No experience required SMS sending JOB Work <DATE_TIME> on mobile and earn $5-$100 <DATE_TIME> Click Here And Apply Now,smishing_imc25_world
+spam,"[UPS] Tracking Number 1Z74Q<PHONE_NUMBER> Our driver can't find your address, and your package is still pending. And our driver will redeliver <DATE_TIME>. Please provide your complete address at <URL> to schedule redelivery.",smishing_imc25_world
+spam,[No. <US_BANK_NUMBER>] package was held at distribution center due to unforeseen situation please follow <URL> to check out for instruction to receive your item,smishing_imc25_world
+spam,Its <NAMED_ENTITY>. Im on my way with your package. Is this address still the right one? <URL>,smishing_imc25_world
+spam,"USPS: Your package will be returned due to missing address details. Please update the address in time: <URL> USPS#RV4WZ1W1Z5 In an effort to keep it safe, you must update your address within <DATE_TIME> or your package will be returned to the seller.",smishing_imc25_world
+spam,"Your package delivery is on hold. To reschedule, you must pay these customs charges: <URL>",smishing_imc25_world
+spam,"U.S.P.S - The package has arrived at the warehouse and cannot be delivered because it is incomplete Address information. Please confirm your address in the link. <URL> (Please reply 1, then exit the text message, reopen the text message activation link, or copy the link to Safari browser to open it, and get the latest logistics status) The U.S.P.S team wishes you a great day!",smishing_imc25_world
+spam,"[<LOCATION> POSTAL] Package cannot be delivered due to mismatching address, please correct on <URL> to recieve",smishing_imc25_world
+spam,U.S.P.S - The package has arrived at the warehouse and cannot be delivered due to incomplete address information. Confirm your address at the link <URL> (Copy the link to your Safari browser and open it),smishing_imc25_world
+spam,"Evri: Your shipping information is missing an address, so your package cannot be delivered. Please upload correct shipping information: <URL> (Please reply <NAMED_ENTITY>, then exit the text message, reopen the text message activation link, or copy the link to Safari browser to open it, and get the latest logistics status) Evri wishes you a great day!",smishing_imc25_world
+spam,"The address of your package logistics tail number 5892 is not detailed, and needs to be updated : <URL>",smishing_imc25_world
+spam,"USPS-Your package is being returned to the sender, your address could not be verified. <NAMED_ENTITY> update here: <URL>",smishing_imc25_world
+spam,Free FedEx alert: Signature req'd by someone at your address for package delivery <DATE_TIME>. <URL> Reply STOP to stop msgs.,smishing_imc25_world
+spam,USPS: Your shipment has not been delivered due to missing address information. A redelivery fee may apply. Access <URL> for assistance.,smishing_imc25_world
+spam,Delivery Failed;Click? <URL> to redeliver now or item will be return to warehouse headquarter,smishing_imc25_world
+spam,Your package will be returned due to missing address details. Please update the address in <NAMED_ENTITY> <URL>,smishing_imc25_world
+spam,"The USPS package has arrived at the warehouse and cannot be delivered due to incomplete address information. Please confirm your address in the link within 12 hours.\n\n<URL>\n\n(Please reply to Y, then exit the SMS, open the SMS activation link again, or copy the link to Safari browser and open it)\n\nThe <LOCATION> Postal team wishes you a wonderful day",smishing_imc25_world
+spam,We are sorry for your courier and we are unable to complete the shipment due to the wrong delivery address. <URL>,smishing_imc25_world
+spam,"EMiratespost: You have a package and we are unable to deliver it due to incorrect information. Please update your shipping details to facilitate delivery. You will be charged for redelivery. Please click on the link below to make changes. <URL> Please reply ""1"" activation link to modify the information! I wish you a happy life!",smishing_imc25_world
+spam,Due to an incorrect address on the goods label our postman is unable to deliver your order. <URL>,smishing_imc25_world
+spam,CANADA POST: We regret to inform you that a package addressed to you is being returned to sender due to an incorrect address. To route your package back to you as soon as possible and to the right address please click here <URL> Please be aware there will be a small charge of $1.25 for this service.,smishing_imc25_world
+spam,Your required to reschedule your parcel before <DATE_TIME>. All parcels are held for 15DAYS before being sent back to sender. See <URL>,smishing_imc25_world
+spam,Aus Post: Your package delivery was unsuccessful and the package has been returned to our warehouse. To reschedule your delivery visit: <URL>,smishing_imc25_world
+spam,Nice to meet you. I am HR <NAMED_ENTITY> from Foundit. Do you want to EARN 150-8000 rupees per day? All you have to do is LIKE the YouTube videos and send us screenshots. We pay 150 rupees for each task and can EARN up to 8000 rupees a day. You can get your salary immediately after doing the task. Reply YES if interested,smishing_imc25_world
+spam,Our driver <NAMED_ENTITY> attempted to deliver your shipment <DATE_TIME> but no one was home. To reschedule a new delivery date visit: <URL>,smishing_imc25_world
+spam,Pickup Rejected (product mis-matched): Pickup of NoiseFit NoiseFit Endure Sm... with tracking ID FMPR<PHONE_NUMBER> from <URL> has been rejected. Contact <URL> CS for further assistance. Click to give feedback: <URL>,smishing_imc25_world
+spam,Your package address is wrong and we cannot deliver it to your door fill in the address so that we can deliver it on time.: <URL>,smishing_imc25_world
+spam,Emirates Post: Your parcel has been stopped from delivery please update the address as soon as possible to pay for shipping reply 1 to get the link: <URL>,smishing_imc25_world
+spam,<NAMED_ENTITY>: Your package has an unpaid fee of 1.90 EUR To pay this visit: <URL> to avoid parcel being sent back to sender.,smishing_imc25_world
+spam,Dear customer Your shipment No. FR10673G has arrived in <LOCATION> and requires payment of customs duties and taxes: <URL>,smishing_imc25_world
+spam,AUSPOST: Delivery attempt unsuccessful. Your item is stored at the post office. Schedule redelivery by monitoring your package at <URL>,smishing_imc25_world
+spam,reschedule a new delivery date visit: <URL>,smishing_imc25_world
+spam,Your courier address and zip code do not match and cannot be delivered temporarily please update: <URL> Due to address problems your pckg will be returned to the sorting center please update a valid and correct shipping address: <URL>,smishing_imc25_world
+spam,Logistics service: Your parcel S<PHONE_NUMBER>ZA delivery address is wrong please update the address within <DATE_TIME> otherwise we will return: <URL>,smishing_imc25_world
+spam,POSTCANADA-EN: Delivery attempt failed. (MANDATORY) To reschedule: <URL>,smishing_imc25_world
+spam,Royalmail - Your order will be returned to sender due to outstanding shipping fees. To resolve this issue visit: <URL>,smishing_imc25_world
+spam,Dear Customer we could not deliver your parcel on <DATE_TIME>. Please visit <URL> for rescheduling. Thank you,smishing_imc25_world
+spam,Pickup Cancelled: Pickup of realme Narzo 50A Prime (<NAMED_ENTITY>... with tracking ID FMPR<PHONE_NUMBER> from <URL> has been cancelled as you decided to keep the product. Click to give feedback:,smishing_imc25_world
+spam,Your parcel can not be delivered because the parcel address does not match the street details. Kindly update address: <URL>,smishing_imc25_world
+spam,DPD:We are sorry your parcel cannot be delivered due to an unpaid shipping fee. Visit: <URL> to book a redelivery.,smishing_imc25_world
+spam,Hello everyone I'm the general manager of Lazada project! I have an easy job on the internet. Just use your phone for <DATE_TIME> a day to get work done. Daily salary: <US_DRIVER_LICENSE>-<US_DRIVER_LICENSE>. You must be over <DATE_TIME>. If you are interested please add WhatsApp: <PHONE_NUMBER>,smishing_imc25_world
+spam,AusPost: Delivery attempt on 25/5; your package is currently held at the post office. Track your parcel at <URL> for redelivery arrangements.,smishing_imc25_world
+spam,AuPost: We are unable to ship your order due to invalid address please visit: <URL> to reschedule your package within <DATE_TIME>.,smishing_imc25_world
+spam,We were unable to deliver your package to you because your home address is incomplete. Click to update: <URL>,smishing_imc25_world
+spam,[Anpost]: Your parcel delivery address is wrong please update the address within <DATE_TIME> otherwise we will return: <URL>,smishing_imc25_world
+spam,Hello has invited you to work part-time from home. Make £50 - £300 a day on your phone and get paid on <DATE_TIME>. Simple tasks can be done anywhere anytime. Add My Whatsapp now: <PHONE_NUMBER> Sign up or click the link below to sign up <URL> I limited numbers,smishing_imc25_world
+spam,"Hello I am the personnel manager of 7-eleven company and I am currently recruiting part-time employees. You can work from home using your smartphone. It takes <DATE_TIME> to work! <DATE_TIME> salary: 2000-9000 rupees This job requires you to be <DATE_TIME>. [Reply ""1"" and click the link to contact customer service WhatsApp]",smishing_imc25_world
+spam,RoyalMail: We attempted to deliver your parcel <DATE_TIME> and was unsuccessful to schedule a redelivery visit: <URL>,smishing_imc25_world
+spam,Unable to complete your delivery due incomplete address: #UPS-GRSTHFMHIC - To reschedule you can navigate: <URL>,smishing_imc25_world
+spam,Alert : <PHONE_NUMBER> from : Usps we are currently unable to effect delivery. update the shipping address to resume delivery <URL> T120MY4 Warmest Regards Service-10181Q0D,smishing_imc25_world
+spam,Toll has attempted delivery of your Zhejiang Duowe Keji <URL> shipment <DATE_TIME>. Click the link <URL> for your re-delivery options.,smishing_imc25_world
+spam,Aus Post: The system shows that your package has not been delivered successfully please reschedule the delivery time. Visit for details: <URL> Click to process,smishing_imc25_world
+spam,EMiratespost: Hello you have a package and we are unable to deliver it to you due to the problem solved. Please click on the link below to modify your information. As a reminder postage will be charged for redelivery! <URL> Please reply '1' activation link to modify the information! I wish you a happy life!,smishing_imc25_world
+spam,AusPost: Sorry! We missed you <DATE_TIME> and we will not be back to deliver your parcel. More details: <URL>,smishing_imc25_world
+spam,<NAMED_ENTITY>: You have a pending fee of €1.20 for your package. Head to <URL> to pay this fee to avoid your package being returned to the sender.,smishing_imc25_world
+spam,UPS: DOROTA PANKOWSKA your Vistaprint order is prepared for delivery to [REDACTED]. A delivery fee of 1.55$ is required to deliver your package. Pay now to have your parcel on time by visiting: <URL>,smishing_imc25_world
+spam,<LOCATION> post : Due to incorrect address information your package was not delivered and the package was returned to the warehouse. Please update your shipping address and reschedule your delivery. More information: <URL> Please reply 1 to activate the shipping address update link,smishing_imc25_world
+spam,Your order is delivered with invoice no. 5-<US_BANK_NUMBER>. elnvioce & give feedback <URL>,smishing_imc25_world
+spam,part time job takes <DATE_TIME>! Daily Salary: Rs.500-1500. Commission Rs.<PHONE_NUMBER> This job requires you to be <DATE_TIME>. 👇👇👇👇👇👇👇👇,smishing_imc25_world
+spam,RM0 UPS:Welcome Msg freq per user activity. For support visit <URL> Msg&Data rates may apply. To STOP visit <URL> RM0 UPS <URL> IMPORT FEES DUE T-SHIRT HK LIMITED shipment scheduled. Pay online or pay driver on delivery. Reply STOP to cancel msgs,smishing_imc25_world
+spam,We are unable to proceed with your order due to an incorrect address please visit <URL> to change the information.,smishing_imc25_world
+spam,Do you want to make money? There is a part-time job which can be operated on a mobile phone at home and you can earn 200-300 rupees per day for <DATE_TIME> a day waiting for you to join. Reply 1 along with the link to join us asap. Hi who is this?,smishing_imc25_world
+spam,Your order is currently on hold due to incorrect information. You need to review your delivery details so we can reschedule your delivery: <URL>,smishing_imc25_world
+spam,A R A M E X EXPRESS informs you that your shipment No/ <DATE_TIME> is still on hold due to your instructions to pay the 1.99 fee: <URL>,smishing_imc25_world
+spam,We tried to deliver your parcel <DATE_TIME> but you weren't in or there was no safe place to leave it. Your action is required. If this item is unclaimed by the date then it will be returned to sender. Please reschedule delivery > <URL> The first and second delivery attempt was free of charge. To schedule a new delivery a shipping fee must be paid.,smishing_imc25_world
+spam,Your parcel has failed to be delivered several times the receiving address is wrong pls update the address in time to redeliver click <URL>,smishing_imc25_world
+spam,Dear you have been selected to work from home with a salary of 9700 riyals. Please check: <URL>,smishing_imc25_world
+spam,Hello do you need a part-time job? salary At least 100 - 300 per day. There is no application fee. Simple steps anytime anywhere <LOCATION> phone can operate over <DATE_TIME> If you are interested in this job please contact WhatsApp:<PHONE_NUMBER>!,smishing_imc25_world
+spam,AusPost: We missed you <DATE_TIME> and our courier will not be back to deliver your parcel. To get a redelivery visit: <URL>,smishing_imc25_world
+spam,USPS: Tracking number: US<PHONE_NUMBER>. We have problems with your shipping address please update your information. Check Here: <URL>,smishing_imc25_world
+spam,I am a project manager we are recruiting a team you can work from home <DATE_TIME> salary: 6000 accept jobs on whats: <URL>,smishing_imc25_world
+spam,AusPost: Unfortunately we have missed you <DATE_TIME>. Please reschedule via our website: <URL>,smishing_imc25_world
+spam,<NAMED_ENTITY>: Your parcel is waiting for delivery. Import fee due. Please confirm the settlement of 1.90 (EUR) on the following link: <URL>,smishing_imc25_world
+spam,(<LOCATION>-P0ST) Reschedule is required visit: <URL>,smishing_imc25_world
+spam,Failed Delivery: Hi <NAMED_ENTITY> sorry we failed to deliver your <NAMED_ENTITY> with AWB: ER<PHONE_NUMBER> due to Customer refused rejection <NAMED_ENTITY>. We will try to deliver again in <DATE_TIME>! Call agent <PHONE_NUMBER>. Track your order at <URL> using Tracking ID: ER<PHONE_NUMBER> - ElasticRun,smishing_imc25_world
+spam,Post Office REMINDER: Shipment is on its way. Your Package could not be delivered on time duo to unpaid shipping costs. shipping costs Pay Now: <URL>,smishing_imc25_world
+spam,Post office-We would like to inform you that we are unable to deliver your package due to missing address. Details: <URL>,smishing_imc25_world
+spam,Due to the wrong delivery address of your package the delivery of the package has been suspended please update in time:<URL>,smishing_imc25_world
+spam,Due to address problems your package will be returned to the sorting center please update a valid and correct shipping address: <URL>,smishing_imc25_world
+spam,<NAMED_ENTITY> : The delivery of your package is currently blocked at the customs center. Please note the shipping costs. Visit : <URL>,smishing_imc25_world
+spam,Dear Ujwal We have received your order <DATE_TIME>. for Rakhee. Tracking URL <URL> - MyFlowerTree Hi We have delivered your order <DATE_TIME>. Please show some love and share your feedback here <URL> Thanks MyFlowerTree,smishing_imc25_world
+spam,(POST)(Canada) Action needed at: <URL> Your package(s) is being held until you update your address.,smishing_imc25_world
+spam,Hello you have passed our interview the salary is 8000KES per day. Please contact to discuss details:,smishing_imc25_world
+spam,I am a project manager we are recruiting a team can work from home <DATE_TIME> salary: 350-3500 consulting whats: <URL> Reply stop to opt out,smishing_imc25_world
+spam,USPS: Your package is on hold due to incorrect shipping address. Visit the below link to update address and payment info ( <URL> ),smishing_imc25_world
+spam,Your parcel has a £1.45 shipping fee to pay this now visit: <URL>. Failure will result in your parcel being returned to sender.,smishing_imc25_world
+spam,UPS: **** your Lego order is waiting delivery to the shipping address with postal code **** a shipping fee of 1.55$ is required to have your parcel on time. To avoid delays please pay now at: <URL>,smishing_imc25_world
+spam,Qatar Post: Delivery of your order AY<PHONE_NUMBER>ER has been suspended due to incomplete address information. Please update the complete information in time: <URL> Please reply 1 to activate the link and pay for shipping.,smishing_imc25_world
+spam,"Your FedEx package is due for delivery by <DATE_TIME>. To reschedule, go to <URL> before 23:59. To opt out, reply STOP",smishing_imc25_world
+spam,"Payment FAILED for order <NAMED_ENTITY>.... To convert it to COD at no extra cost, click <URL> <LOCATION>",smishing_imc25_world
+spam,Hi! Your Order <US_BANK_NUMBER>$1 from LimeRoad will be picked by <NAMED_ENTITY> . <PHONE_NUMBER>) <DATE_TIME>. Please keep the item(s) ready. You can also Track/ Reschedule/ Download Acknowledgement slip for your pickup at <URL> Hi! We tried calling you to pickup your LimeRoad order <US_BANK_NUMBER>$1 but your phone was not reachable. We will re attempt in <DATE_TIME>. Track/ Reschedule <URL>,smishing_imc25_world
+spam,<DATE_TIME> is Confirmed. After Delivery Please Share your Valuable Feedback on <URL> For Help Call <PHONE_NUMBER>.,smishing_imc25_world
+spam,Your parcel: <PHONE_NUMBER> will not ship from distribution center due to unverified shipping address. Track your package: <URL>,smishing_imc25_world
+spam,We want to send a Package with ID: 89AF92nu to you. Confirm your address here <URL>,smishing_imc25_world
+spam,Your Subscribe&Save order for <DATE_TIME> delivery is shipping soon. You can make changes by <DATE_TIME> at <URL> Payment is pending for 1 of your <DATE_TIME> Subscribe&Save orders. Pay Rs. 253.65 by <DATE_TIME> at <URL> to avoid cancellation.,smishing_imc25_world
+spam,"We attempted to deliver your package at <DATE_TIME> on <DATE_TIME>, <DATE_TIME> but no one was available. Your parcel was returned to our depot and you need to reschedule your package delivery. Please reschedule your package delivery by pressing here <URL>",smishing_imc25_world
+spam,"We have attempted to deliver your package UPS<PHONE_NUMBER><LOCATION>, but there is an unpaid customs charge. Follow the instructions here: <URL>",smishing_imc25_world
+spam,There is an update on your parcel. Item stopped due to unpaid customs fee. Follow the instructions here: <URL>,smishing_imc25_world
+spam,Your recent order arriving on DHL tracking # has customs clearance fees of $ 29.52 visit <URL> to pay in advance and expedite delivery. Because of COVID-19 risks DHL couriers cannot take payments upon delivery. Please use <URL> or call our Payment Self Serve portal at <PHONE_NUMBER>.,smishing_imc25_world
+spam,Your cyl is delivered with invoice <URL> elinvoice & give feedback <URL> /portal/LPG/pages_rf?cld=<PHONE_NUMBER>,smishing_imc25_world
+spam,FedEx shipment AWB# requires your payment of duty and taxes before delivery can be arranged. Please refer to email OR use link to pay now: <URL>,smishing_imc25_world
+spam,"Dear Customer, Your Product Order CLUB FACTORY Pvt. Ltd. At CLUB FACTORY MARKETING T.V Show Your Name Come To AN Open Lucky Draw Contest And You Are won Of TATA SAFARES (12,60000). You Have To Only Pay Registration Fee . Contact no - <PHONE_NUMBER>, <DATE_TIME> More Information - <URL>",smishing_imc25_world
+spam,DPD: Sorry we missed you. To book your redelivery visit: <URL>,smishing_imc25_world
+spam,"Dear Customer, it is mandatory to register AD code on <LOCATION> and use same AD code for customs clearance. Please visit <URL> to upload your AD code with <LOCATION> registration document. An email is also sent on your registered email id. Please ignore if already done. UNSUBSCRIBE: <URL> or SMS DHL UNSUB to <DATE_TIME>",smishing_imc25_world
+spam,Post Office: Your parcel has a missing fee of £2.99 EX VAT. To pay visit <URL> if not not paid parcel may be cancelled and returned,smishing_imc25_world
+spam,Hermes: Please pay your local depot fee immediately at <URL> or your item will be returned to sender.,smishing_imc25_world
+spam,Royal Mail Sorry we were unable to deliver your parcel <DATE_TIME> please reschedule your delivery via: <URL>,smishing_imc25_world
+spam,Royal Mail: Your parcel is awaiting delivery. Please pay the £1.99 settlement to avoid your parcel being returned to sender: <URL>,smishing_imc25_world
+spam,"Hi <NAMED_ENTITY>, your <LOCATION> order #<US_BANK_NUMBER> will be delivered before <DATE_TIME> on Sat 27 Nov. Track or reschedule <URL>",smishing_imc25_world
+spam,"Royal Mail: Your package has a £2.99 shipping fee, to pay this now visit <URL>. Actions will be taken if you do not pay this fee.",smishing_imc25_world
+spam,Hermes: Your parcel has been returned to our local depot <DATE_TIME>. Follow the steps online for redelivery via: <URL>,smishing_imc25_world
+spam,"Royal Mail: Your package Has A £2.99 shipping Fee, to pay this now please visit <URL>. Your package will be returned if fee is unpaid",smishing_imc25_world
+spam,"Hermes: Sorry we missed you earlier, we have your parcel, to book a redelivery follow the link https:// <URL>",smishing_imc25_world
+spam,Hermes: We attempted to deliver your parcel <DATE_TIME> but was unsuccessful. To reschedule please visit: <URL>,smishing_imc25_world
+spam,"We were unable to deliver <DATE_TIME>, please tell us when to retry: <URL>",smishing_imc25_world
+spam,RoyalMail:There has been an issue when attmpting your delivery which has now incurred a £1.99 delivery fee. Please visit: <URL>,smishing_imc25_world
+spam,"RoyalMail: Your package has a £1.99 delivery fee, pay this at: <URL> . Failure will result in package being returned to sender.",smishing_imc25_world
+spam,HERMS: We attempted to deliver your parcel on <DATE_TIME>. Pay a £1.57 redelivery fee at <URL> to avoid your parcel being returned to sender.,smishing_imc25_world
+spam,Post Office: You missed your package <DATE_TIME> at <DATE_TIME>. Please reschedule your delivery via: <URL>,smishing_imc25_world
+spam,Your parcel is awaiting dispatch. Please confirm the 2.99 (GBP) shipping fee via: <URL> in order for dispatch.,smishing_imc25_world
+spam,<NAMED_ENTITY>: Payment of import duty/tax & advance fee of €1.99 is required for your shipment to be processed. Pay securely via: <URL>,smishing_imc25_world
+spam,"Hello <NAMED_ENTITY>, this is <NAMED_ENTITY> from Walmart. You have an item addressed to you. Can you please grab it by <DATE_TIME>? <URL>",smishing_imc25_world
+spam,Post Office: Your package has been sent to a local post office due to an unpaid shipping fee. To schedule a delivery visit <URL>,smishing_imc25_world
+spam,ROYAL MAIL: Your parcel is waiting for redelivery. Please confirm the settlement of £2.00 at <URL>,smishing_imc25_world
+spam,"PostOffice: Sorry we missed you <DATE_TIME>, Your parcel is at your local depot please visit: <URL> to schedule a redelivery.",smishing_imc25_world
+spam,"Hermes: Your package has a £1.45 shipping fee, to pay this now visit <URL>. Package will be returned to the sender if unpaid.",smishing_imc25_world
+spam,"Hermes: Hi, we have missed your delivery <DATE_TIME>. Please visit https:// <URL> to book a redelivery and pay the subcharge of 1.45 (GBP).",smishing_imc25_world
+spam,"DPD: We tried to deliver your parcel however no one was available to receive it. To arrange your redelivery, please proceed via: <URL>",smishing_imc25_world
+spam,"Dear <NAMED_ENTITY>, Your shipment has been rescheduled for delivery. To track your shipment details visit: <URL> Aramex",smishing_imc25_world
+spam,"DPD: Sorry we've missed you, Our driver was unable to deliver your parcel. You can reschedule further delivery options by following here: <URL>",smishing_imc25_world
+spam,"Hermes: Your parcel is waiting for redelivery at your nearest Hermes depot, please reschedule this now at: <URL>",smishing_imc25_world
+spam,Royal Mail: Your parcel has a £2.99 unpaid shipping fee. Pay this now at <URL> otherwise your parcel will be returned to its sender.,smishing_imc25_world
+spam,HermesParcels: Please reschedule delivery immediately for your item at <URL> from your local depot.,smishing_imc25_world
+spam,"RoyalMail: Your package has a £2.99 unpaid shipping fee, to pay please visit: <URL> If unpaid we will return your parcel.",smishing_imc25_world
+spam,"Royal Mail: Your Package has been held and will not be delivered due to a £1.99 unpaid shipping fee. To pay this now, visit: <URL>",smishing_imc25_world
+spam,Failed delivery attempt for parcel KP<PHONE_NUMBER>SG. Go to <URL> and confirm your address to attempt your delivery again!,smishing_imc25_world
+spam,Sorry we missed your delivery today! to reschedule your delivery visit: <URL>,smishing_imc25_world
+spam,Hermes: We're Sorry! Our driver tried to deliver your parcel <DATE_TIME>. Reschedule your delivery & track your parcels here: <URL>,smishing_imc25_world
+spam,"Your FedEx package is due for delivery by 28/04. To reschedule, go to <URL>",smishing_imc25_world
+spam,RMTransitGB: Sorry you have not paid the 2.99 (GBP) transit fee <URL>,smishing_imc25_world
+spam,"Emirates Post : Customs Duty Payment To receive your package, we ask you to pay the cost (11.99 AED) at the following link : <URL>",smishing_imc25_world
+spam,"Post Office: Your parcel has been redirected to your local Post Office due to an unpaid fee. To reschedule a delivery, visit: <URL>",smishing_imc25_world
+spam,"We Have Issues With Your Shipping Address, Click Here: <URL> To Verify And To Process The Redelivery.",smishing_imc25_world
+spam,DPD:Sorry we could not deliver your parcel due to an underpaid shipping fee Visit: <URL> to rebook and avoid a return to sender.,smishing_imc25_world
+spam,"Hermes: Oops we missed your delivery <DATE_TIME>, To reschedule a delivery please visit <URL> Your parcel will return to sender if unpaid.",smishing_imc25_world
+spam,"<NAMED_ENTITY>: Hi there, please reschedule your delivery immediately at <URL> or your item will be returned to sender.",smishing_imc25_world
+spam,"RoyalMail:Your item has a £2 unpaid shipping fee, to pay this now please visit <URL> Your item will return to sender if unpaid.",smishing_imc25_world
+spam,"Tracking Number: UK<PHONE_NUMBER> We Have Issues With Your Shipping Address, Click Here: <URL> To Verify your information.",smishing_imc25_world
+spam,"Royal Mail: Sorry we missed you earlier, we have your parcel, to book a redelivery follow the link <URL>",smishing_imc25_world
+spam,"DPDLOCAL: Your package was returned to our depot after a failed delivery attempt, your redelivery can be arranged via: <URL>",smishing_imc25_world
+spam,Royal Mail: Please pay your dispatch fee immediately at <URL> or your parcel will be returned to sender.,smishing_imc25_world
+spam,Your cyl is delivered with invoice no. <URL> eInvoice & give feedback,smishing_imc25_world
+spam,PostOffice: Sorry we missed you <DATE_TIME> at <DATE_TIME> on 23/09. Please book your re-delivery for your parcel here: <URL>,smishing_imc25_world
+spam,HERMES: WE attempted to deliver your PARCEL <DATE_TIME>. You can reschedule using the following link: https:<URL>,smishing_imc25_world
+spam,"Hi <NAMED_ENTITY> We tried to deliver your order CA 17xxxx19, but there is an unpaid customs-fee. Follow the instructions here: urina <URL>",smishing_imc25_world
+spam,"<NAMED_ENTITY>: Sorry we missed you <DATE_TIME>. To rearrange a new slot, visit <URL>",smishing_imc25_world
+spam,Pickup Rescheduled: Axor Apex Hunter Motor... with tracking ID FM<MEDICAL_LICENSE>346 from <URL> could not be picked up <DATE_TIME>. We will try again <DATE_TIME>. Click to give feedback: <URL>,smishing_imc25_world
+spam,HermesUK: Our driver was unable to deliver your item <DATE_TIME>. You can confirm your redelivery at <URL>,smishing_imc25_world
+spam,we were unable to deliver your package. Follow the link to schedule a new delivery date: <URL>,smishing_imc25_world
+spam,PostOffice: Sorry we missed you <DATE_TIME> at <DATE_TIME> on <DATE_TIME>. Please update the system via: <URL>,smishing_imc25_world
+spam,PostOffice: Due to incomplete payment we are unable to deliver your item <DATE_TIME>. To reschedule this please visit <URL>,smishing_imc25_world
+spam,"RoyalMail: Your package has a £2.99 unpaid shippng fee, to pay this now visit: <URL> or your parcel will be returned to sender.",smishing_imc25_world
+spam,"An Post: Your package has a €1.99 unpaid import fee. To pay please visit: <URL>. If payment is not processed, your package will be returned to sender.",smishing_imc25_world
+spam,"Royal Mail: Your package has a £2.99 shipping fee, follow: <URL> to pay. Otherwise we are forced to return the package back to the sender.",smishing_imc25_world
+spam,Your - package has a failed delivery attempt. <URL> zxmfcn,smishing_imc25_world
+spam,Hermes: Sorry that we missed your delivery <DATE_TIME>. Please visit <URL> to book a redelivery and pay the fee of £1.45. Your item will return to sender if unpaid.,smishing_imc25_world
+spam,"FRM:9265-[Fedex MSG:cwvkd-Reschedule <URL> package was returned to repository, because we couldn't contact you.",smishing_imc25_world
+spam,"Royal Mail: Your package has a £2.99 unpaid delivery fee, to pay this now please visit: <URL> or your item will be returned to the merchant.",smishing_imc25_world
+spam,DPD: sorry we missed your delivery <DATE_TIME>. Please visit here: <URL>ine to arrange a redelivery,smishing_imc25_world
+spam,"RoyalMail:Your Package Failed Delivery charge, For <DATE_TIME> delivery please visit our royalmail website: <URL>",smishing_imc25_world
+spam,"Hermes: You have missed your parcel, please pay the outstanding fee via: <URL> To avoid parcel being returned to sender.",smishing_imc25_world
+spam,<NAMED_ENTITY>: Sorry we are unable to deliver your item <DATE_TIME> due to an unpaid fee. Please confirm the redelivery of your item at <URL>,smishing_imc25_world
+spam,RoyalMail: Your delivery has been put on hold due to insufficient fee's. You can track and manage your parcel via: <URL>,smishing_imc25_world
+spam,"Royal Mail: Your package has a £2.99 unpaid shipping fee. To pay this now visit: <URL> If not paid, parcel will be returned.",smishing_imc25_world
+spam,Postoffice: Your parcel has been redirected to your local branch due to an unpaid shipping fee. To reschedule visit: <URL>,smishing_imc25_world
+spam,Post Office: You have a package awaiting delivery due to an unpaid shipping charge of £1.39. Please pay this here: <URL>,smishing_imc25_world
+spam,Your package is on hold due to invalid address. Change your details and confirm the shipment at : <URL>,smishing_imc25_world
+spam,"Your package can't be delivered, customs fees (4.22 KW) have not been paid. Follow this link to pay: <URL>",smishing_imc25_world
+spam,"AWB:<US_BANK_NUMBER> from Sleepycat not fulfil as you want delivery later. For query call: <DATE_TIME>, For feedback pls click <URL> Xpressbees",smishing_imc25_world
+spam,Your parcel has been redirected to your local AusPost branch due to unpaid shipping fees. You can schedule redelivery now at: <URL>,smishing_imc25_world
+spam,"Your parcel has 2.85SGD shipping fee, please pay now via: <URL> or the parcel will be returned to sender.",smishing_imc25_world
+spam,"AuPost: We tried to deliver your package but address was incorrect, please update address information for redelivery - <URL>",smishing_imc25_world
+spam,"We attempted to deliver your parcel however nobody was available to receive it. To schedule your redelivery now, go to: <URL>",smishing_imc25_world
+spam,"Shipment Tracking: Hi, your parcel with tracking number P3W4WB4B is waiting for you to check the shipping address: <URL>",smishing_imc25_world
+spam,"Evri: Our driver <NAMED_ENTITY> attempted to deliver your package <DATE_TIME>, but was unsuccessful. To arrange a redelivery, please visit: <URL>",smishing_imc25_world
+spam,We missed you <DATE_TIME> on <DATE_TIME>. Please go to: <URL> to reschedule your delivery.,smishing_imc25_world
+spam,You've missed the delivery <DATE_TIME>. Find where to get it <DATE_TIME>: <URL>,smishing_imc25_world
+spam,AN POST: Item AY<PHONE_NUMBER>RE is due for delivery in <DATE_TIME> with a fee of 1.99 (EUR). To pay this visit <URL>,smishing_imc25_world
+spam,Retrieve your post: <URL> (CustomsFees),smishing_imc25_world
+spam,"Please check as soon as possible, your courier is undeliverable. Please correct your correct shipping address. <URL>",smishing_imc25_world
+spam,Pickup Cancelled: Pickup of Zaveri Pearls Gold-Pl... with tracking ID MYNR<PHONE_NUMBER> from <URL> has been cancelled as you decided to keep the product. Click to give feedback: <URL>,smishing_imc25_world
+spam,Evri: Your parcel has now been returned to our depot after a failed delivery attempt earlier. Please visit: <URL> to schedule a redelivery.,smishing_imc25_world
+spam,"Hi, with rgds to your feedback ref no <US_DRIVER_LICENSE>. our mgr tried calling <URL>ever, your no. was not reachable. Pls click on the link and suggest an alternate time. Link: <URL> <NAMED_ENTITY>",smishing_imc25_world
+spam,AusPost: Our delivery attempt failed <DATE_TIME>. Reschedule now: <URL>,smishing_imc25_world
+spam,"Hello Customer thank you for using Aramex Your package in processing of being delivered to you, please complete the remaining shipping fees through the link: <URL>",smishing_imc25_world
+spam,Package delivery is waiting for confirmation. Visit the link to confirm your delivery address: <URL>,smishing_imc25_world
+spam,"UPS: Our driver attempted to deliver your package. To reschedule a delivery date, complete the following application: <URL>",smishing_imc25_world
+spam,"You've missed a delivery on the <DATE_TIME>, please visit: <URL>",smishing_imc25_world
+spam,<EMAIL_ADDRESS> Aramex Group You have to pay the custom shipping fee (9.23 AED) for your order to be shipped. Package Number: <US_DRIVER_LICENSE> <URL> -Aramex International Shipping-,smishing_imc25_world
+spam,Pickup Rejected (missing contents): Pickup of W Women Crop Top and P... with tracking ID FMPR<PHONE_NUMBER> from <URL> has been rejected. Contact <URL> CS for further assistance. Click to give feedback: <URL>,smishing_imc25_world
+spam,"Delivery Due- Please pay specified amount to release your package <URL> If not completed, package may be returned.",smishing_imc25_world
+spam,"You have a package returned to the forwarding center, please click <URL>p the updated information to complete the delivery, and pay 3.42SGD postage",smishing_imc25_world
+spam,"DHL: Your Parcel ***5643 is on hold due to invalid address, Change your details to confirm the shipment of your parcel : <URL>",smishing_imc25_world
+spam,EVRI: Your parcel is awaiting dispatch. Please confirm the £1.45 shipping fee via: <URL>,smishing_imc25_world
+spam,USPS: Your most recent shipment has been placed on hold. Visit our redelivery portal at <URL> to resume transit,smishing_imc25_world
+spam,Order Rejected: HIGHLANDER Men Mustard... with tracking ID MYNC<PHONE_NUMBER> will be returned to seller since the product was not accepted during delivery. Contact CS for further assistance. Click to give feedback: <URL>,smishing_imc25_world
+spam,"[<LOCATION> post] - Your package is on hold due to an address problem, please fill in the correct address: <URL>",smishing_imc25_world
+spam,"Your parcel from ...' is coming <DATE_TIME>, between 10:01am-12:01pm. If nobody's home, we'll look for a safe place to leave it. More info: <URL> Auspost: You have a parcel that has not been collected for <DATE_TIME>, to re-deliver it, $1.99 is required. More details: <URL>",smishing_imc25_world
+spam,"Dear customer: Your package is ready for delivery, confirm customs payment (10.50 QR) at the following link: <URL>",smishing_imc25_world
+spam,"Australia Postal Service:Due to the damaged label, we cannot deliver the goods. Please update the address Click <URL>",smishing_imc25_world
+spam,"Dear customer, we were unable to deliver your package because... <URL>",smishing_imc25_world
+spam,Your parcel is on hold due to incorrect address provided. Visit <URL> to update your info and pay 5.00 S$ to redeliver your package.,smishing_imc25_world
+spam,AN POST: Your delivery has an outstanding payment of €1.99. To pay this visit <URL> or your parcel will be returned to sender.,smishing_imc25_world
+spam,"AWB:<US_BANK_NUMBER> from Tata Cliq not fulfil as you were not <URL>r query call: <DATE_TIME>, For feedback pls click <NAMED_ENTITY>",smishing_imc25_world
+spam,"We regret to inform you that your delivery order LK<PHONE_NUMBER>AU has been suspended. To update your delivery address and delivery fee, please visit: <URL>",smishing_imc25_world
+spam,Your shipment is on hold in order to resume your parcel delivery. Please visit: <URL>,smishing_imc25_world
+spam,Royal Mail: Your parcel has been delayed. Reason: Outstanding fees. You can view and pay fees now via: <URL>,smishing_imc25_world
+spam,Your parcel has been redirected to local Post Office branch due to an unpaid shipping fee. Please visit <URL> to pay and rebook.,smishing_imc25_world
+spam,"DPD: Your package has a £2.99 delivery fee, to pay this now visit: <URL>. Package will be returned to sender if unpaid.",smishing_imc25_world
+spam,Royal Mail: Your parcel has been returned to our depot <DATE_TIME>. Follow the steps for redelivery via: <URL>,smishing_imc25_world
+spam,"HERMES: Sorry We Missed You Earlier, We Have Your Parcel, To Book A Redelivery Follow <URL> Or It Will Be Returned To It's Sender",smishing_imc25_world
+spam,I have a part time job offer for you. More information will be given upon conformation of availability. Send response to <EMAIL_ADDRESS> for more info.,smishing_imc25_world
+spam,"There is a part-time job, you can use your mobile phone to operate at home, you can earn 200-3000 rupees a day, <DATE_TIME> a day, new users join to get you 50 rupees, waiting for you to join. Reply 1 and long click the link to join us asap.",smishing_imc25_world
+spam,"(MOSRWL) Amazon urgently recruiting for part-time jobs, you can earn <PHONE_NUMBER> Rs every day, add Whatsapp:",smishing_imc25_world
+spam,"Flipkart urgently recruiting part-time jobs, you can get <PHONE_NUMBER> rupees per day, add Wasap: <URL> -SPT",smishing_imc25_world
+spam,"Hi (<NAMED_ENTITY>) Amazon urgently recruiting for part-time jobs, you can earn 3000-10000 Rs every day, add Whatsapp: <URL> -Bbis",smishing_imc25_world
+spam,"Change life <DATE_TIME>! Make Money Online OVER $1,200 PER DAY with UP! <URL>",smishing_imc25_world
+spam,"Kilimall urgently recruiting for part–time jobs, you can earn KES1000–4000 every day, add Whatsapp:<URL> STOP **456*9*5# STOP*456*9*5#",smishing_imc25_world
+spam,Dear I am a project manager. You are selected for Part time/Full time Job. Now you can earn 8000 Peso <DATE_TIME>...,smishing_imc25_world
+spam,"Dear, Flipkart is urgently hiring part-timers due to <LOCATION>. At home you can earn rs 85600 a day. Please contact whatsapp: <US_BANK_NUMBER> SFP",smishing_imc25_world
+spam,"Hello, excuse me, Im from the commercial department of Lazada company, Invites you to do part-time work at home. You can easily earn 3,000 pesos every day. If you are interested, please add my WhatsApp consultation: <URL>",smishing_imc25_world
+spam,"Hi , are you looking for a part-time job ? Minimum salary <US_DRIVER_LICENSE>-500 per day depend on you . No need any application fee . Easy steps , any time , any where . Can be done on phone . If you are intrested feel free to contact via whatsapp. Whatsapp:<PHONE_NUMBER>",smishing_imc25_world
+spam,"New COVID-19 money making project, earn 200-10000rs per day, Reply me '1' click the link to add my wha-tsapp: <URL> <US_BANK_NUMBER>",smishing_imc25_world
+spam,"Amazon urgently recruiting for part-time jobs, you can earn 3000-15000 rs every day, add Whatsapp: <URL> (Jingyo tech pvt ltd)",smishing_imc25_world
+spam,"There is a part-time job, using a mobile phone at home, can earn 300-3000 rupees a day, work <DATE_TIME>. Click:",smishing_imc25_world
+spam,"<NAMED_ENTITY> urgently recruiting for part-time jobs, you can earn",smishing_imc25_world
+spam,"[BNT] Dear <NAMED_ENTITY> urgently recruiting for part-time jobs, you can earn 3000-10000 Rs every day, Click here to get yours",smishing_imc25_world
+spam,"Hi part-time work can earn 200-2000 rupees a day, and 100 rupees in <DATE_TIME>. Whats-app reply 1 on <URL> Regards",smishing_imc25_world
+spam,"Dear I am project manager, We have received your query work from home & earn 8000 RS. Please click <URL> to share your details and apply. MNJSIN",smishing_imc25_world
+spam,"Hi./Ms.(Certified) <NAMED_ENTITY> Urgently recruiting for part-time jobs, you can earn 3000-10000 Rs every day, add JAI Whatsappt: <URL> Tijara",smishing_imc25_world
+spam,[Part-time Recruitment]you can get a commission of 2000RS every day. Come with me and give you 100rs now whats-app <URL> <PHONE_NUMBER>,smishing_imc25_world
+spam,"Hi Amazon urgently recruiting for part-time jobs, <DATE_TIME> salary 3000-10000rs CLICK JOINING: <URL> <NAMED_ENTITY>",smishing_imc25_world
+spam,"(<NAMED_ENTITY>) Amaz0n urgently recruiting for part-time jobs, you can get <PHONE_NUMBER> Rs every day, add <URL> -SPT",smishing_imc25_world
+spam,"<NAMED_ENTITY> urgently recruiting for part-time jobs, you can earn 1000-6000 pesos every day, add Whatsapp:<URL>",smishing_imc25_world
+spam,"Dear Customer I am an Amazon project manager, we are hiring a team, you can work from home, <DATE_TIME> salary: 5000+watsapp understand",smishing_imc25_world
+spam,"Dear sir(Anjana) Amazon urgently recruiting for part-time jobs, you can earn 3000-10000 Rs every day, add Whatsapp: <URL>",smishing_imc25_world
+spam,"Hiring Amazon merchandise promoter, work with mobile phone <DATE_TIME> per day, earn C$<DATE_TIME> per",smishing_imc25_world
+spam,Hi (PPUMP)Amazon urgently earn 8000Rs per day! Online part-time works. No time limit! Please contact vvhatssapp: <URL> Call,smishing_imc25_world
+spam,"Hello, I'd like to ask about the part-time job opportunity with 800-1000 EGP a day?",smishing_imc25_world
+spam,"KindlyNote Your review has passed, you can get 7500 per day, contact: <URL> RegardsAlmadeenaSchool",smishing_imc25_world
+spam,You are selected for the Work from Home job offer. receive your <DATE_TIME> salary 288 . Anyone <DATE_TIME> can do. <LOCATION>,smishing_imc25_world
+spam,"I am HR manager, we are recruiting a team, you can work from home, <DATE_TIME> salary: 2000, contact: <URL> Reply stop to opt out",smishing_imc25_world
+spam,"Dear Colleague Earn Rs 8000-20000 per day easily, work online, no time limit, contact: <URL> PrincipalCLEBEDthankyou",smishing_imc25_world
+spam,"DearStudent I'm <NAMED_ENTITY>, there is urgent need for Worker, with wages 5000 to 10000 Rs per day, Contact : <URL> ABRFoundationSchool",smishing_imc25_world
+spam,"Hi, I'm the general manager of the Amazon project and I'm currently hiring a part-time team. You can work part-time on your phone. A part-time job takes <DATE_TIME>! Newcomers get 101RS immediately. Daily salary: 3000RS-5000RS. This job requires you to be <DATE_TIME>. Click the button below to learn more",smishing_imc25_world
+spam,"Hi, I'm a hiring manager and I'm currently hiring a part-time team. Wages are paid <DATE_TIME>. You can work from home and earn between 1,000 and 50,000 pesos a day. The job is simple and can be done anytime, anywhere. To apply for a job, click on the Whatsapp link: <URL>",smishing_imc25_world
+spam,"HI,We are hiring online assistants. ✅ Salary up to RM 5500 per mont ✅ Part-time per day salary up to RM 70-300 ✅ Flexible working hours ✅ Do not require to leave your current job ✅ Free for work ✅ No workplace restrictions If you are interested please use the invitation code (<DATE_TIME>) to Contact our HR manager apply on whatsapp: <URL>",smishing_imc25_world
+spam,"HI,IWe are hiring online assistants. ✓ Salary up to RM 5500 per mont ✓ Part-time per day salary up to RM 70-300 ✓ Flexible working hours ✓ Do not require to leave your current job ✓ Free for work ✓ No workplace restrictions If you are interested please use the invitation code (<DATE_TIME>) to Contact our HR manager apply on whatsapp: <URL>",smishing_imc25_world
+spam,"Hello, do you need a part-time job? <DATE_TIME> salary 8000-20000. Simple operation, <DATE_TIME> salary settlement ( 11 ) If you are interested in this job, please contact",smishing_imc25_world
+spam,"Dear Student Your review has passed, you can get 7500 per day, contact: <URL> SaiCollegeBhilai Dear Student you have passed our interview, wage is <DATE_TIME>. Please contact to discuss detail: <URL> SaiCollegeBhilai",smishing_imc25_world
+spam,"TikTok, Congratulations for being invited Online Part Timer ,can work from home, <DATE_TIME> earn SGD50-SGD300 pls contact Whatsapp: <URL>",smishing_imc25_world
+spam,"Hi everyone, I'm the general manager of the Amazon project and I'm currently hiring a part-time team. You can work part-time on your phone. A part-time job takes <DATE_TIME>! Newcomers get 60RS right away. Daily salary: 3000RS-20000RS. Interested in contacting me for consultation Whatsapp+Click the link to add automatically",smishing_imc25_world
+spam,"Hello, you need a part-time job, you only need to work for <DATE_TIME> a day, invest <DATE_TIME>, you can earn 200-300RM, and you can contact me for an extra income, and you can operate.",smishing_imc25_world
+spam,"internet online project,work locations are not limited only need a cell phone <DATE_TIME> online <DATE_TIME> earn 10000- 60000 per day,contact us <URL>",smishing_imc25_world
+spam,"Hello, congratulations you have been selected to work part time. Daily salary of 4600+. Accept this vacancy: + WS: <URL>",smishing_imc25_world
+spam,"Dear Sir Earn Rs 8000-20000 per day easily, work online, no time limit, contact: <URL> PMPSServer",smishing_imc25_world
+spam,"Hello, I am the head of the human resources department of Smart Nation company, our company is currently recruiting part-time employees. Wages are paid <DATE_TIME>. You can work from home and earn 200 to 800 RM per day. The job is simple and can be done anytime, anywhere. To apply for this position, please contact us via WS WhatsApp: <URL> WhatsApp<PHONE_NUMBER>",smishing_imc25_world
+spam,"Dear PleaseNotice Earn Rs 800-5000 per day easily, work online, no time limit, contact: <URL> PrincipalBPSNNL",smishing_imc25_world
+spam,"Hello, excuse me. You have been selected for a part-time/ full-time job. <DATE_TIME> salary 30Euro —155Euro, age requirement <DATE_TIME>, serious work required, accept work Please add",smishing_imc25_world
+spam,"I am (brand) Human Resources Manager, online recruitment part-time team, <DATE_TIME> salary: 2000-6000, click to get",smishing_imc25_world
+spam,Dear partner U are selected for the Work from Home j0b offer. receive your <DATE_TIME> salary 9000 . Detail: <URL>,smishing_imc25_world
+spam,"<NAMED_ENTITY> ward I'm <NAMED_ENTITY>, there is urgent need for WOrker, with daily wages 5000 to 10000 Rs per day, Contact :",smishing_imc25_world
+spam,"If you want to wOrk from anywhere & get Rs.20000 per day, than contact",smishing_imc25_world
+spam,"Hi, I am a human resource manager. you are selected for part-time work. you can reach 4400Rs a day, if interested go to this link <URL>",smishing_imc25_world
+spam,"Hello, we are currently recruiting part-time staff. Daily salary: <US_DRIVER_LICENSE>-<US_DRIVER_LICENSE>. Click the link for consultation:",smishing_imc25_world
+spam,Your job application has been approved and your salary is 5000 KSh per day <URL>,smishing_imc25_world
+spam,"Your application for 3788P per day has been reviewed. Congratulations! Time is limited, contact as soon as...",smishing_imc25_world
+spam,"Hello, I am the management of the company, we have passed your job resume application, the salary is 5500-9000 per day. please contact:",smishing_imc25_world
+spam,"New money-making project, earn 300-10,000 per day, Reply me '1' click the link to add my whatsapp: <URL>",smishing_imc25_world
+spam,"Hello <NAMED_ENTITY>, you are invited to become one of our 30 , Make up to 1, 000 per day on - Auto-Pilot-Mode Start TODAY: <URL>",smishing_imc25_world
+spam,Daily salary <URL>Z is recruiting online part-time employees with high salary. Consulting: <URL>,smishing_imc25_world
+spam,<AUSLKT-transport>: We failed to charge one of your toll trip due to E-tag scanning failed. Details: <URL>,smishing_imc25_world
+spam,"The USPS package has arrived at the warehouse because your address cannot be found or the shipping address is incorrect. Please click the link below to modify it in time, otherwise the package will be returned. <URL> The USPS team wishes you a great day!",smishing_imc25_world
+spam,You've missed our delivery to redeliver your parcel please visit: <URL> and book a redelivery.,smishing_imc25_world
+spam,The USPS package has arrived at the warehouse and cannot be delivered due to incomplete address information. Please confirm your address in the link. <URL>op The USPS team wishes you a great day!,smishing_imc25_world
+spam,Your package has arrived at the warehouse but could not be delivered due to incomplete address details. Please open the link to view:<URL>,smishing_imc25_world
+spam,"NzPost: You're parcel has been redirected to our NzPost depot due to a unpaid fee. To schedule a delivery, please visit: <URL>",smishing_imc25_world
 ham,Thank you for availing Pay Later credit of Rs274.0. For more info click <URL>,bank_sms_parser
 ham,"Service Update Customer, We have received your repayment towards your Pay Later a/c on 5th March. You got a Personal loan upto Rs 4,00,000. Click to know more <URL>",bank_sms_parser
 ham,Your Pay Later bill of Rs 1338 will be debited on 5th of this month from registered bank a/c. View Bill <URL>,bank_sms_parser
 ham,"STORE LIMITED has requested money from you on CRED. On approving the request, Rs.49 will be debited from your account Click here to approve: <URL>",bank_sms_parser
 ham,"Update from CRED wallet: Rs.208.00 has been successfully credited to your CRED wallet. Your updated CRED wallet balance is Rs.243.00. For any queries or support, call <PHONE_NUMBER>.",bank_sms_parser
 ham,Sent Rs.750.00 From HDFC Bank A/C *1001 To AAHARA CAFE On 02/10/25 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>/SMS BLOCK UPI to <PHONE_NUMBER>,bank_sms_parser
-ham,"Sent Rs.1,250.50 From HDFC Bank A/C *1001 To <EMAIL_ADDRESS> On 03/10/25 Ref <PHONE_NUMBER> Not You? Call <PHONE_NUMBER>/SMS BLOCK UPI to <PHONE_NUMBER>",bank_sms_parser
 ham,"Credit Alert! Rs.1,150.00 credited to HDFC Bank A/c XX1001 on 04-10-25 from VPA <EMAIL_ADDRESS> (UPI <PHONE_NUMBER>)",bank_sms_parser
 ham,"Received! INR 5,000.00 in HDFC Bank A/c xx1001 On 17-10-25 For IMPS - PAYMENTS LTD- <PHONE_NUMBER> Avl bal INR 45,549.08",bank_sms_parser
 ham,"IMPS INR 10,000.00 sent from HDFC Bank A/c XX1001 on 10-09-26 To A/c xxxxxxxxxx1007 Ref<PHONE_NUMBER> Not you?Call <PHONE_NUMBER>/SMS BLOCK OB to <PHONE_NUMBER>",bank_sms_parser
@@ -948,7 +1470,6 @@ ham,Congratulations! Rs 1.00 cashback credited to ICICI Bank Credit Card on 15-D
 ham,Hurray! Rs 75.00 cashback credited to ICICI Bank Credit Card on 21-Dec-26. For details check Card statement,smsledger
 ham,"Your Savings Account XX123 has been debited with Rs 1,000.00 for outstanding dues on ICICI Bank Credit Card XX1234. For queries call on 1800 1234",smsledger
 ham,"Dear Customer, your payment of INR 10.00 for Music to be debited from your ICICI Bank Debit Card 1234, as per Standing Instruction X1Test1ID, is due by 15/12/2026.",smsledger
-ham,"Dear Customer, payment of INR 10.00 for Music for Standing Instruction X1Test1ID on your ICICI Bank Debit Card 1234 could not be processed.",smsledger
 ham,"Pay Total Due of Rs 1,000.00 or Minimum Due Rs 100.00 by 15-Dec-26 for ICICI Bank Credit Card XX1234.",smsledger
 ham,123456 is OTP for INR 500.00 transaction at STORE on ICICI Bank Card XX1234. Do not share it with anyone.,smsledger
 ham,Rs.100.00 spent on your SBI Credit Card ending 1234 at STORE on 15/12/26. Trxn. not done by you? Report at <URL>,smsledger

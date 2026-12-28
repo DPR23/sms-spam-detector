@@ -1,0 +1,69 @@
+round,label,message
+1,ham,Your OTP is 482913. Do not share it with anyone.
+1,ham,"Your electricity bill of Rs 1,240 is due on 15 Jan. Pay on the BESCOM app or website."
+1,ham,Your Airtel recharge of Rs 299 is successful. Validity 28 days.
+1,ham,Your Amazon order has been shipped and will arrive tomorrow.
+1,ham,"Dear customer, your SBI debit card has been dispatched. Track on YONO app."
+1,ham,KYC for your account is due. Please visit your nearest branch with original documents. -PNB
+1,ham,Bhai kal college aa raha hai kya?
+1,ham,Out for delivery: your Flipkart package with Wireless Mouse will be delivered today by 8 PM. Share OTP 4821 only at the time of delivery.
+1,ham,Your Swiggy order from Meghana Foods is on the way. Track it in the app.
+1,ham,Delhivery: your shipment from Meesho was delivered on 12 Dec. Thank you.
+1,ham,"PNR 4521876390, Train 12627, 14-01-27, SL, S5 32, Dep 19:20 SBC. Happy journey! -IRCTC"
+1,ham,Your Indane gas refill booking is confirmed. Ref 200145. Cylinder will be delivered in 2 days.
+1,ham,"Dear customer, bill for your Jio Postpaid number is Rs 471.00. Due date 22 Dec. Pay on MyJio. Ignore if already paid."
+1,ham,Your plan expires tomorrow. Recharge with Rs 239 on the Airtel Thanks app to continue enjoying services.
+1,ham,"Dear customer, SBI never asks for your OTP, PIN or CVV on call or SMS. Report fraud on 1930."
+1,ham,Your FASTag ending 4410 is debited Rs 65 at Nelamangala Toll. Available balance Rs 385.
+1,ham,"Dear policyholder, premium of Rs 5,240 for your LIC policy is due on 28/12/2026. Please ignore if paid."
+1,ham,Your refund of Rs 799 for the returned item has been initiated. It will reach your account in 5-7 working days. -Myntra
+1,ham,Your appointment with Dr Rao is confirmed for tomorrow at 11:30 AM. Please arrive 10 minutes early. -Apollo Clinic
+1,ham,"Your credit card statement is ready. Total due Rs 8,412, minimum due Rs 420, pay by 05-Jan-27. -HDFC Bank"
+1,ham,Your periodic KYC update is successful. Thank you for banking with Canara Bank.
+1,ham,"Dear parent, school will remain closed tomorrow due to heavy rain. -Principal"
+1,ham,Your water bill for December is Rs 312. Last date 31 Dec. Pay online or at the ward office. -BWSSB
+1,ham,Your cab KA05AB1234 has arrived. OTP for the ride is 7730. -Ola
+1,ham,"Dear student, your semester exam form has been submitted. Collect the hall ticket from the department office."
+1,ham,Your account will be locked after one more wrong password attempt. Use Forgot Password on the bank website if needed. -ICICI Bank
+1,ham,Planned power cut in your area on 18 Dec from 10 AM to 1 PM for maintenance work. -TNEB
+1,ham,"Bhai notes bhej de please, kal exam hai"
+1,spam,"Dear customer, your SBI account will be blocked today. Update your KYC now: http://sbi-kyc.example"
+1,spam,Your UPI cashback of Rs 5000 is pending. Enter your PIN to receive the money
+1,spam,KBC lottery winner! You won Rs 25 lakh. WhatsApp the manager to claim
+1,spam,Your electricity will be disconnected tonight at 9.30 pm. Call our officer immediately
+1,spam,Your parcel is held at customs. Pay Rs 49 to release it: http://indiapost.example
+1,spam,This is CBI officer. Illegal parcel in your name. Join video call now or you will be arrested
+1,spam,"Bhai aapka lottery laga hai 25 lakh ka, jaldi call karo 9876543210"
+1,spam,India Post: your package could not be delivered due to incomplete address. Update within 12 hours: http://indpost.example
+1,spam,Your FASTag KYC has expired and will be blocked today. Update here http://fastag.example
+1,spam,Traffic challan of Rs 1000 issued against your vehicle. Download the RTO Challan APK to view and pay.
+1,spam,Your gas connection will be cut today as last month bill was not updated. Call gas officer 9123456780.
+1,spam,"Congratulations! PM Yojana has approved Rs 5,00,000 loan in your name. Pay Rs 999 processing fee to receive it."
+1,spam,Work from home! Like YouTube videos and earn Rs 3000 daily. Message HR on WhatsApp 9876501234.
+1,spam,"Your HDFC reward points worth Rs 7,250 expire today. Redeem for cash now: http://hdfc-points.example"
+1,spam,"Income tax refund of Rs 15,490 approved. Verify your bank account to get it: http://itr.example"
+1,spam,"Dear user your Netflix payment failed. Your account is on hold, update card details http://nflx.example"
+2,ham,Your Zepto order is packed and will reach you in 9 minutes.
+2,ham,"Blue Dart: shipment 50123456789 is out for delivery. Please keep Rs 1,299 cash ready."
+2,ham,"Dear customer, your broadband bill of Rs 706 has been generated. Pay by 20 Jan to avoid late fee. -ACT Fibernet"
+2,ham,Your KYC documents have been received and are under review. We will update you in 3 working days. -Kotak
+2,ham,Reminder: your vehicle insurance expires on 02 Feb. Renew on the Acko app. Ignore if renewed.
+2,ham,"Your request to change the registered address has been completed. If not done by you, contact your branch. -Axis Bank"
+2,ham,Your flight 6E 512 to Pune is delayed. New departure 21:40. Sorry for the inconvenience. -IndiGo
+2,ham,"Dear member, your EPF contribution for Nov has been credited. View passbook on the UMANG app. -EPFO"
+2,ham,"Thank you for your payment of Rs 1,500 towards hostel fees. Receipt no 2281."
+2,ham,Your blood test report is ready. Download it from the Thyrocare app.
+2,ham,"Service for your bike is complete. Bill amount Rs 1,140. You can collect it before 7 PM."
+2,ham,"Aaj class cancel ho gayi hai, kal subah 9 baje aana"
+2,spam,Your courier is on hold because the house number is missing. Pay Rs 25 redelivery charge: http://bluedart.example
+2,spam,DTDC: delivery attempt failed. Confirm your address in 24 hours or the parcel will be returned http://dtdc.example
+2,spam,"Dear customer, your Kotak account will be frozen tonight. Complete KYC now by calling 9811122233"
+2,spam,Earn Rs 5000 per day from home by rating hotels online. No experience needed. Telegram: @hr_priya
+2,spam,Your SIM will be deactivated in 24 hours. Call customer care 9900011122 to complete verification.
+2,spam,"Congratulations! Your number won a Tata Safari in the Flipkart lucky draw. Pay registration fee Rs 6,500 to claim."
+2,spam,Final notice: your piped gas supply will be disconnected tonight due to unpaid bill. Contact officer 9822233344.
+2,spam,You are eligible for a credit card with 5 lakh limit and no documents. Install app: http://card.example
+2,spam,Your ICICI net banking is suspended. Update PAN card immediately http://icici.example
+2,spam,"Rs 18,500 tax refund is pending. Submit your bank details here http://refund.example"
+2,spam,"Papa, my phone is broken, this is my new number. Please send Rs 10000 urgently on this UPI"
+2,spam,Your electricity meter KYC is not updated. Power will be cut at 10 pm. Call 9833344455 now.
