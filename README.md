@@ -1,5 +1,7 @@
 # SMS Spam Detector
 
+**[Try the live app](https://sms-spam-detector-nreux9fcrytbru2qbqm5yq.streamlit.app/)** (if it is asleep, wake it up and give it a minute)
+
 Paste in a text message and it answers **spam**, **normal** or **not sure**, and shows which words gave it away.
 It knows modern Indian scams too: fake SBI/YONO and KYC alerts, SIM blocking, electricity disconnection and lottery wins.
 A beginner machine learning project in Python with scikit-learn and Streamlit.
